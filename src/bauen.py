@@ -123,9 +123,12 @@ ZH_ENERGIE = "https://www.zh.ch/de/planen-bauen/bauvorschriften/bauvorschriften-
 ZH_MM_98 = "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2024/05/revidiertes-energiegesetz-wirkt--ueber-98-prozent-der-ersetzten-.html"
 KARTE = "https://www.openstreetmap.org/search?query=Pumpwerkstrasse%2040%2C%208105%20Regensdorf"
 
-# FILLER: Zeiten und Regeln, bis Eco Green sie bestaetigt
+# Bestaetigt von Eco Green (Mahissa Ganz-Yasri, Antworten vom 30.11.2026)
 BUEROZEIT = "Montag bis Freitag, 07.30 bis 12.00 und 13.30 bis 17.00 Uhr"
-EINSATZ = "Kanton Zürich und angrenzende Regionen"
+EINSATZ = "Kanton Zürich, Aargau und angrenzende Regionen"
+PREIS_EFH = "rund CHF 20'000"   # Richtwert Einfamilienhaus, alles bis in den Heizraum, je nach Tiefe und Untergrund
+GEBIET = [{"@type": "AdministrativeArea", "name": "Kanton Zürich"}, {"@type": "AdministrativeArea", "name": "Kanton Aargau"}]
+NEU = "2026-11-30"              # Stand der Seiten, die mit den Antworten vom 30.11.2026 geaendert wurden
 
 MAIL_TEXT = ("Guten Tag\n\nIch möchte wissen, ob bei mir eine Erdwärmesonde möglich ist.\n\n"
              "Adresse des Grundstücks:\nHeutige Heizung (Öl, Gas, Elektro) und ihr Baujahr:\n"
@@ -181,7 +184,7 @@ def org_schema():
                    "https://zh.chregister.ch/cr-portal/auszug/auszug.xhtml?uid=CHE-141.654.180"],
         "address": {"@type": "PostalAddress", "streetAddress": "Pumpwerkstrasse 40", "postalCode": "8105",
                     "addressLocality": "Regensdorf", "addressRegion": "ZH", "addressCountry": "CH"},
-        "areaServed": {"@type": "AdministrativeArea", "name": "Kanton Zürich"},
+        "areaServed": GEBIET,
         "hasCertification": {"@type": "Certification", "name": "FWS-Gütesiegel für Erdwärmesonden-Bohrfirmen",
                               "issuedBy": {"@type": "Organization", "name": "Fachvereinigung Wärmepumpen Schweiz FWS", "url": "https://www.fws.ch"},
                               "url": FWS_PDF},
@@ -392,7 +395,7 @@ FAQ = [
     ("Darf auf meinem Grundstück gebohrt werden?",
      '<p>Das zeigt der Wärmenutzungsatlas des Kantons für jede Parzelle. Wie Sie die Karte lesen, erklärt der Beitrag <a href="@artikel:waermenutzungsatlas-zuerich">Wärmenutzungsatlas Zürich</a>.</p>'),
     ("Was kostet eine Erdsonde?",
-     '<p>Der Preis folgt aus den Sondenmetern. Den Wärmebedarf liefert Ihr Heizungsinstallateur oder Planer, daraus und aus dem Untergrund legen wir Anzahl und Länge der Sonden aus. Richtwerte und was den Preis treibt, stehen im Beitrag <a href="@artikel:erdsonde-kosten">Was kostet eine Erdsondenbohrung?</a></p>'),
+     f'<p>Für ein Einfamilienhaus rechnen Sie bei uns mit {PREIS_EFH}, alles bis in den Heizraum. Den genauen Betrag bestimmen Tiefe und Untergrund. Den Wärmebedarf liefert Ihr Heizungsinstallateur oder Planer, daraus legen wir Anzahl und Länge der Sonden aus. Was den Preis treibt, steht im Beitrag <a href="@artikel:erdsonde-kosten">Was kostet eine Erdsondenbohrung?</a></p>'),
     ("Wie laut ist eine Erdsondenbohrung?",
      '<p>Laut, aber nur an den Bohrtagen. Wie diese Tage bei Ihnen ablaufen, lesen Sie im <a href="@artikel:erdsondenbohrung-baustelle">Ratgeber zur Baustelle</a>.</p>'),
     ("Was bleibt von der Baustelle im Garten?",
@@ -408,8 +411,8 @@ SCHRITTE = [  # Titel, Dauer (Seite Ablauf), wer (Startseite), Kurztext (Startse
      "Eine schriftliche Offerte für Ihre Sonde."),
     ("Bewilligung", "mehrere Wochen", "Gemeinde und AWEL",
      "Wir bereiten das Gesuch vor, Sie unterschreiben."),
-    ("Bohrung und Einbau", "2 bis 3 Tage für 100 m", "Eco Green",
-     "Ein paar Tage steht das Bohrgerät im Garten. Danach liegt die Sonde im Boden."),
+    ("Bohrung und Einbau", "rund 2 Tage für 200 m", "Eco Green",
+     "Für 200 Meter steht das Bohrgerät rund zwei Tage im Garten. Danach liegt die Sonde im Boden."),
     ("Anschluss", "1 bis 2 Tage", "Eco Green",
      "Die Sonde wird mit dem Heizraum verbunden und befüllt."),
     ("Übergabe", "mit der Schlussrechnung", "Ihr Installateur",
@@ -417,9 +420,9 @@ SCHRITTE = [  # Titel, Dauer (Seite Ablauf), wer (Startseite), Kurztext (Startse
 ]
 
 LEISTUNGEN = [
-    ("Sondenauslegung", 'Den Wärmebedarf liefert Ihr Heizungsinstallateur oder Planer. Daraus und aus dem Untergrund legen wir Anzahl und <a href="@artikel:erdsonde-tiefe">Länge der Sonden</a> aus. Zu kurz <a href="@artikel:erdsonde-lebensdauer-regeneration">kühlt der Boden über die Jahre aus</a>. Zu lang zahlen Sie Meter, die Sie nicht brauchen.', None),
+    ("Sondenauslegung", 'Den Wärmebedarf liefert Ihr Heizungsinstallateur oder Planer. Daraus und aus dem Untergrund legen wir Anzahl und <a href="@artikel:erdsonde-tiefe">Länge der Sonden</a> aus. Zu kurz <a href="@artikel:erdsonde-lebensdauer-regeneration">kühlt der Boden über die Jahre aus</a>. Zu lang zahlen Sie Meter, die Sie nicht brauchen. Auf Wunsch planen wir die Sonde ohne Frostschutzmittel oder mit Regeneration, dafür <a href="@seite:foerderung">zahlt der Kanton mehr</a>.', None),
     ("Bewilligungs&shy;unterlagen", 'Für das <a href="@artikel:erdsonde-bewilligung-zuerich">gewässerschutzrechtliche Gesuch</a> stellen wir zusammen, was die Gemeinde verlangt: Situationsplan mit Sondenstandort, Sondenlänge, Angaben zur Wärmepumpe. Sie unterschreiben und reichen ein.', None),
-    ("Erdsonden&shy;bohrung", "Wir bohren zum vereinbarten Termin. Ist die Zufahrt zu eng, hebt ein Kran das Gerät über das Haus.", "efh"),
+    ("Erdsonden&shy;bohrung", "Wir bohren zum vereinbarten Termin, eine Sonde von 200 Metern in rund zwei Tagen. Ist die Zufahrt zu eng, hebt ein Kran das Gerät über das Haus. Den Kran führen wir in der Offerte als eigenen Posten.", "efh"),
     ("Sondeneinbau und Verfüllung", "Wir bauen die Sonde ein und verfüllen das Bohrloch von unten nach oben dicht. So fliesst kein Wasser zwischen den Bodenschichten, und die Sonde bleibt Jahrzehnte im Boden.", "sondenkopf"),
     ("Druckprobe und Anbindung", "Jede Sonde wird mit Druck geprüft und im Protokoll festgehalten. Danach verlegen wir die Verbindungsleitungen zum Haus und setzen den Verteiler im Heizraum.", "verteiler"),
     ("Befüllung und Übergabe", "Wir füllen Sonde und Leitungen mit Wärmeträgerflüssigkeit und übergeben die Anlage an Ihren Heizungsinstallateur. Das Bohrprotokoll geht an Sie.", None),
@@ -495,7 +498,7 @@ def seite_start():
                    faq_schema(FAQ)]
     nach = {a["meta"]["handle"]: a for a in ARTIKEL}
     start_artikel = [nach[h] for h in RATGEBER_START if h in nach] or ARTIKEL[:3]
-    s["stand"] = max([STAND] + [a["meta"]["stand"] for a in start_artikel])   # Startseite zeigt diese drei Artikel
+    s["stand"] = max([NEU] + [a["meta"]["stand"] for a in start_artikel])   # Startseite zeigt diese drei Artikel
     p = PFAD
     leist = "".join(f'<article><div><h3>{t}</h3><p>{KURZ[t]}</p></div></article>'
                     for i, (t, _x, _b) in enumerate(LEISTUNGEN))
@@ -566,7 +569,7 @@ def seite_start():
  <div class="wrap raster">
   <div class="kopfzeile">
    <div><span class="label">Ablauf</span><h2 id="ablauf-h">In sechs Schritten zur Erdwärme.</h2></div>
-   <p>Bei jedem Schritt steht fest, wer was tut. Den grössten Teil übernehmen wir.</p>
+   <p>Vom ersten Anruf bis zur fertigen Sonde vergehen rund sechs Wochen. Bei jedem Schritt steht fest, wer was tut. Den grössten Teil übernehmen wir.</p>
   </div>
   <ol class="schritte">{schritte}</ol>
   <div style="grid-column:1/-1"><a class="weiter" href="{link('ablauf')}">Ablauf im Detail</a></div>
@@ -617,12 +620,12 @@ def seite_start():
 
 
 def seite_leistungen():
-    s = {"ziel": "leistungen", "ogbild": "og-leistungen", "spur": [("leistungen", "Leistungen")],
+    s = {"ziel": "leistungen", "ogbild": "og-leistungen", "spur": [("leistungen", "Leistungen")], "stand": NEU,
          "title": "Erdwärmesonde bohren und anschliessen | Eco Green",
          "desc": "Was Eco Green für Ihre Erdwärmesonde übernimmt: Auslegung, Bewilligungsunterlagen, Bohrung, Einbau, Druckprobe und Anschluss bis in den Heizraum."}
     p = PFAD
     s["schema"] = [{"@type": "Service", "name": t.replace("&shy;", ""), "description": re.sub("<[^>]+>", "", x), "serviceType": "Erdwärmesonde", "provider": {"@id": ORG_ID},
-                    "areaServed": {"@type": "AdministrativeArea", "name": "Kanton Zürich"}} for t, x, _b in LEISTUNGEN]
+                    "areaServed": GEBIET} for t, x, _b in LEISTUNGEN]
     reihen = ""
     for i, (t, x, b) in enumerate(LEISTUNGEN):
         rechts = ""
@@ -632,7 +635,7 @@ def seite_leistungen():
                    "verteiler": "Sondenverteiler mit zwei Manometern"}[b]
             rechts = f'<div class="bild versatz">{foto(p, b, alt, sizes="(max-width: 900px) 100vw, 33vw")}</div>'
         reihen += f'<article class="leistung"><span class="nr">{i + 1:02d}</span><div class="inhalt"><h2>{t}</h2><p>{loese_links(x)}</p></div>{rechts}</article>'
-    body = seitenkopf(s, "Alles, was zur Erdsonde gehört.", "Wir übernehmen alles zwischen Ihrem Garten und dem Verteiler im Heizraum.") + f"""
+    body = seitenkopf(s, "Alles, was zur Erdsonde gehört.", f"Wir übernehmen alles zwischen Ihrem Garten und dem Verteiler im Heizraum. Für ein Einfamilienhaus rechnen Sie mit {PREIS_EFH}, je nach Tiefe und Untergrund.") + f"""
 <section class="sektion" data-shopify="leistungsliste"><div class="wrap raster">{reihen}</div></section>
 <section class="sektion dunkel" aria-labelledby="inst-h">
  <div class="wrap raster">
@@ -659,9 +662,9 @@ def seite_leistungen():
 
 def seite_ablauf():
     s = {"ziel": "ablauf", "ogbild": "og-ablauf", "preload": preload("aggregat-quer", "(max-width: 900px) 100vw, 33vw"), "spur": [("ablauf", "Ablauf")],
-         "stand": "2026-11-13",   # Kopfbild getauscht
+         "stand": NEU,   # Dauer und Baustellenregeln nach Antworten von Eco Green (13.11.2026: Kopfbild getauscht)
          "title": "Ablauf Erdsondenbohrung im Kanton Zürich | Eco Green",
-         "desc": "Wer wann was tut, von der Abklärung bis zur Übergabe: die Dauer jedes Schritts, die Bewilligung beim AWEL und unsere Regeln auf der Baustelle im Garten."}
+         "desc": "Rund sechs Wochen vom ersten Anruf bis zur fertigen Sonde: wer wann was tut, wie lange jeder Schritt dauert, die Bewilligung beim AWEL und die Baustelle."}
     p = PFAD
     sie = [
         "Sie schicken uns die fünf Angaben aus der E-Mail-Vorlage. Fotos vom Heizraum helfen uns.",
@@ -683,7 +686,7 @@ def seite_ablauf():
         f'<article class="phase"><div class="phase-kopf"><span class="nr">{i + 1:02d}</span><h2>{t}</h2><span class="mono">{dauer}</span></div>'
         f'<div class="phase-sie"><h3>Was Sie tun</h3><p>{sie[i]}</p></div><div class="phase-wir"><h3>Was wir tun</h3><p>{wir[i]}</p></div></article>'
         for i, (t, dauer, _wer, _x) in enumerate(SCHRITTE))
-    body = seitenkopf(s, "Ablauf einer Erdsondenbohrung.", "Die meiste Zeit braucht die Bewilligung. Gebohrt wird an wenigen Tagen.",
+    body = seitenkopf(s, "Ablauf einer Erdsondenbohrung.", "Vom ersten Anruf bis zur fertigen Sonde vergehen rund sechs Wochen. Die meiste Zeit braucht die Bewilligung.",
                       foto(p, "aggregat-quer", "Rotes Bohrgerät, Stromaggregat mit Eco-Green-Logo und Sondenrolle auf einem Bohrplatz", "Bohrplatz mit Bohrgerät und Stromaggregat.", lazy=False, prio=True, sizes="(max-width: 900px) 100vw, 33vw")) + f"""
 <section class="sektion" data-shopify="phasen"><div class="wrap raster">{phasen}</div></section>
 <section class="sektion hell" aria-labelledby="bew-h">
@@ -704,14 +707,13 @@ def seite_ablauf():
    <span class="label">Baustelle</span>
    <h2>Unsere Regeln vor Ort.</h2>
    <ul class="punkte" style="margin-top:32px">
-    <li>Gebohrt wird Montag bis Freitag, 07.00 bis 12.00 und 13.00 bis 18.00 Uhr.</li>
-    <li>An Wochenenden und Feiertagen bleibt das Gerät still.</li>
-    <li>Ihre Nachbarn erhalten eine Woche vor Bohrbeginn einen Brief mit Datum und Dauer.</li>
+    <li>Wir bohren an Werktagen.</li>
+    <li>Ihre Nachbarschaft informieren wir vor Bohrbeginn.</li>
     <li>Rasen und Zufahrt schützen wir mit Platten unter dem Gerät.</li>
     <li>Bohrschlamm und Bohrwasser fangen wir in Mulden auf und entsorgen sie nach den Vorgaben des Kantons.</li>
     <li>Sie haben eine Ansprechperson mit direkter Handynummer.</li>
    </ul>
-   <p class="quelle">Dauer von Bewilligung und Bohrung: <a href="{ES_BOHRUNG}" rel="noopener">EnergieSchweiz, Erdsondenbohrung</a>. Was Sie vor den Bohrtagen vorbereiten, steht im Beitrag <a href="{link('artikel:erdsondenbohrung-baustelle')}">Die Bohrtage im Garten</a>.</p>
+   <p class="quelle">Dauer der Bewilligung: <a href="{ES_BOHRUNG}" rel="noopener">EnergieSchweiz, Erdsondenbohrung</a>. Was Sie vor den Bohrtagen vorbereiten, steht im Beitrag <a href="{link('artikel:erdsondenbohrung-baustelle')}">Die Bohrtage im Garten</a>.</p>
   </div>
  </div>
 </section>
@@ -727,11 +729,11 @@ FOERDER_FAQ = [
     ("Wie viel Zeit habe ich nach der Zusage?",
      "<p>Zwei Jahre ab Datum der Zusicherung, um die Anlage zu bauen und den Abschluss einzureichen. Das Geld kommt 30 Tage nach dem Auszahlungsschreiben.</p>"),
     ("Gibt es mehr Geld ohne Frostschutzmittel?",
-     '<p>Ja. Für Sonden ohne Frostschutzmittel oder mit vollständiger, fossilfreier <a href="@artikel:erdsonde-lebensdauer-regeneration">Regeneration</a> zahlt der Kanton zusätzlich CHF 3\'000 plus CHF 100 pro kW über 15 kW. Ob sich das für Ihr Haus lohnt, hängt von Sondenlänge und Wärmebedarf ab. Wir rechnen beide Varianten.</p>'),
+     '<p>Ja. Für Sonden ohne Frostschutzmittel oder mit vollständiger, fossilfreier <a href="@artikel:erdsonde-lebensdauer-regeneration">Regeneration</a> zahlt der Kanton zusätzlich CHF 3\'000 plus CHF 100 pro kW über 15 kW. Ob sich das für Ihr Haus lohnt, hängt von Sondenlänge und Wärmebedarf ab. Wir bauen beide Varianten und rechnen Ihnen vor, welche sich lohnt.</p>'),
 ]
 
 def seite_foerderung():
-    s = {"ziel": "foerderung", "ogbild": "og-foerderung", "spur": [("foerderung", "Förderung")],
+    s = {"ziel": "foerderung", "ogbild": "og-foerderung", "spur": [("foerderung", "Förderung")], "stand": NEU,
          "title": "Förderbeitrag Erdwärmepumpe Zürich mit Rechner | Eco Green",
          "desc": "Was der Kanton Zürich an eine Erdwärmepumpe zahlt: CHF 6'800 bis 15 kW, die Bedingungen, die Unterlagen und ein Rechner. Gesuch vor der Bohrung."}
     p = PFAD
@@ -798,23 +800,22 @@ def seite_foerderung():
     return s, body
 
 
-PROJEKTE = [
-    ("Einfamilienhaus", "Regensdorf", "Ölheizung", "2 × 180 m", "Bohrung im Garten, Zufahrt über den Vorplatz"),
-    ("Einfamilienhaus", "Zürcher Unterland", "Ölheizung", "1 × 230 m", "Zufahrt zu eng, Gerät per Kran"),
-    ("Mehrfamilienhaus", "Furttal", "Gasheizung", "6 × 200 m", "Sondenfeld am Siedlungsrand"),
-    ("Neubau Doppelhaus", "Bezirk Dielsdorf", "keine, Neubau", "3 × 160 m", "Bohrung vor dem Aushub"),
-    ("Bauernhaus", "Zürcher Weinland", "Elektroheizung", "2 × 210 m", "Bohrung zwischen Bauernhaus und Wohnhaus"),
-    ("Reihenhaus", "Limmattal", "Ölheizung", "1 × 200 m", "eine Sonde für das ganze Haus"),
+# Ausgefuehrte Bohrungen, Angaben Mahissa Ganz-Yasri 30.11.2026, Bauherrschaft einverstanden.
+# Nur Gemeinde und Strasse, keine Hausnummer (Datenschutz). Jahr und alte Heizung nicht genannt, darum nicht aufgefuehrt.
+# Ueberholt seit 30.11.2026: sechs frei gewaehlte «Beispiele zur Orientierung» (Regensdorf, Unterland, Furttal usw.).
+PROJEKTE = [  # Gemeinde, Strasse, Sonden, Bohrmeter gesamt
+    ("Opfikon", "Mühlegasse", "7 × 135 m", "945 m"),
+    ("Uster", "Wildbergstrasse", "1 × 200 m und 2 × 300 m", "800 m"),
 ]
 
 def seite_referenzen():
     s = {"ziel": "referenzen", "ogbild": "og-referenzen", "preload": preload("maylin", "(max-width: 900px) 50vw, 25vw"), "spur": [("referenzen", "Baustellen")],
-         "stand": "2026-11-13",   # Galerie: Kompressor raus, Kran rein
+         "stand": NEU,   # ausgefuehrte Bohrungen statt Beispiele (13.11.2026: Kompressor raus, Kran rein)
          "title": "Baustellen: Erdsondenbohrungen im Kanton Zürich | Eco Green",
-         "desc": "Fotos von Baustellen von Eco Green und Beispiele zur Orientierung: wie viele Sonden und welche Tiefe ein Haus im Kanton Zürich je nach Grösse braucht."}
+         "desc": "Baustellen von Eco Green in Bildern und ausgeführte Erdsondenbohrungen im Kanton Zürich: Opfikon und Uster, mit Anzahl und Tiefe der Sonden bis 300 Meter."}
     p = PFAD
-    zeilen = "".join(f'<tr><td data-label="Objekt">{o}</td><td data-label="Region">{ort}</td><td data-label="Ersetzt">{alt}</td><td data-label="Sonden" class="zahl">{sonden}</td><td data-label="Besonderheit">{notiz}</td></tr>'
-                     for o, ort, alt, sonden, notiz in PROJEKTE)
+    zeilen = "".join(f'<tr><td data-label="Gemeinde">{ort}</td><td data-label="Strasse">{strasse}</td><td data-label="Sonden" class="zahl">{sonden}</td><td data-label="Bohrmeter" class="zahl">{meter}</td></tr>'
+                     for ort, strasse, sonden, meter in PROJEKTE)
     # Fotos vom 12.11.2026 (Mahissa Ganz-Yasri) zuerst, dazu vier von 2022. pos = Ausschnitt im Hochformat.
     # Kein Bild mit Aufkleber «gadola» (Entscheid Sinan 13.11.2026): Kompressor raus, dafuer der Kran.
     gal = "".join(foto(p, k, a, c, sizes="(max-width: 900px) 50vw, 25vw", lazy=i > 3, prio=i == 0, pos=pos) for i, (k, a, c, pos) in enumerate([
@@ -840,9 +841,9 @@ def seite_referenzen():
 </section>
 <section class="sektion hell" aria-labelledby="proj-h">
  <div class="wrap raster">
-  <div class="kopfzeile"><div><h2 id="proj-h">Beispiele zur Orientierung.</h2></div><p>Diese Zeilen sind Beispiele und keine Kundenprojekte. Sie zeigen, wie Sondenzahl und Tiefe mit dem Haus wechseln.</p></div>
+  <div class="kopfzeile"><div><h2 id="proj-h">Ausgeführte Bohrungen.</h2></div><p>Sieben Sonden zu 135 Metern oder drei bis 300 Meter tief: Anzahl und Tiefe richten sich nach Haus und Untergrund.</p></div>
   <div class="tabelle-rahmen"><table class="tabelle">
-   <thead><tr><th scope="col">Objekt</th><th scope="col">Region</th><th scope="col">Ersetzt</th><th scope="col">Sonden</th><th scope="col">Besonderheit</th></tr></thead>
+   <thead><tr><th scope="col">Gemeinde</th><th scope="col">Strasse</th><th scope="col">Sonden</th><th scope="col">Bohrmeter</th></tr></thead>
    <tbody>{zeilen}</tbody>
   </table></div>
  </div>
@@ -852,7 +853,7 @@ def seite_referenzen():
 
 
 def seite_ueber():
-    s = {"ziel": "ueber-uns", "ogbild": "og-ueber-uns", "preload": preload("team-quer", "(max-width: 900px) 100vw, 33vw"), "spur": [("ueber-uns", "Über uns")],
+    s = {"ziel": "ueber-uns", "ogbild": "og-ueber-uns", "preload": preload("team-quer", "(max-width: 900px) 100vw, 33vw"), "spur": [("ueber-uns", "Über uns")], "stand": NEU,
          "title": "Über uns: Eco Green GmbH, Pumpwerkstrasse 40, Regensdorf",
          "desc": "Eco Green GmbH bohrt Erdwärmesonden von der Pumpwerkstrasse 40 in Regensdorf aus. Mit eigenen Raupenbohrgeräten, eigenem Bohrteam und dem FWS-Gütesiegel."}
     p = PFAD
@@ -889,7 +890,6 @@ def seite_ueber():
   <div class="rechts">
    <ul class="namen">
     <li>Mahissa Ganz-Yasri</li>
-    <li>Etiènne Spruijt</li>
    </ul>
   </div>
  </div>
@@ -898,7 +898,7 @@ def seite_ueber():
  <div class="wrap raster">
   <div class="links"><h2 id="ort-h">Pumpwerk&shy;strasse 40, Regensdorf.</h2></div>
   <div class="rechts">
-   <p class="lead">Von hier sind Furttal, Zürcher Unterland und Limmattal schnell erreicht. Die Stadt Zürich auch.</p>
+   <p class="lead">Von hier sind Furttal, Zürcher Unterland und Limmattal schnell erreicht. Die Stadt Zürich und der Aargau auch.</p>
    <a class="weiter" href="{KARTE}" rel="noopener">Auf der Karte zeigen</a>
   </div>
  </div>
@@ -1446,15 +1446,18 @@ def llms():
 - Einsatzgebiet: {EINSATZ}
 - Förderung Kanton Zürich (Förderprogramm 2026): Erdwärmepumpe bis 15 kW CHF 6'800, darüber CHF 420 pro zusätzliches kW. Zusatzbeitrag CHF 3'000 plus CHF 100 pro kW über 15 kW für Sonden ohne Frostschutzmittel oder mit vollständiger Regeneration. Gesuch vor der Bohrung, ersetzt Öl-, Gas- oder Elektroheizung in bestehendem Gebäude. Der Kanton verlangt eine Bohrfirma mit gültigem Gütesiegel.
 - Bewilligung: gewässerschutzrechtliche Bewilligung des AWEL, eingereicht bei der Gemeinde. Unter 2.5 m Grenzabstand Zustimmung des Nachbarn.
-- Tiefe und Dauer: üblich 100 bis 300 m laut EnergieSchweiz, für 100 m mit Installation zwei bis drei Tage.
+- Tiefe und Dauer: üblich 100 bis 300 m laut EnergieSchweiz. Bei Eco Green dauert eine Sonde von 200 m rund zwei Tage, vom ersten Anruf bis zur fertigen Sonde vergehen rund sechs Wochen.
+- Preis: Einfamilienhaus {PREIS_EFH} als Richtwert, alles bis in den Heizraum, je nach Tiefe und Untergrund. Kran bei enger Zufahrt als eigener Posten.
+- Sonden ohne Frostschutzmittel oder mit Regeneration bietet Eco Green an.
+- Ausgeführte Bohrungen: Opfikon, Mühlegasse, 7 × 135 m. Uster, Wildbergstrasse, 1 × 200 m und 2 × 300 m.
 
 ## Seiten
 - [Start]({voll('')}): Heizungsersatz, Erdwärme, was Eco Green übernimmt, Gütesiegel, Förderrechner, häufige Fragen
 - [Leistungen]({voll('leistungen')}): Sondenauslegung bis Befüllung
 - [Ablauf]({voll('ablauf')}): sechs Schritte, Bewilligung, Baustellenregeln
 - [Förderung]({voll('foerderung')}): Beiträge, Bedingungen, Unterlagen, Rechner
-- [Baustellen]({voll('referenzen')}): Fotos von Baustellen und Geräten, Beispiele zur Orientierung (keine Kundenprojekte)
-{rat_seite}- [Über uns]({voll('ueber-uns')}): Firma, Gütesiegel, Personen
+- [Baustellen]({voll('referenzen')}): Fotos von Baustellen und Geräten, ausgeführte Bohrungen in Opfikon und Uster
+{rat_seite}- [Über uns]({voll('ueber-uns')}): Firma, Gütesiegel, Geschäftsleitung
 - [Kontakt]({voll('kontakt')}): Telefon, E-Mail, Angaben für die Erstabklärung
 {rat}"""
 
