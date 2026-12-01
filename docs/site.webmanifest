@@ -1,10 +1,17 @@
 {
+ "id": "/eco-green-website/",
  "name": "Eco Green Erdwärmesonden",
  "short_name": "Eco Green",
  "lang": "de-CH",
+ "dir": "ltr",
+ "description": "Erdsondenbohrungen für Wärmepumpen im Kanton Zürich und Aargau. Eco Green GmbH, Regensdorf.",
  "start_url": "/eco-green-website/",
  "scope": "/eco-green-website/",
  "display": "standalone",
+ "categories": [
+  "business",
+  "utilities"
+ ],
  "background_color": "#FFFFFF",
  "theme_color": "#29662F",
  "icons": [

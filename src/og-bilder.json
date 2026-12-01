@@ -1,0 +1,22 @@
+{
+ "start": "2026-12-01|['Erdwärmesonden', 'für Ihre Wärmepumpe.']|garten|0.4|None",
+ "leistungen": "2026-12-01|['Leistungen', 'bis in den Heizraum.']|verteiler-14|0.5|None",
+ "ablauf": "2026-12-01|['In sechs Schritten', 'zur Erdwärme.']|feld2|0.5|None",
+ "foerderung": "2026-12-01|[\"CHF 6'800\", 'vom Kanton Zürich.']|maylin|0.5|None",
+ "referenzen": "2026-12-01|['Baustellen', 'im Kanton Zürich.']|feld|0.5|None",
+ "ueber-uns": "2026-12-01|['Von Regensdorf', 'in Ihren Garten.']|rot-logo|0.5|None",
+ "kontakt": "2026-12-01|['Offerte anfragen', '044 400 20 20']|bohrmeister|0.4|None",
+ "impressum": "2026-12-01|['Impressum', 'Eco Green GmbH.']|aggregat|0.5|None",
+ "datenschutz": "2026-12-01|['Datenschutz.', 'Ohne Cookies.']|herbst|0.5|None",
+ "ratgeber": "2026-12-01|['Ratgeber', 'Erdwärmesonde.']|team|0.45|RATGEBER · ERDWÄRMESONDEN",
+ "ratgeber-erdsonde-kosten": "2026-12-01|Was kostet eine Erdsondenbohrung?|efh|0.45|RATGEBER · ERDWÄRMESONDEN",
+ "ratgeber-erdsonde-oder-luft-wasser-waermepumpe": "2026-12-01|Erdsonde oder Luft-Wasser-Wärmepumpe im Vergleich|garten|0.45|RATGEBER · ERDWÄRMESONDEN",
+ "ratgeber-erdsonde-bewilligung-zuerich": "2026-12-01|Bewilligung für eine Erdwärmesonde im Kanton Zürich|hang|0.45|RATGEBER · ERDWÄRMESONDEN",
+ "ratgeber-waermenutzungsatlas-zuerich": "2026-12-01|Wärmenutzungsatlas Zürich: So lesen Sie die Karte für Ihre Parzelle|dorf|0.45|RATGEBER · ERDWÄRMESONDEN",
+ "ratgeber-foerderung-heizungsersatz-2027": "2026-12-01|Gibt es 2027 noch Fördergeld für die Erdwärmepumpe?|aggregat|0.45|RATGEBER · ERDWÄRMESONDEN",
+ "ratgeber-erdsonde-tiefe": "2026-12-01|Wie tief wird eine Erdsonde gebohrt?|sondenkopf|0.45|RATGEBER · ERDWÄRMESONDEN",
+ "ratgeber-erdsondenbohrung-baustelle": "2026-12-01|Erdsondenbohrung: Was an den Bohrtagen bei Ihnen passiert|team-nah|0.45|RATGEBER · ERDWÄRMESONDEN",
+ "ratgeber-erdsonde-lebensdauer-regeneration": "2026-12-01|Wie lange hält eine Erdsonde?|verteiler-14|0.45|RATGEBER · ERDWÄRMESONDEN",
+ "ratgeber-guetesiegel-erdwaermesonden-bohrfirma": "2026-12-01|Das FWS-Gütesiegel für Erdwärmesonden-Bohrfirmen erklärt|team|0.45|RATGEBER · ERDWÄRMESONDEN",
+ "ratgeber-heizungsersatz-zuerich-energiegesetz": "2026-12-01|Heizungsersatz im Kanton Zürich: was das Energiegesetz verlangt|maylin|0.45|RATGEBER · ERDWÄRMESONDEN"
+}

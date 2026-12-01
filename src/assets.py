@@ -281,6 +281,101 @@ def og_artikel(name, titel, fotokey, ziel=None):
     im.save(ziel / f"{name}.jpg", "JPEG", quality=86, optimize=True, progressive=True)
 
 
+def og_karte(ziel_datei, zeilen, fotokey, label="ERDSONDENBOHRUNGEN · REGENSDORF ZH", oben=0.45, gruen_ab=None):
+    """Teilen-Bild 1200 x 630 (seit 01.12.2026 fuer alle Seiten und Artikel gleich gesetzt).
+    Links Logo, Monozeile, Titel (letzte Zeile oder ab gruen_ab gruen), unten Siegelkasten und Domain.
+    Rechts ein Foto von Eco Green im selben Ausschnitt wie auf der Website (foto_quelle).
+    zeilen: Liste fester Zeilen oder ein Text, der umbrochen wird. Alles Wichtige liegt im mittleren
+    Bereich 1080 x 566, damit X, LinkedIn und WhatsApp nichts abschneiden."""
+    W, H, FW = 1200, 630, 500
+    im = Image.new("RGB", (W, H), KALK)
+    d = ImageDraw.Draw(im)
+    foto = ImageOps.fit(foto_quelle(fotokey), (FW, H), Image.LANCZOS, centering=(0.5, oben))
+    im.paste(foto, (W - FW, 0))
+    d.rectangle([W - FW, 0, W - FW + 7, H], fill=GRUEN)          # Kante zwischen Text und Bild
+    ttf = HIER / "schibsted.ttf"
+    def schrift(px, wght):
+        f = ImageFont.truetype(str(ttf), px)
+        try:
+            f.set_variation_by_axes([wght])
+        except Exception:
+            pass
+        return f
+    mono = ImageFont.truetype(str(HIER / "plexmono500.ttf"), 22)
+    logo = Image.open(ROH / "logo_Ecogreen_1.png").convert("RGBA")
+    logo = logo.crop(logo.getbbox())
+    logo.thumbnail((236, 100), Image.LANCZOS)
+    im.paste(logo, (64, 52), logo)
+    d.text((66, 186), label, font=mono, fill=GRUEN)
+    breite = W - FW - 62 - 36
+    feste = isinstance(zeilen, (list, tuple))
+    # Woerter mit Bindestrich duerfen nach dem Bindestrich umbrechen (Erdwärmesonden-Bohrfirmen)
+    teile = []
+    for wort in ([] if feste else zeilen.split()):
+        stuecke = wort.split("-")
+        for j, st in enumerate(stuecke):
+            teile.append((st + ("-" if j < len(stuecke) - 1 else ""), j == 0))
+    for px in range(84, 40, -2):
+        t = schrift(px, 820)
+        if feste:
+            z = list(zeilen)
+        else:
+            z, akt = [], ""
+            for st, neu_wort in teile:
+                probe = (akt + (" " if neu_wort and akt else "") + st)
+                if d.textlength(probe, font=t) <= breite or not akt:
+                    akt = probe
+                else:
+                    z.append(akt)
+                    akt = st
+            z.append(akt)
+        zh = int(px * 1.08)
+        if len(z) <= 3 and len(z) * zh <= 236 and all(d.textlength(x, font=t) <= breite for x in z):
+            break
+    y0 = 222 + max(0, 250 - len(z) * zh) // 2
+    gruen = gruen_ab if gruen_ab is not None else len(z) - 1
+    for i, zeile in enumerate(z):
+        d.text((62, y0 + i * zh), zeile, font=t, fill=GRUEN if i >= gruen else TINTE)
+    siegel = "FWS-GÜTESIEGEL FÜR BOHRFIRMEN"
+    sw = int(d.textlength(siegel, font=mono))
+    x, y, h = 64, 500, 64
+    d.rectangle([x, y, x + sw + 40, y + h], fill=GRUEN)
+    d.text((x + 20, y + 19), siegel, font=mono, fill=(255, 255, 255))
+    d.text((x + sw + 64, y + 19), "eco-green.ch", font=mono, fill=TINTE)
+    ziel_datei = Path(ziel_datei)
+    ziel_datei.parent.mkdir(parents=True, exist_ok=True)
+    im.save(ziel_datei, "JPEG", quality=84, optimize=True, progressive=True, subsampling="4:2:0")
+
+
+def icons_neu(docs=None):
+    """Favicon-Satz aus dem Original-Logo (4906 px), seit 01.12.2026: ICO mit 16, 32, 48 je einzeln
+    verkleinert und leicht nachgeschaerft, PNG 96 fuer Google, apple-touch 180, 192, 512, maskable 512
+    (Blatt im inneren Kreis mit 40 Prozent Radius), Logo 600 x 600 auf Weiss fuer das Schema."""
+    docs = Path(docs) if docs else OUT
+    img = docs / "img"
+    src = Image.open(ROH / "logo-eco-green.png").convert("RGB")
+    def klein(px, schaerfe=True):
+        k = src.resize((px, px), Image.LANCZOS)
+        return k.filter(ImageFilter.UnsharpMask(radius=0.5, percent=35, threshold=2)) if (schaerfe and px <= 16) else k
+    ico = [klein(s) for s in (16, 32, 48)]
+    ico[2].save(docs / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)], append_images=ico[:2])
+    klein(96).save(docs / "favicon-96x96.png", optimize=True)
+    klein(180, False).save(docs / "apple-touch-icon.png", optimize=True)
+    klein(192, False).save(img / "icon-192.png", optimize=True)
+    klein(512, False).save(img / "icon-512.png", optimize=True)
+    gruen = src.getpixel((8, 8))
+    m = Image.new("RGB", (512, 512), gruen)
+    k = src.resize((372, 372), Image.LANCZOS)   # Blatt reicht bis 0.485 der Kante, 372 px bleibt sicher im Kreis r = 205
+    m.paste(k, (70, 70))
+    m.save(img / "icon-maskable-512.png", optimize=True)
+    logo = Image.open(ROH / "logo_Ecogreen_1.png").convert("RGBA")
+    logo = logo.crop(logo.getbbox())
+    logo.thumbnail((520, 520), Image.LANCZOS)
+    q = Image.new("RGB", (600, 600), (255, 255, 255))
+    q.paste(logo, ((600 - logo.width) // 2, (600 - logo.height) // 2), logo)
+    q.save(img / "logo-600.png", optimize=True)
+
+
 if __name__ == "__main__":
     import json, sys
     if "--fotos-neu" in sys.argv:

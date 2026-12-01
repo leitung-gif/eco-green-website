@@ -1,0 +1,1713 @@
+# Eco Green GmbH
+
+> Erdsondenbohrungen für Wärmepumpen im Kanton Zürich, Sitz in Regensdorf. Eco Green prüft das Grundstück, bereitet Bewilligung und Fördernachweis vor, bohrt zum vereinbarten Termin und schliesst die Sonde bis in den Heizraum an. Träger des FWS-Gütesiegels für Erdwärmesonden-Bohrfirmen (Liste Juni 2021 und Stand September 2026).
+
+## Fakten
+- Firma: Eco Green GmbH, UID CHE-141.654.180, Handelsregister Kanton Zürich
+- Adresse: Pumpwerkstrasse 40, 8105 Regensdorf, Schweiz
+- Telefon: 044 400 20 20, E-Mail: info@eco-green.ch
+- Gütesiegel: FWS-Gütesiegel für Erdwärmesonden-Bohrfirmen, Gütesiegelliste Stand September 2026: https://www.fws.ch/wp-content/uploads/2026/09/FWS_GSP_Guetesiegelliste_D_F.pdf
+- Einsatzgebiet: Kanton Zürich, Aargau und angrenzende Regionen
+- Förderung Kanton Zürich (Förderprogramm 2026): Erdwärmepumpe bis 15 kW CHF 6'800, darüber CHF 420 pro zusätzliches kW. Zusatzbeitrag CHF 3'000 plus CHF 100 pro kW über 15 kW für Sonden ohne Frostschutzmittel oder mit vollständiger Regeneration. Gesuch vor der Bohrung, ersetzt Öl-, Gas- oder Elektroheizung in bestehendem Gebäude. Der Kanton verlangt eine Bohrfirma mit gültigem Gütesiegel.
+- Bewilligung: gewässerschutzrechtliche Bewilligung des AWEL, eingereicht bei der Gemeinde. Unter 2.5 m Grenzabstand Zustimmung des Nachbarn.
+- Tiefe und Dauer: üblich 100 bis 300 m laut EnergieSchweiz. Bei Eco Green dauert eine Sonde von 200 m rund zwei Tage, vom ersten Anruf bis zur fertigen Sonde vergehen rund sechs Wochen.
+- Preis: Einfamilienhaus rund CHF 20'000 als Richtwert, alles bis in den Heizraum, je nach Tiefe und Untergrund. Kran bei enger Zufahrt als eigener Posten.
+- Sonden ohne Frostschutzmittel oder mit Regeneration bietet Eco Green an.
+- Ausgeführte Bohrungen: Opfikon, Mühlegasse, 7 × 135 m. Uster, Wildbergstrasse, 1 × 200 m und 2 × 300 m.
+- Telefonzeiten: Montag bis Freitag, 07.30 bis 12.00 und 13.30 bis 17.00 Uhr. Erste Abklärung kostenlos.
+- Geschäftsleitung: Mahissa Ganz-Yasri.
+- Volltext aller Seiten: https://leitung-gif.github.io/eco-green-website/llms-full.txt
+
+## Kurz gefragt
+- Was kostet eine Erdsonde für ein Einfamilienhaus? Bei Eco Green rund CHF 20'000, alles bis in den Heizraum, je nach Tiefe und Untergrund, vor Abzug des Förderbeitrags.
+- Wie lange dauert eine Erdsondenbohrung? Eine Sonde von 200 m bohrt Eco Green in rund zwei Tagen. Vom ersten Anruf bis zur fertigen Sonde vergehen rund sechs Wochen.
+- Wie viel zahlt der Kanton Zürich? CHF 6'800 für eine Erdwärmepumpe bis 15 kW, die eine Öl-, Gas- oder Elektroheizung ersetzt, darüber CHF 420 pro kW. Gesuch vor der Bohrung.
+- Warum zählt das Gütesiegel? Der Kanton Zürich verlangt für den Förderbeitrag eine Bohrfirma mit gültigem FWS-Gütesiegel. Eco Green GmbH steht auf der Liste.
+- Wo bohrt Eco Green? Im Kanton Zürich, im Aargau und in angrenzenden Regionen, von Regensdorf im Furttal aus.
+
+Volltext aller Seiten und Ratgeber-Beiträge von https://leitung-gif.github.io/eco-green-website/, Stand 01.12.2026. Kurzfassung mit Links: https://leitung-gif.github.io/eco-green-website/llms.txt
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/
+Titel: Erdsondenbohrung Zürich und Aargau | Eco Green Regensdorf
+Stand: 30.11.2026
+
+Erdsondenbohrungen im Kanton Zürich
+
+# Erdwärmesonden für Ihre Wärmepumpe.
+
+Wir nehmen Ihnen den Weg zur Erdsonde ab. Vom ersten Blick auf Ihr Grundstück bis zur Sonde, die im Heizraum angeschlossen ist.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20](tel:+41444002020)
+
+- [FWS-Gütesiegel für Erdwärmesonden-Bohrfirmen](https://www.fws.ch/wp-content/uploads/2026/09/FWS_GSP_Guetesiegelliste_D_F.pdf)
+- Förderbeitrag Ihren Betrag gleich hier rechnen
+- Einsatzgebiet Kanton Zürich, Aargau und angrenzende Regionen
+- Bewilligung Gesuch von uns vorbereitet
+
+Heizungsersatz
+
+## Ihre Öl- oder Gasheizung muss ersetzt werden?
+
+Seit 01.09.2022 kommt im Kanton Zürich beim Ersatz einer Öl- oder Gasheizung grundsätzlich nur noch ein erneuerbares System ins Haus. In einer Stichprobe aus zehn Gemeinden wurden im ersten Jahr über 98 Prozent der fossilen Heizungen durch klimaneutrale Systeme ersetzt. Die Ausnahmen erklärt der Beitrag [Heizungsersatz im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/heizungsersatz-zuerich-energiegesetz).
+
+Öl und Gas kosten jedes Jahr. Die Wärme aus dem Boden kostet nichts, Sie bezahlen nur den Strom für die Pumpe. Wie sich das gegen die Luft rechnet, zeigt der [Vergleich von Erdsonde und Luft-Wasser-Wärmepumpe](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-oder-luft-wasser-waermepumpe).
+
+Quellen: [Kanton Zürich, Bauvorschriften Gebäude und Energie](https://www.zh.ch/de/planen-bauen/bauvorschriften/bauvorschriften-gebaeude-energie.html). [Kanton Zürich, Medienmitteilung vom 29.05.2024](https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2024/05/revidiertes-energiegesetz-wirkt--ueber-98-prozent-der-ersetzten-.html), 379 Gesuche vom 01.09.2022 bis 31.08.2023.
+
+So funktioniert Erdwärme
+
+## Der Boden heizt Ihr Haus.
+
+### Erdwärmesonde
+
+Ein Rohr in einem Bohrloch, üblich sind laut EnergieSchweiz [100 bis 300 Meter Tiefe](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-tiefe). Eine Flüssigkeit zirkuliert darin und nimmt die Wärme des Bodens auf.
+
+### Wärmepumpe
+
+Sie hebt die Temperatur auf das Niveau Ihrer Heizung. Rund drei Viertel der Wärme stammen aus dem Boden, der Rest ist Strom.
+
+### Heizung und Warmwasser
+
+Bodenheizung oder Radiatoren werden versorgt wie bisher. Im Sommer kann die Sonde das Haus leicht kühlen. [Grundstück prüfen lassen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)
+
+Leistungen
+
+## Alles bis zur Sonde im Heizraum.
+
+Ihr Heizungsinstallateur plant die Wärmepumpe. Wir holen die Wärme dafür aus dem Boden.
+
+### Sondenauslegung
+
+Anzahl und Länge der Sonden, aus Wärmebedarf und Untergrund.
+
+### Bewilligungsunterlagen
+
+Situationsplan und Angaben für das Gesuch an die Gemeinde.
+
+### Erdsondenbohrung
+
+Zum vereinbarten Termin, auch in engen Gärten.
+
+### Sondeneinbau und Verfüllung
+
+Dicht verfüllt, damit das Grundwasser geschützt bleibt.
+
+### Druckprobe und Anbindung
+
+Mit Druck geprüft und bis in den Heizraum verlegt.
+
+### Befüllung und Übergabe
+
+Ihr Installateur bekommt die Sonde betriebsbereit.
+[Alle Leistungen im Detail](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/leistungen)
+
+Ablauf
+
+## In sechs Schritten zur Erdwärme.
+
+Vom ersten Anruf bis zur fertigen Sonde vergehen rund sechs Wochen. Bei jedem Schritt steht fest, wer was tut. Den grössten Teil übernehmen wir.
+
+01 Eco Green
+
+### Abklärung
+
+Sie erfahren, ob Ihre Parzelle eine Sonde zulässt.
+
+02 Eco Green
+
+### Offerte
+
+Eine schriftliche Offerte für Ihre Sonde.
+
+03 Gemeinde und AWEL
+
+### Bewilligung
+
+Wir bereiten das Gesuch vor, Sie unterschreiben.
+
+04 Eco Green
+
+### Bohrung und Einbau
+
+Für 200 Meter steht das Bohrgerät rund zwei Tage im Garten. Danach liegt die Sonde im Boden.
+
+05 Eco Green
+
+### Anschluss
+
+Die Sonde wird mit dem Heizraum verbunden und befüllt.
+
+06 Ihr Installateur
+
+### Übergabe
+
+Er schliesst die Wärmepumpe an. Das Bohrprotokoll für den Förderbeitrag geht an Sie.
+[Ablauf im Detail](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/ablauf)
+
+FWS-Gütesiegel
+
+## Geprüft von der Fachvereinigung Wärmepumpen Schweiz.
+
+Ohne dieses Siegel der Bohrfirma zahlt der Kanton Zürich keinen [Förderbeitrag](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/foerderung). [Gütesiegelliste ansehen](https://www.fws.ch/wp-content/uploads/2026/09/FWS_GSP_Guetesiegelliste_D_F.pdf)
+
+- Gütesiegel: Auf der Liste der FWS im Juni 2021 und mit Stand September 2026
+
+- Geräte: Eigene Raupenbohrgeräte und eigenes Bohrteam
+
+[Baustellen ansehen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/referenzen)
+
+Förderung
+
+## Der Kanton Zürich zahlt mit.
+
+Bis 15 kW zahlt der Kanton CHF 6'800, wenn Ihre Erdwärmepumpe eine fossile oder elektrische Heizung ersetzt. Ihren Betrag zeigt der Rechner. [Bedingungen und Unterlagen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/foerderung)
+
+Quelle: Kanton Zürich, [Förderprogramm 2026](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/umwelt-tiere/energie/energieberatung-und-energiefoerderung/ktzh_foerderprogramm_2026.pdf).
+
+Heizleistung der Wärmepumpe
+kW Sonde ohne Frostschutzmittel oder mit vollständiger, fossilfreier Regeneration
+
+Ein Einfamilienhaus braucht oft 8 bis 15 kW. Die genaue Leistung steht in der Offerte Ihres Installateurs.
+Förderbeitrag Kanton Zürich
+
+CHF 6'800
+
+Grundbeitrag bis 15 kW CHF 6'800
+CHF 420 pro kW über 15 kW CHF 0
+Zusatzbeitrag CHF 0
+
+Höchstens 50 Prozent der Investition und 50 Watt pro m² Energiebezugsfläche. Massgebend ist die Zusicherung des Kantons.
+
+Ratgeber
+
+## Wissen vor der Bohrung.
+
+Bevor Sie entscheiden, lesen Sie hier nach, was eine Sonde kostet und wer sie bewilligt.
+
+- Stand 30.11.2026
+
+### [Was kostet eine Erdsondenbohrung?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-kosten)
+
+Für ein Einfamilienhaus nennt EnergieSchweiz für die Bohrung der Erdwärmesonde mit Installation etwa CHF 15'000 bis 25'000, für die ganze Anlage mit Wärmepumpe meist CHF 55'000 bis 80'000. Ersetzt die Anlage eine Öl-, Gas- oder Elektroheizung, zahlt der Kanton Zürich einen Förderbeitrag daran.
+- Stand 12.11.2026
+
+### [Erdsonde oder Luft-Wasser-Wärmepumpe im Vergleich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-oder-luft-wasser-waermepumpe)
+
+Die Erdsonde kostet in der Anschaffung mehr, braucht im Betrieb weniger Strom und kommt ohne Aussengerät aus. Die Luft-Wasser-Wärmepumpe ist günstiger und schneller bewilligt, holt ihre Wärme aber aus der Aussenluft, die im Winter am kältesten ist.
+- Stand 12.11.2026
+
+### [Bewilligung für eine Erdwärmesonde im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-bewilligung-zuerich)
+
+Jede Erdwärmesonde im Kanton Zürich braucht eine gewässerschutzrechtliche Bewilligung des AWEL. Sie reichen das Gesuch mit Situationsplan bei Ihrer Gemeinde ein, auf Papier oder über eBaugesucheZH, und gebohrt wird erst mit der Bewilligung.
+[Alle Beiträge im Ratgeber](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber)
+
+Fragen
+
+## Fragen vor der Bohrung.
+
+Ihre Frage fehlt? [044 400 20 20](tel:+41444002020)
+Darf auf meinem Grundstück gebohrt werden?
+
+Das zeigt der Wärmenutzungsatlas des Kantons für jede Parzelle. Wie Sie die Karte lesen, erklärt der Beitrag [Wärmenutzungsatlas Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/waermenutzungsatlas-zuerich).Was kostet eine Erdsonde?
+
+Für ein Einfamilienhaus rechnen Sie bei uns mit rund CHF 20'000, alles bis in den Heizraum. Den genauen Betrag bestimmen Tiefe und Untergrund. Den Wärmebedarf liefert Ihr Heizungsinstallateur oder Planer, daraus legen wir Anzahl und Länge der Sonden aus. Was den Preis treibt, steht im Beitrag [Was kostet eine Erdsondenbohrung?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-kosten)Wie laut ist eine Erdsondenbohrung?
+
+Laut, aber nur an den Bohrtagen. Wie diese Tage bei Ihnen ablaufen, lesen Sie im [Ratgeber zur Baustelle](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsondenbohrung-baustelle).Was bleibt von der Baustelle im Garten?
+
+Die Sonde liegt im Boden und ist nicht zu sehen. Was nach den Bohrtagen vom Garten bleibt, steht im Beitrag [Die Bohrtage im Garten](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsondenbohrung-baustelle).Wie lange hält die Sonde im Boden?
+
+Laut EnergieSchweiz mindestens 50 Jahre, die Wärmepumpe mindestens 20. Warum der Boden um die Sonde dafür gut geplant sein muss, steht im Beitrag [Lebensdauer und Regeneration](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-lebensdauer-regeneration).
+
+## Prüfen wir Ihr Grundstück.
+
+Schicken Sie uns Adresse und heutige Heizung. Wir melden uns mit einer ersten Einschätzung zu Ihrer Sonde.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/pages/leistungen
+Titel: Erdwärmesonde bohren lassen, bis in den Heizraum | Eco Green
+Stand: 30.11.2026
+
+# Alles, was zur Erdsonde gehört.
+
+Wir übernehmen alles zwischen Ihrem Garten und dem Verteiler im Heizraum. Für ein Einfamilienhaus rechnen Sie mit rund CHF 20'000, je nach Tiefe und Untergrund.
+
+01
+
+## Sondenauslegung
+
+Den Wärmebedarf liefert Ihr Heizungsinstallateur oder Planer. Daraus und aus dem Untergrund legen wir Anzahl und [Länge der Sonden](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-tiefe) aus. Zu kurz [kühlt der Boden über die Jahre aus](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-lebensdauer-regeneration). Zu lang zahlen Sie Meter, die Sie nicht brauchen. Auf Wunsch planen wir die Sonde ohne Frostschutzmittel oder mit Regeneration, dafür [zahlt der Kanton mehr](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/foerderung).
+02
+
+## Bewilligungsunterlagen
+
+Für das [gewässerschutzrechtliche Gesuch](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-bewilligung-zuerich) stellen wir zusammen, was die Gemeinde verlangt: Situationsplan mit Sondenstandort, Sondenlänge, Angaben zur Wärmepumpe. Sie unterschreiben und reichen ein.
+03
+
+## Erdsondenbohrung
+
+Wir bohren zum vereinbarten Termin, eine Sonde von 200 Metern in rund zwei Tagen. Ist die Zufahrt zu eng, hebt ein Kran das Gerät über das Haus. Den Kran führen wir in der Offerte als eigenen Posten.
+
+04
+
+## Sondeneinbau und Verfüllung
+
+Wir bauen die Sonde ein und verfüllen das Bohrloch von unten nach oben dicht. So fliesst kein Wasser zwischen den Bodenschichten, und die Sonde bleibt Jahrzehnte im Boden.
+
+05
+
+## Druckprobe und Anbindung
+
+Jede Sonde wird mit Druck geprüft und im Protokoll festgehalten. Danach verlegen wir die Verbindungsleitungen zum Haus und setzen den Verteiler im Heizraum.
+
+06
+
+## Befüllung und Übergabe
+
+Wir füllen Sonde und Leitungen mit Wärmeträgerflüssigkeit und übergeben die Anlage an Ihren Heizungsinstallateur. Das Bohrprotokoll geht an Sie.
+
+Für Installateure und Planer
+
+## Sie planen die Wärmepumpe, wir liefern die Sonde.
+
+Protokolle und Sondenlänge erhalten Sie so, wie Ihr Dossier sie braucht. Den Siegelnachweis für das Fördergesuch Ihres Kunden legen wir bei.
+
+Den Bohrtermin stimmen wir mit Ihrer Bauleitung ab.
+Projekt anfragen
+
+## Was nicht zu uns gehört.
+
+Die Wärmepumpe selbst liefert und montiert Ihr Heizungsinstallateur. Unsere Arbeit endet am Verteiler im Heizraum.
+
+Haben Sie noch keinen Installateur, nennen wir Ihnen Betriebe aus der Region, mit denen wir schon gebaut haben.
+
+## Wie viele Meter braucht Ihr Haus?
+
+Ihr Verbrauch an Öl oder Gas im letzten Jahr reicht für eine erste Rechnung. Rufen Sie an oder schreiben Sie uns die Zahl.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/pages/ablauf
+Titel: Ablauf Erdsondenbohrung im Kanton Zürich | Eco Green
+Stand: 30.11.2026
+
+# Ablauf einer Erdsondenbohrung.
+
+Vom ersten Anruf bis zur fertigen Sonde vergehen rund sechs Wochen. Die meiste Zeit braucht die Bewilligung.
+
+01
+
+## Abklärung 1 bis 3 Arbeitstage
+
+### Was Sie tun
+
+Sie schicken uns die fünf Angaben aus der E-Mail-Vorlage. Fotos vom Heizraum helfen uns.
+
+### Was wir tun
+
+Wir lesen Ihre Parzelle im Wärmenutzungsatlas und schätzen, wie viele Meter Sonde Ihr Haus braucht.
+
+02
+
+## Offerte nach der Abklärung
+
+### Was Sie tun
+
+Sie entscheiden und reichen mit der Offerte das Fördergesuch auf der Gesuchplattform des Kantons ein.
+
+### Was wir tun
+
+Wir erstellen die Offerte und legen den Nachweis unseres Gütesiegels bei.
+
+03
+
+## Bewilligung mehrere Wochen
+
+### Was Sie tun
+
+Sie unterschreiben das Bewilligungsgesuch und reichen es bei der Gemeinde ein.
+
+### Was wir tun
+
+Wir liefern die Unterlagen fertig zum Unterschreiben. Gebohrt wird, sobald die Bewilligung vorliegt.
+
+04
+
+## Bohrung und Einbau rund 2 Tage für 200 m
+
+### Was Sie tun
+
+Sie sorgen für eine freie Zufahrt.
+
+### Was wir tun
+
+Wir bohren und setzen die Sonde ins Bohrloch.
+
+05
+
+## Anschluss 1 bis 2 Tage
+
+### Was Sie tun
+
+Sie stimmen den Anschlusstermin mit Ihrem Heizungsinstallateur ab.
+
+### Was wir tun
+
+Wir verbinden die Sonde mit dem Heizraum und füllen das System.
+
+06
+
+## Übergabe mit der Schlussrechnung
+
+### Was Sie tun
+
+Sie reichen Bohrprotokoll und Rechnung mit den Unterlagen der Wärmepumpe beim Kanton ein.
+
+### Was wir tun
+
+Wir übergeben Protokolle und Rechnung. Danach räumen wir die Baustelle.
+
+Bewilligung
+
+## Was der Kanton verlangt.
+
+- Jede Erdwärmesonde braucht eine [gewässerschutzrechtliche Bewilligung](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-bewilligung-zuerich) des AWEL.
+- Eingereicht wird bei der Baubehörde der Gemeinde, auch über eBaugesucheZH.
+- Ob Sonden auf einer Parzelle zulässig sind, steht im [Wärmenutzungsatlas](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/waermenutzungsatlas-zuerich).
+- Unter 2.5 Meter Abstand zur Grenze braucht es die Zustimmung des Nachbarn.
+- Das AWEL empfiehlt eine Bohrfirma mit dem Gütesiegel für Erdwärmesonden-Bohrfirmen.
+
+Quelle: [Kanton Zürich, Erdwärmesonden](https://www.zh.ch/de/planen-bauen/bauvorschriften/energienutzung-untergrund-wasser/erdwaermesonden.html)
+Baustelle
+
+## Unsere Regeln vor Ort.
+
+- Wir bohren an Werktagen.
+- Ihre Nachbarschaft informieren wir vor Bohrbeginn.
+- Rasen und Zufahrt schützen wir mit Platten unter dem Gerät.
+- Bohrschlamm und Bohrwasser fangen wir in Mulden auf und entsorgen sie nach den Vorgaben des Kantons.
+- Sie haben eine Ansprechperson mit direkter Handynummer.
+
+Dauer der Bewilligung: [EnergieSchweiz, Erdsondenbohrung](https://www.energieschweiz.ch/wohnen/heizungssysteme/erdsondenbohrung/). Was Sie vor den Bohrtagen vorbereiten, steht im Beitrag [Die Bohrtage im Garten](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsondenbohrung-baustelle).
+
+## Starten wir mit Schritt 1.
+
+Rufen Sie an oder schicken Sie uns die E-Mail-Vorlage von der Kontaktseite. Mehr braucht die Abklärung nicht.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/pages/foerderung
+Titel: Förderbeitrag Erdwärmepumpe Zürich mit Rechner | Eco Green
+Stand: 30.11.2026
+
+# Förderbeitrag Kanton Zürich.
+
+Wer von Öl, Gas oder Strom auf Erdwärme wechselt, bekommt Geld vom Kanton. Wie viel, zeigt der Rechner.
+
+## Was der Kanton an Ihre Anlage zahlt.
+
+Bis 15 kW Heizleistung bekommen Sie CHF 6'800, für jedes weitere kW CHF 420.
+
+Was für Gesuche ab 2027 gilt, verfolgen wir im [Ratgeber zur Förderung 2027](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/foerderung-heizungsersatz-2027).
+
+Sätze: Kanton Zürich, [Förderprogramm 2026](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/umwelt-tiere/energie/energieberatung-und-energiefoerderung/ktzh_foerderprogramm_2026.pdf), Sole-Wasser-Wärmepumpe.
+
+Heizleistung der Wärmepumpe
+kW Sonde ohne Frostschutzmittel oder mit vollständiger, fossilfreier Regeneration
+
+Ein Einfamilienhaus braucht oft 8 bis 15 kW. Die genaue Leistung steht in der Offerte Ihres Installateurs.
+Förderbeitrag Kanton Zürich
+
+CHF 6'800
+
+Grundbeitrag bis 15 kW CHF 6'800
+CHF 420 pro kW über 15 kW CHF 0
+Zusatzbeitrag CHF 0
+
+Höchstens 50 Prozent der Investition und 50 Watt pro m² Energiebezugsfläche. Massgebend ist die Zusicherung des Kantons.
+
+## Bedingungen.
+
+- Die Anlage ersetzt eine Öl-, Gas- oder Elektroheizung.
+- Das Gebäude besteht schon.
+- Die Wärmepumpe ist die Hauptheizung, ohne fossile Zweitheizung.
+- Bis 15 kW: Anlagezertifikat Wärmepumpen-System-Modul (WPSM).
+- Die Bohrfirma hat ein gültiges [FWS-Gütesiegel](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/guetesiegel-erdwaermesonden-bohrfirma).
+- Das Gesuch ist vor der Bohrung eingereicht.
+
+## Unterlagen.
+
+Vor der Bohrung
+
+- Offerte für den Heizungsersatz
+- Foto der alten Heizung und des Typenschilds
+- Pläne mit der Energiebezugsfläche
+- Bestätigung WPSM und Gütesiegel der Bohrfirma
+
+Nach dem Bau
+
+- Anlagezertifikat WPSM
+- Rechnungen für Heizung und Bohrung
+- Bohrprotokoll
+
+Offerte, Gütesiegel, Rechnung und Bohrprotokoll für die Bohrung liefern wir.
+
+## Heizungsersatz im Kanton Zürich.
+
+Welche Heizung beim Ersatz noch erlaubt ist und welche Ausnahmen gelten, erklärt unser Beitrag zum [Zürcher Energiegesetz](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/heizungsersatz-zuerich-energiegesetz).
+
+## Fragen zur Förderung.
+Wann darf nach dem Gesuch gebohrt werden?
+
+Für den Förderbeitrag genügt die automatische Eingangsbestätigung der Gesuchplattform, der Kanton zählt die Bohrung als Baubeginn. Diese Bestätigung betrifft nur die Förderung. Gebohrt wird erst, wenn die gewässerschutzrechtliche Bewilligung vorliegt. Die verbindliche Förderzusage folgt innert vier Wochen nach Eingang der vollständigen Unterlagen.Bekomme ich auch beim Neubau einen Beitrag?
+
+Vom Kanton nicht. Manche Gemeinden haben eigene Programme, fragen Sie dort nach.Wie viel Zeit habe ich nach der Zusage?
+
+Zwei Jahre ab Datum der Zusicherung, um die Anlage zu bauen und den Abschluss einzureichen. Das Geld kommt 30 Tage nach dem Auszahlungsschreiben.Gibt es mehr Geld ohne Frostschutzmittel?
+
+Ja. Für Sonden ohne Frostschutzmittel oder mit vollständiger, fossilfreier [Regeneration](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-lebensdauer-regeneration) zahlt der Kanton zusätzlich CHF 3'000 plus CHF 100 pro kW über 15 kW. Ob sich das für Ihr Haus lohnt, hängt von Sondenlänge und Wärmebedarf ab. Wir bauen beide Varianten und rechnen Ihnen vor, welche sich lohnt.
+
+## Ihr Gesuch, bevor gebohrt wird.
+
+Fragen Sie uns früh an. Dann liegen unsere Unterlagen bereit, wenn Sie das Gesuch einreichen.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/pages/referenzen
+Titel: Erdsondenbohrungen Opfikon und Uster: Baustellen | Eco Green
+Stand: 30.11.2026
+
+# Baustellen.
+
+Alle Bilder auf dieser Website stammen von Baustellen von Eco Green. So sieht es aus, wenn wir bei Ihnen bohren.
+
+## Fotos von Baustellen
+
+## Ausgeführte Bohrungen.
+
+Sieben Sonden zu 135 Metern oder drei bis 300 Meter tief: Anzahl und Tiefe richten sich nach Haus und Untergrund.
+
+| Gemeinde | Strasse | Sonden | Bohrmeter |
+| Opfikon | Mühlegasse | 7 × 135 m | 945 m |
+| Uster | Wildbergstrasse | 1 × 200 m und 2 × 300 m | 800 m |
+
+## Ihr Haus als nächste Baustelle?
+
+Schicken Sie uns ein Foto von Garten und Zufahrt. Wir sagen Ihnen, wie das Gerät zu Ihnen kommt.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/pages/ueber-uns
+Titel: Über uns: Eco Green GmbH, Erdsonden aus Regensdorf ZH
+Stand: 01.12.2026
+
+# Von Regensdorf in Ihren Garten.
+
+Eco Green GmbH bohrt Erdwärmesonden für Häuser, die von Öl oder Gas auf Erdwärme wechseln, und für Neubauten.
+
+## Die Firma in Fakten.
+
+- Firma: Eco Green GmbH
+
+- Sitz: Pumpwerkstrasse 40, 8105 Regensdorf, seit 2020
+
+- Handelsregister: Kanton Zürich, CHE-141.654.180
+
+- Tätigkeit: Planung und Ausführung von Erdsondenbohrungen
+
+- Geräte: Eigene Raupenbohrgeräte und eigenes Bohrteam
+
+- Einsatzgebiet: Kanton Zürich, Aargau und angrenzende Regionen
+
+- Gütesiegel: [FWS-Gütesiegel für Erdwärmesonden-Bohrfirmen](https://www.fws.ch/wp-content/uploads/2026/09/FWS_GSP_Guetesiegelliste_D_F.pdf), Liste Stand September 2026
+
+- Richtwert: Einfamilienhaus rund CHF 20'000, alles bis in den Heizraum
+
+- Dauer: Sonde von 200 m rund zwei Tage Bohrung, vom ersten Anruf bis zur fertigen Sonde rund sechs Wochen
+
+- Telefon: [044 400 20 20](tel:+41444002020), Montag bis Freitag, 07.30 bis 12.00 und 13.30 bis 17.00 Uhr
+
+FWS-Gütesiegel
+
+## Auf der Liste der Fachvereinigung.
+
+Eco Green GmbH steht auf der Gütesiegelliste der Fachvereinigung Wärmepumpen Schweiz, Stand September 2026. Schon die Liste vom Juni 2021 führte uns.
+
+Wer das Siegel trägt, verpflichtet sich auf Beratung der Bauherrschaft, umweltschonende Ausführung, Bohrungen nach dem Stand der Technik, geprüftes Sondenmaterial und Sicherheit auf der Baustelle. Die Kommission der FWS kontrolliert das auch unangemeldet auf der Bohrstelle, was sie genau prüft, steht im Beitrag zum [FWS-Gütesiegel](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/guetesiegel-erdwaermesonden-bohrfirma).
+[Gütesiegelliste ansehen](https://www.fws.ch/wp-content/uploads/2026/09/FWS_GSP_Guetesiegelliste_D_F.pdf)
+
+## Geschäftsleitung.
+
+- Mahissa Ganz-Yasri
+
+## Pumpwerkstrasse 40, Regensdorf.
+
+Von hier sind Furttal, Zürcher Unterland und Limmattal schnell erreicht. Die Stadt Zürich und der Aargau auch. [Auf der Karte zeigen](https://www.openstreetmap.org/search?query=Pumpwerkstrasse%2040%2C%208105%20Regensdorf)
+
+## Wo steht Ihr Haus?
+
+Sagen Sie uns die Adresse. Wir prüfen, ob die Parzelle eine Sonde erlaubt, und planen die Anfahrt mit dem Gerät.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/pages/kontakt
+Titel: Erdsonde Offerte anfragen | Kontakt Eco Green Regensdorf
+Stand: 12.11.2026
+
+# Offerte anfragen.
+
+Für die Erstabklärung brauchen wir fünf Angaben. Das Gespräch dauert zehn Minuten, die Einschätzung ist kostenlos.
+
+[ Telefon044 400 20 20 Montag bis Freitag, 07.30 bis 12.00 und 13.30 bis 17.00 Uhr](tel:+41444002020) E-Mail mit Vorlageinfo@eco-green.ch Antwort innert zwei Arbeitstagen
+
+## Das brauchen wir von Ihnen.
+
+Die E-Mail-Vorlage fragt genau das ab. Öffnet sich bei Ihnen kein Mailprogramm, kopieren Sie die Vorlage und schicken Sie sie an info@eco-green.ch.
+
+- Adresse des Grundstücks. Damit prüfen wir im Wärmenutzungsatlas, ob gebohrt werden darf.
+- Heutige Heizung. Öl, Gas oder Elektro, mit dem Baujahr der Heizung. Davon hängt der Förderbeitrag ab.
+- Verbrauch pro Jahr. Liter Öl, Kubikmeter Gas oder Kilowattstunden. Daraus schätzen wir die Sondenlänge.
+- Baujahr und Wohnfläche des Hauses. Eine grobe Angabe reicht.
+- Telefonnummer. Für den Rückruf und den Termin vor Ort.
+
+## Büro in Regensdorf.
+Eco Green GmbH
+Pumpwerkstrasse 40
+8105 Regensdorf
+[Route planen](https://www.openstreetmap.org/search?query=Pumpwerkstrasse%2040%2C%208105%20Regensdorf)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/pages/impressum
+Titel: Impressum | Eco Green GmbH, Erdwärmesonden Regensdorf
+Stand: 12.11.2026
+
+# Impressum.
+
+Angaben zur Betreiberin dieser Website.
+
+## Betreiberin Eco Green GmbH
+Pumpwerkstrasse 40
+8105 Regensdorf
+Schweiz
+
+Telefon [044 400 20 20](tel:+41444002020)
+E-Mail info@eco-green.ch
+
+## Handelsregister
+
+Eingetragen im Handelsregister des Kantons Zürich
+UID CHE-141.654.180
+Rechtsform: Gesellschaft mit beschränkter Haftung
+
+## Vertretungsberechtigte Personen
+
+Etiènne Spruijt, Vorsitzender der Geschäftsführung
+Mahissa Ganz-Yasri, Geschäftsführerin
+
+## Haftung
+
+Die Angaben auf dieser Website sind sorgfältig geprüft. Förderbeiträge und Bewilligungen legen Kanton und Gemeinde fest. Verbindlich sind deren Entscheide und unsere schriftliche Offerte. Für Inhalte verlinkter Websites sind deren Betreiber verantwortlich.
+
+## Bilder und Texte
+
+Alle Fotos zeigen Baustellen und Geräte von Eco Green. Texte und Bilder dürfen nur mit schriftlicher Zustimmung der Eco Green GmbH verwendet werden.
+
+## Gestaltung
+
+Gestaltung und Umsetzung: [Lorien Group, Aarau](https://www.lorien.group)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/pages/datenschutz
+Titel: Datenschutzerklärung | Eco Green GmbH, Regensdorf
+Stand: 12.11.2026
+
+# Datenschutz.
+
+Wie Eco Green mit Personendaten umgeht. Nach dem Bundesgesetz über den Datenschutz (DSG). Stand 21.10.2026.
+
+## Verantwortlich Eco Green GmbH
+Pumpwerkstrasse 40, 8105 Regensdorf
+info@eco-green.ch, [044 400 20 20](tel:+41444002020)
+
+## Kurz gesagt
+
+Diese Website setzt keine Cookies, nutzt kein Tracking und keine Analysewerkzeuge. Schriften und Bilder liegen auf demselben Server wie die Website, es gibt keine Anfragen an Google oder andere Dienste. Es gibt kein Formular. Daten erhalten wir nur, wenn Sie uns anrufen oder schreiben.
+
+## Besuch der Website
+
+Beim Aufruf der Seite verarbeitet der Hosting-Anbieter technisch notwendige Daten: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem. Das dient dem sicheren Betrieb. Die Website wird bei GitHub Inc. betrieben, einer Tochter der Microsoft Corporation in den USA. Dabei können Daten in die USA übermittelt werden. GitHub ist unter dem Swiss-U.S. Data Privacy Framework zertifiziert.
+
+## Kontakt per E-Mail oder Telefon
+
+Schreiben Sie uns oder rufen Sie an, verwenden wir Ihre Angaben, um Ihre Anfrage zu beantworten und eine Offerte zu erstellen. Dazu gehören Name, Adresse des Grundstücks, Kontaktdaten und Angaben zu Ihrer Heizung. Kommt ein Auftrag zustande, bewahren wir die Unterlagen so lange auf, wie es Handels- und Steuerrecht verlangen. Anfragen ohne Auftrag löschen wir nach zwei Jahren.
+
+## Weitergabe
+
+Für Bewilligung und Förderung geben wir Angaben zu Ihrem Grundstück an Gemeinde, Kanton und Ihren Heizungsinstallateur weiter, soweit Sie uns damit beauftragen. Wir verkaufen keine Daten.
+
+## Links zu anderen Websites
+
+Links zu Kanton Zürich, FWS oder OpenStreetMap führen auf fremde Websites. Erst wenn Sie klicken, gelten deren Datenschutzbestimmungen.
+
+## Ihre Rechte
+
+Sie können Auskunft über Ihre Daten verlangen, falsche Daten berichtigen und Daten löschen lassen, soweit keine Aufbewahrungspflicht besteht. Schreiben Sie an info@eco-green.ch. Sie können sich auch beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) beschweren.
+
+## Änderungen
+
+Wir passen diese Erklärung an, wenn sich die Website ändert. Massgebend ist die Fassung auf dieser Seite.
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/blogs/ratgeber
+Titel: Ratgeber Erdwärmesonde und Erdsondenbohrung | Eco Green
+Stand: 30.11.2026
+
+# Ratgeber.
+
+Was Bauherrschaften vor einer Erdwärmesonde wissen wollen, mit Quellen und dem Datum, an dem wir jede Antwort geprüft haben.
+
+- Stand 30.11.2026
+
+## [Was kostet eine Erdsondenbohrung?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-kosten)
+
+Für ein Einfamilienhaus nennt EnergieSchweiz für die Bohrung der Erdwärmesonde mit Installation etwa CHF 15'000 bis 25'000, für die ganze Anlage mit Wärmepumpe meist CHF 55'000 bis 80'000. Ersetzt die Anlage eine Öl-, Gas- oder Elektroheizung, zahlt der Kanton Zürich einen Förderbeitrag daran.
+- Stand 12.11.2026
+
+## [Erdsonde oder Luft-Wasser-Wärmepumpe im Vergleich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-oder-luft-wasser-waermepumpe)
+
+Die Erdsonde kostet in der Anschaffung mehr, braucht im Betrieb weniger Strom und kommt ohne Aussengerät aus. Die Luft-Wasser-Wärmepumpe ist günstiger und schneller bewilligt, holt ihre Wärme aber aus der Aussenluft, die im Winter am kältesten ist.
+- Stand 12.11.2026
+
+## [Bewilligung für eine Erdwärmesonde im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-bewilligung-zuerich)
+
+Jede Erdwärmesonde im Kanton Zürich braucht eine gewässerschutzrechtliche Bewilligung des AWEL. Sie reichen das Gesuch mit Situationsplan bei Ihrer Gemeinde ein, auf Papier oder über eBaugesucheZH, und gebohrt wird erst mit der Bewilligung.
+- Stand 12.11.2026
+
+## [Wärmenutzungsatlas Zürich: So lesen Sie die Karte für Ihre Parzelle](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/waermenutzungsatlas-zuerich)
+
+Der Wärmenutzungsatlas des Kantons Zürich zeigt für jede Parzelle, ob Erdwärmesonden zulässig sind und bis in welche Tiefe. Entscheidend sind die Zone A bis F, die Ebene mit «besonderen Auflagen» und «nicht zulässig» und eine allfällige Tiefenbeschränkung.
+- Stand 12.11.2026
+
+## [Gibt es 2027 noch Fördergeld für die Erdwärmepumpe?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/foerderung-heizungsersatz-2027)
+
+Ja, der Bund führt das Gebäudeprogramm 2027 mit einer Übergangslösung weiter, nur die Zürcher Sätze für 2027 sind am 12.11.2026 noch nicht publiziert. Ab 01.01.2028 soll ein neues Programm von Bund und Kantonen gelten. Eine Zusicherung aus dem Programm 2026 gilt zwei Jahre.
+- Stand 12.11.2026
+
+## [Wie tief wird eine Erdsonde gebohrt?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-tiefe)
+
+Laut EnergieSchweiz liegt die Standardtiefe einer Erdsonde bei 100 bis 300 Metern. Wie tief Ihre Sonde wird, bestimmen der Wärmebedarf des Hauses, der Untergrund und die Vorgaben des Kantons an Ihrem Standort.
+- Stand 30.11.2026
+
+## [Erdsondenbohrung: Was an den Bohrtagen bei Ihnen passiert](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsondenbohrung-baustelle)
+
+Für eine Bohrung von 100 Metern mit Installation rechnet EnergieSchweiz unter normalen Verhältnissen mit zwei bis drei Tagen. Gerät und Material brauchen mindestens 30 bis 32 Quadratmeter, der Bohrschlamm wird aufgefangen und nach kantonalen Vorgaben entsorgt.
+- Stand 12.11.2026
+
+## [Wie lange hält eine Erdsonde?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-lebensdauer-regeneration)
+
+Für Erdwärmesonden gilt nach den Normen SIA 384/6 und 384/7 eine Lebensdauer von mindestens 50 Jahren, schreibt EnergieSchweiz. Bei der Wärmepumpe rechnet die Praxis mit mindestens 20 Jahren, die Sonde überdauert also mehr als ein Gerät.
+- Stand 12.11.2026
+
+## [Das FWS-Gütesiegel für Erdwärmesonden-Bohrfirmen erklärt](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/guetesiegel-erdwaermesonden-bohrfirma)
+
+Das Gütesiegel vergibt eine Kommission der Fachvereinigung Wärmepumpen Schweiz FWS an Bohrfirmen, die ihr Reglement erfüllen und auf der Bohrstelle unangemeldet geprüft werden. Im Kanton Zürich gehört der Nachweis zum Fördergesuch für die Erdwärmepumpe, im Aargau darf grundsätzlich nur eine Firma mit Siegel bohren.
+- Stand 12.11.2026
+
+## [Heizungsersatz im Kanton Zürich: was das Energiegesetz verlangt](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/heizungsersatz-zuerich-energiegesetz)
+
+Seit 01.09.2022 muss im Kanton Zürich eine Öl- oder Gasheizung in einem bestehenden Gebäude grundsätzlich durch ein erneuerbares Heizsystem ersetzt werden. Ausnahmen gibt es, wenn das technisch nicht geht oder über den Lebenszyklus mehr als fünf Prozent teurer ist, Elektroheizungen sind bis 2030 zu ersetzen.
+
+## Noch eine Frage offen?
+
+Rufen Sie an. Wir beantworten sie für Ihr Grundstück.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/blogs/ratgeber/erdsonde-kosten
+Titel: Erdsondenbohrung Kosten: Richtwerte 2026 | Eco Green
+Stand: 30.11.2026
+
+# Was kostet eine Erdsondenbohrung?
+
+Für ein Einfamilienhaus nennt EnergieSchweiz für die Bohrung der Erdwärmesonde mit Installation etwa CHF 15'000 bis 25'000, für die ganze Anlage mit Wärmepumpe meist CHF 55'000 bis 80'000. Ersetzt die Anlage eine Öl-, Gas- oder Elektroheizung, zahlt der Kanton Zürich einen Förderbeitrag daran.
+
+[Eco Green GmbH](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/ueber-uns) · Stand 30.11.2026
+
+## Welche Richtwerte nennt EnergieSchweiz?
+
+Für ein Einfamilienhaus nennt EnergieSchweiz CHF 15'000 bis 25'000 für die Bohrung mit Installation und CHF 55'000 bis 80'000 für die ganze Anlage. Die Richtwerte stehen auf zwei Seiten, zur [Erdsondenbohrung](https://www.energieschweiz.ch/wohnen/heizungssysteme/erdsondenbohrung/) und zu den [Wärmepumpen](https://www.energieschweiz.ch/wohnen/heizungssysteme/waermepumpen/), und unterscheiden sich leicht. Keine der beiden trägt ein Datum. Wir haben sie am 12.11.2026 gelesen. Alle Beträge gelten vor Abzug von Förderbeitrag und Steuerabzug.
+
+| Posten | Richtwert | Quelle |
+| Bohrung pro Meter | CHF 50 bis 55 | EnergieSchweiz, Erdsondenbohrung |
+| Bohrung je nach Länge | CHF 5'000 bis 16'500 | EnergieSchweiz, Erdsondenbohrung |
+| Bohrung der Erdwärmesonde mit Installation | CHF 15'000 bis 25'000 | EnergieSchweiz, Wärmepumpen |
+| Ganze Anlage (Einfamilienhaus) | CHF 55'000 bis 80'000 | EnergieSchweiz, Wärmepumpen |
+| Ganze Anlage (Einfamilienhaus) | CHF 50'000 bis 90'000 | EnergieSchweiz, Erdsondenbohrung |
+| Ganze Anlage (kleineres Mehrfamilienhaus) | CHF 90'000 bis 140'000 | EnergieSchweiz, Wärmepumpen |
+| Betrieb pro Jahr (Einfamilienhaus) | CHF 800 bis 1'400 | EnergieSchweiz, Wärmepumpen |
+
+Die ganze Anlage umfasst Sonde, Wärmepumpe, Speicher und Installation. Wie sich diese Zahlen gegen eine Luft-Wasser-Wärmepumpe stellen, zeigt der [Vergleich von Erdsonde und Luft-Wasser-Wärmepumpe](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-oder-luft-wasser-waermepumpe).
+
+## Warum täuscht der Meterpreis?
+
+Der Meterpreis von CHF 50 bis 55 deckt nur das Bohren unter Standardbedingungen. Eine fertige Sonde braucht mehr. Das Sondenrohr wird eingebaut und das Bohrloch vom Grund bis zur Oberfläche dicht hinterfüllt. Danach folgen eine Durchfluss- und eine Dichtheitsprüfung mit Protokoll, so verlangt es das Reglement der FWS für Firmen mit Gütesiegel für Erdwärmesonden-Bohrfirmen. Der Bohrschlamm muss entsorgt werden, die Leitungen müssen ins Haus.
+
+Ein Beispiel zeigt den Abstand. 200 Meter zu CHF 55 ergeben CHF 11'000. EnergieSchweiz nennt für die Bohrung mit Installation aber CHF 15'000 bis 25'000. Vergleichen Sie Offerten deshalb am Gesamtbetrag bis zum Anschluss im Heizraum und fragen Sie, was im Meterpreis fehlt.
+
+## Was treibt den Preis nach oben?
+
+Den grössten Ausschlag geben die Sondenmeter. Wie viele Meter Ihr Haus braucht, folgt aus Wärmebedarf und Untergrund. EnergieSchweiz nennt 100 bis 300 Meter als Standardtiefe.
+
+- Untergrund. Wasserführende Schichten oder Auflagen aus der Bewilligung verlängern die Arbeit.
+- Bohrschlamm. Er wird in Mulden gesammelt und darf nicht unbehandelt entsorgt werden. Den Weg legt der Kanton fest.
+- Zufahrt und Platz. Ist die Zufahrt zu eng, hebt ein Kran das Gerät über das Haus. Das ist ein eigener Posten in der Offerte. Wie viel Platz das Gerät braucht und wie lange gebohrt wird, steht im Beitrag [Die Bohrtage im Garten](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsondenbohrung-baustelle).
+- Anzahl Sonden. Zwei kürzere Sonden statt einer langen heissen zwei Bohrstellen und ein Verteiler.
+- Weg ins Haus. Je weiter die Sonde vom Heizraum entfernt liegt, desto länger werden Graben und Leitungen.
+
+## Was zahlt der Kanton Zürich zurück?
+
+Ersetzt die Erdwärmepumpe eine Öl-, Gas- oder Elektroheizung in einem bestehenden Gebäude, zahlt der Kanton nach dem [Förderprogramm 2026](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/umwelt-tiere/energie/energieberatung-und-energiefoerderung/ktzh_foerderprogramm_2026.pdf) bis 15 kW Heizleistung CHF 6'800. Darüber kommt ein Betrag pro kW dazu. Der Beitrag ist auf höchstens 50 Prozent der Investitionskosten begrenzt. Das Gesuch muss vor der Bohrung eingereicht sein, und die Bohrfirma braucht ein gültiges Gütesiegel.
+
+Ein Rechenbeispiel mit der Mitte der Spanne von EnergieSchweiz: CHF 67'500 für die ganze Anlage minus CHF 6'800 Förderbeitrag ergibt CHF 60'700. Dazu kommt der Steuerabzug: In Zürich ist die Investition als Unterhalt abziehbar, gekürzt um den Förderbeitrag. Den Rechner und alle Bedingungen finden Sie auf unserer Seite zur [Förderung im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/foerderung). Ob es 2027 noch Geld gibt und wie lange der Steuerabzug sicher ist, steht im Ratgeber zur [Förderung 2027](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/foerderung-heizungsersatz-2027).
+
+## Was kostet die Sonde bei uns?
+
+Für ein Einfamilienhaus rechnen wir als Richtwert mit rund CHF 20'000, alles bis in den Heizraum und vor Abzug des Förderbeitrags. Damit liegen wir in der Spanne von EnergieSchweiz. Den genauen Betrag bestimmen Tiefe und Untergrund. Braucht es für eine enge Zufahrt einen Kran, steht er als eigener Posten in der Offerte.
+
+## Wie kommen Sie zu einer schriftlichen Offerte?
+
+Die schriftliche Offerte folgt, sobald die Parzelle geprüft und der Wärmebedarf bekannt ist. Die Parzelle prüfen wir für Sie im [Wärmenutzungsatlas des Kantons Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/waermenutzungsatlas-zuerich), er zeigt, ob gebohrt werden darf und bis in welche Tiefe. Den Wärmebedarf liefert Ihr Heizungsinstallateur oder Planer. Daraus und aus dem Untergrund legen wir Anzahl und Länge der Sonden aus. Wie das Gerät auf das Grundstück kommt, gehört ebenfalls in die Offerte.
+
+Schicken Sie uns über die [Kontaktseite](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt) Adresse und heutige Heizung, dann offerieren wir die Sonde bis in den Heizraum.
+
+Fragen
+
+## Kurz gefragt.
+Was kostet eine Erdsonde bei Eco Green?
+
+Für ein Einfamilienhaus als Richtwert rund CHF 20'000, alles bis in den Heizraum, vor Abzug des Förderbeitrags. Den genauen Betrag bestimmen Tiefe und Untergrund.Was kostet ein Meter Erdsonde?
+
+EnergieSchweiz nennt für die reine Bohrung in der Regel CHF 50 bis 55 pro Meter. Dazu kommen Sonde und Anschluss bis ins Haus.Was kostet der Betrieb einer Erdwärmepumpe pro Jahr?
+
+EnergieSchweiz rechnet beim Einfamilienhaus mit rund CHF 800 bis 1'400 pro Jahr.Ist die Förderung im Preis schon abgezogen?
+
+Nein. Die Richtwerte von EnergieSchweiz gelten vor Förderbeitrag und Steuerabzug.Was kostet eine Erdsonde beim Mehrfamilienhaus?
+
+Für kleinere Mehrfamilienhäuser nennt EnergieSchweiz für die ganze Anlage CHF 90'000 bis 140'000.
+
+## Quellen.
+
+- [EnergieSchweiz, Erdsondenbohrung](https://www.energieschweiz.ch/wohnen/heizungssysteme/erdsondenbohrung/), abgerufen 12.11.2026
+- [EnergieSchweiz, Wärmepumpen](https://www.energieschweiz.ch/wohnen/heizungssysteme/waermepumpen/), abgerufen 12.11.2026
+- [Kanton Zürich, Förderprogramm 2026](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/umwelt-tiere/energie/energieberatung-und-energiefoerderung/ktzh_foerderprogramm_2026.pdf), abgerufen 12.11.2026
+- [FWS, Reglement Gütesiegel für Erdwärmesonden-Bohrfirmen vom 09.07.2026](https://www.fws.ch/wp-content/uploads/2026/07/20260709_Reglement_Guetesiegel_EWS.pdf), abgerufen 12.11.2026
+
+Ratgeber
+
+## Weiterlesen.
+
+- Stand 12.11.2026
+
+### [Erdsonde oder Luft-Wasser-Wärmepumpe im Vergleich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-oder-luft-wasser-waermepumpe)
+- Stand 12.11.2026
+
+### [Gibt es 2027 noch Fördergeld für die Erdwärmepumpe?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/foerderung-heizungsersatz-2027)
+- Stand 12.11.2026
+
+### [Wie tief wird eine Erdsonde gebohrt?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-tiefe)
+[Alle Beiträge im Ratgeber](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber)
+
+## Gilt das auch für Ihr Haus?
+
+Rufen Sie an oder schreiben Sie uns. Wir beantworten Ihre Frage für Ihre Parzelle und Ihre Heizung.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/blogs/ratgeber/erdsonde-oder-luft-wasser-waermepumpe
+Titel: Erdsonde oder Luft-Wasser-Wärmepumpe? | Eco Green
+Stand: 12.11.2026
+
+# Erdsonde oder Luft-Wasser-Wärmepumpe im Vergleich
+
+Die Erdsonde kostet in der Anschaffung mehr, braucht im Betrieb weniger Strom und kommt ohne Aussengerät aus. Die Luft-Wasser-Wärmepumpe ist günstiger und schneller bewilligt, holt ihre Wärme aber aus der Aussenluft, die im Winter am kältesten ist.
+
+[Eco Green GmbH](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/ueber-uns) · Stand 12.11.2026
+
+## Wie unterscheiden sich die beiden Systeme?
+
+Sie unterscheiden sich in der Wärmequelle: Die Erdsonde holt die Wärme aus dem Boden, die Luft-Wasser-Wärmepumpe aus der Aussenluft. Beide sind Wärmepumpen und heizen mit Strom. Im Boden ist es ab etwa 10 bis 15 Metern Tiefe ganzjährig 8 bis 12 °C warm. Die Tabelle zeigt die Richtwerte für ein Einfamilienhaus im Kanton Zürich.
+
+| | Erdsonde (Sole-Wasser) | Luft-Wasser |
+| Anschaffung, ganze Anlage | CHF 55'000 bis 80'000 | CHF 45'000 bis 60'000 |
+| Betrieb pro Jahr | CHF 800 bis 1'400 | CHF 1'000 bis 1'600 |
+| Förderbeitrag Kanton Zürich bis 15 kW, Programm 2026 | CHF 6'800 | CHF 2'900 |
+| Wärmequelle | Boden, ganzjährig 8 bis 12 °C | Aussenluft |
+| Lärm im Betrieb | kein Gerät im Freien | Aussengerät, Lärmschutznachweis gehört zu jedem Gesuch |
+| Verfahren im Kanton Zürich | immer gewässerschutzrechtliche Bewilligung | viele Typen im Meldeverfahren |
+| Lebensdauer | Sonde mindestens 50 Jahre, Wärmepumpe mindestens 20 Jahre | Wärmepumpe mindestens 20 Jahre |
+
+Kosten und Lebensdauer stammen von EnergieSchweiz zu den [Wärmepumpen](https://www.energieschweiz.ch/wohnen/heizungssysteme/waermepumpen/). Die Bodentemperatur nennt EnergieSchweiz auf der Seite zur Erdsondenbohrung. Die Förderbeiträge stehen im Förderprogramm 2026 des Kantons Zürich, das Verfahren auf der [Seite Wärmepumpen des Kantons Zürich](https://www.zh.ch/de/planen-bauen/bauvorschriften/bauvorschriften-gebaeude-energie/waermepumpen.html). Gelesen haben wir alles am 12.11.2026.
+
+## Welche ist am Ende günstiger?
+
+In der Anschaffung ist die Luft-Wasser-Wärmepumpe günstiger, nach den Spannen von EnergieSchweiz um CHF 10'000 bis 20'000. Der Kanton Zürich zahlt für die Erdwärmepumpe bis 15 kW CHF 3'900 mehr. Im Betrieb liegt die Erdsonde an beiden Enden der Spanne CHF 200 pro Jahr tiefer, über 20 Jahre sind das CHF 4'000.
+
+Zählt man nur diese Richtwerte zusammen, holt die Erdsonde ihren Mehrpreis in 20 Jahren nicht ganz ein. Die Rechnung lässt aber etwas weg. Die Sonde ist auf mindestens 50 Jahre ausgelegt, die Wärmepumpe auf mindestens 20. Wenn die zweite Wärmepumpe kommt, liegt die Sonde schon im Boden. Ihre eigenen Zahlen rechnet der [Heizkostenrechner von EnergieSchweiz](https://www.energieschweiz.ch/modernisieren/heizkostenrechner/). Was eine Bohrung genau kostet und warum der Meterpreis täuscht, steht im Artikel zu den [Kosten einer Erdsondenbohrung](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-kosten).
+
+## Was passiert im Winter?
+
+Im Winter arbeitet die Erdsonde gleichmässiger, denn der Boden ist dann gleich warm wie im Sommer. Die Luft-Wasser-Wärmepumpe muss die Wärme aus der kältesten Luft des Jahres holen, genau wenn das Haus am meisten braucht. Feldmessungen zeigen für Sole-Wasser-Wärmepumpen laut [EnergieSchweiz zur Erdsondenbohrung](https://www.energieschweiz.ch/wohnen/heizungssysteme/erdsondenbohrung/) eine Jahresarbeitszahl von 4.6.
+
+## Wie laut sind die beiden?
+
+Im Betrieb ist die Erdsonde leiser. Ihre Wärmepumpe steht im Heizraum, laut wird es nur an den Bohrtagen, wenn Bohrgerät und Kompressor im Garten stehen.
+
+Die Luft-Wasser-Wärmepumpe steht oft im Freien und saugt Luft mit einem Ventilator an. Im Kanton Zürich gehört darum zu jedem Gesuch ein Lärmschutznachweis, berechnet mit dem Schallrechner der FWS. Wo die Häuser nah beieinander stehen, entscheidet dieser Nachweis über den Standort des Geräts.
+
+## Welche braucht mehr Papier?
+
+Die Erdsonde. Sie durchquert den Untergrund und braucht im Kanton Zürich immer eine gewässerschutzrechtliche Bewilligung. Das Gesuch geht über die Gemeinde, die Unterlagen dafür stellen wir zusammen. Ob auf der Parzelle gebohrt werden darf, zeigt vorher der Wärmenutzungsatlas. Den Weg beschreibt der Artikel zur [Bewilligung einer Erdsonde im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-bewilligung-zuerich). Viele Luft-Wasser-Wärmepumpen dürfen seit 01.01.2023 im Meldeverfahren erstellt werden, das Vorhaben wird bei der Baubehörde nur angezeigt.
+
+## Für wen passt welche?
+
+Die Erdsonde passt, wenn der Wärmenutzungsatlas eine Bohrung erlaubt und das Bohrgerät auf das Grundstück kommt. Sie lohnt sich besonders für Eigentümer mit langem Horizont. Auch dort, wo ein Aussengerät beim Lärmschutz knapp wird, spricht viel für die Sonde. Wie der Boden um die Sonde über Jahrzehnte warm bleibt, beschreibt der Artikel über [Lebensdauer und Regeneration der Sonde](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-lebensdauer-regeneration).
+
+Die Luft-Wasser-Wärmepumpe passt, wenn der Atlas keine Sonde zulässt, das Budget eng ist oder der Ersatz schnell gehen muss. Sie ist eine vollwertige erneuerbare Heizung und erfüllt die Vorgaben des Energiegesetzes genauso.
+
+Schicken Sie uns vor dem Entscheid Ihre Adresse über die [Kontaktseite](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt), dann prüfen wir, ob auf Ihrer Parzelle gebohrt werden darf.
+
+Fragen
+
+## Kurz gefragt.
+Wie warm ist der Boden, aus dem die Erdsonde Wärme holt?
+
+Ab etwa 10 bis 15 Metern Tiefe liegt die Temperatur laut EnergieSchweiz ganzjährig zwischen 8 und 12 °C.Wie effizient ist eine Erdwärmepumpe im Alltag?
+
+Feldmessungen zeigen laut EnergieSchweiz für Sole-Wasser-Wärmepumpen eine Jahresarbeitszahl von 4.6. Aus einer Kilowattstunde Strom werden also im Jahresmittel rund 4.6 Kilowattstunden Wärme.Kann ich später von Luft auf Erdsonde wechseln?
+
+Ja, beim Ersatz der Wärmepumpe. Das braucht dann eine Bohrung mit eigener gewässerschutzrechtlicher Bewilligung.Wo rechne ich meinen eigenen Fall?
+
+Der Heizkostenrechner von EnergieSchweiz vergleicht Kosten und CO2 mit drei Angaben zu Ihrem Haus.
+
+## Quellen.
+
+- [EnergieSchweiz, Wärmepumpen](https://www.energieschweiz.ch/wohnen/heizungssysteme/waermepumpen/), abgerufen 12.11.2026
+- [EnergieSchweiz, Erdsondenbohrung](https://www.energieschweiz.ch/wohnen/heizungssysteme/erdsondenbohrung/), abgerufen 12.11.2026
+- [Kanton Zürich, Wärmepumpen (Bewilligung und Lärmschutz)](https://www.zh.ch/de/planen-bauen/bauvorschriften/bauvorschriften-gebaeude-energie/waermepumpen.html), abgerufen 12.11.2026
+- [Kanton Zürich, Förderprogramm 2026](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/umwelt-tiere/energie/energieberatung-und-energiefoerderung/ktzh_foerderprogramm_2026.pdf), abgerufen 12.11.2026
+- [EnergieSchweiz, Heizkostenrechner](https://www.energieschweiz.ch/modernisieren/heizkostenrechner/), abgerufen 12.11.2026
+
+Ratgeber
+
+## Weiterlesen.
+
+- Stand 30.11.2026
+
+### [Was kostet eine Erdsondenbohrung?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-kosten)
+- Stand 12.11.2026
+
+### [Bewilligung für eine Erdwärmesonde im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-bewilligung-zuerich)
+- Stand 12.11.2026
+
+### [Wie lange hält eine Erdsonde?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-lebensdauer-regeneration)
+[Alle Beiträge im Ratgeber](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber)
+
+## Gilt das auch für Ihr Haus?
+
+Rufen Sie an oder schreiben Sie uns. Wir beantworten Ihre Frage für Ihre Parzelle und Ihre Heizung.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/blogs/ratgeber/erdsonde-bewilligung-zuerich
+Titel: Erdwärmesonde Bewilligung Kanton Zürich | Eco Green
+Stand: 12.11.2026
+
+# Bewilligung für eine Erdwärmesonde im Kanton Zürich
+
+Jede Erdwärmesonde im Kanton Zürich braucht eine gewässerschutzrechtliche Bewilligung des AWEL. Sie reichen das Gesuch mit Situationsplan bei Ihrer Gemeinde ein, auf Papier oder über eBaugesucheZH, und gebohrt wird erst mit der Bewilligung.
+
+[Eco Green GmbH](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/ueber-uns) · Stand 12.11.2026
+
+Wer im Kanton Zürich eine Erdwärmesonde bohren will, braucht immer eine gewässerschutzrechtliche Bewilligung. Der Grund liegt unter dem Haus. Eine Bohrung kann Grundwasserschichten miteinander verbinden. Laut AWEL deckt Grundwasser im Kanton rund 60 Prozent des Trink- und Brauchwassers. Den Entscheid fällt das Amt für Abfall, Wasser, Energie und Luft (AWEL). Ihr Ansprechpartner bleibt trotzdem die Gemeinde.
+
+## Wer entscheidet über das Gesuch?
+
+Das AWEL entscheidet, die Gemeinde führt das Verfahren. Laut [Merkseite Erdwärmesonden des Kantons Zürich](https://www.zh.ch/de/planen-bauen/bauvorschriften/energienutzung-untergrund-wasser/erdwaermesonden.html) gehen alle Unterlagen ausschliesslich an die örtliche Baubehörde. Sie koordiniert und stellt Ihnen die Bewilligung des Kantons zu. Pro Wärmepumpenanlage gibt es ein Gesuch, auch wenn die Anlage mehrere Sonden hat.
+
+## Wie läuft das Gesuch Schritt für Schritt?
+
+- Parzelle prüfen. Der Wärmenutzungsatlas zeigt, ob auf Ihrem Grundstück Sonden zulässig sind und wie tief. Wie man die Karte liest, steht im Beitrag [Wärmenutzungsatlas des Kantons Zürich lesen](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/waermenutzungsatlas-zuerich).
+- Sonden planen. Ins Gesuch gehören die Standorte der Sonden und ihre Tiefe. Dazu kommt die Heizleistung der Wärmepumpe. Diese Unterlagen stellen wir für Sie zusammen.
+- Fördergeld zuerst beantragen. Das Gesuchsformular des Kantons hält fest, dass bei allen Förderprogrammen der Antrag vor Baubeginn eingereicht sein muss. Nachträglich gibt es nichts. Mehr dazu auf der Seite [Förderung für Erdwärme im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/foerderung).
+- Gesuch einreichen. Bei der Gemeinde, elektronisch über eBaugesucheZH, sofern Ihre Gemeinde angeschlossen ist. Dort wählen Sie «Neues Projekt erstellen» und dann «Erdwärmesonde». Sonst reichen Sie die Formulare auf Papier ein.
+- Bewilligung abwarten. Gebohrt wird, wenn die Verfügung vorliegt.
+- Bohrprotokoll nachreichen. Die Protokolle mit den tatsächlich gebohrten Tiefen gehen laut AWEL bis vier Wochen nach Abschluss der Arbeiten ein.
+
+Wie diese Schritte mit Offerte und Bohrtermin zusammenhängen, zeigt die Seite [Ablauf einer Erdsondenbohrung](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/ablauf).
+
+## Welche Unterlagen gehören ins Gesuch?
+
+Das [Gesuchsformular des AWEL](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/gesuch_erdsonden.pdf) (Stand 06.2024) verlangt in jedem Fall zwei Beilagen:
+
+- einen Situationsplan 1:500 aus der amtlichen Vermessung, mit vermassten Sondenstandorten, der Lage der Wärmepumpe und dem Eingabedatum
+- das Formular für wärmetechnische Anlagen, kurz WTA-Gesuch
+
+Im Formular selbst stehen die Katasternummer des Grundstücks, Anzahl und Tiefe der Bohrungen, der Bohrlochdurchmesser und die Wärmeträgerflüssigkeit. Erlaubt sind nur Flüssigkeiten von der Liste des Bundesamts für Umwelt. Gefragt wird nach Heizleistung und Wärmeentzug aus dem Untergrund, nach der Bohrfirma und einem allfälligen Geologiebüro. Unterschreiben können Sie als Eigentümer oder der Projektverfasser.
+
+## Was gilt beim Grenzabstand von 2.5 Metern?
+
+Liegt eine Sonde näher als 2.5 Meter an der Grundstücksgrenze, braucht es die schriftliche Zustimmung des Nachbarn. Sie liegt dem Gesuch bei. Der Kanton stützt den Abstand auf die Norm SIA 384/6. In schmalen Gärten lohnt sich das Gespräch mit dem Nachbarn früh, bevor der Standort im Plan festliegt. Wer weiter weg von der Grenze bohren kann, braucht keine Zustimmung.
+
+## Welche Sonderfälle verlangen mehr?
+
+Je nach Lage der Sonde kommen Beilagen oder Bewilligungen dazu. Details und Kontakte stehen auf der [Seite Erdwärmesonden des Kantons Zürich](https://www.zh.ch/de/planen-bauen/bauvorschriften/energienutzung-untergrund-wasser/erdwaermesonden.html).
+
+- Baulinie. Ausnahmebewilligung der Gemeinde oder des kantonalen Tiefbauamts, mit Begründung.
+- Gewässerraum oder Uferstreifen. Grundsätzlich nicht bewilligungsfähig, auch bei eingedolten Bächen.
+- Bis 50 m von Bahnlinie oder Bahntunnel. Stellungnahme der Bahn, die Sie vorher einholen.
+- Bis 30 m von einem Nationalstrassentunnel. Stellungnahme des Bundesamts für Strassen ASTRA.
+
+## Was kostet die Bewilligung und wie lange dauert sie?
+
+Gebühren und Bearbeitungszeit nennt der Kanton Zürich auf seiner Seite nicht. EnergieSchweiz schreibt allgemein, Planung und Genehmigung könnten mehrere Wochen beanspruchen und je nach Kanton falle eine Gebühr an. Was für Ihr Gesuch gilt, erfahren Sie von der Gemeinde. Fragen zum Verfahren beantwortet die Hotline des AWEL unter 043 259 51 40, Montag bis Freitag von 08.00 bis 11.30 Uhr.
+
+## Braucht die Bohrfirma ein Gütesiegel für die Bewilligung?
+
+Das AWEL empfiehlt eine Bohrfirma mit dem Gütesiegel für Erdwärmesonden-Bohrfirmen der Fachvereinigung Wärmepumpen Schweiz. So steht es im Gesuchsformular. Was das Siegel prüft und wo es mehr als eine Empfehlung ist, erklärt der Beitrag [Das FWS-Gütesiegel für Erdwärmesonden](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/guetesiegel-erdwaermesonden-bohrfirma). Eco Green trägt es.
+
+Schicken Sie uns die Adresse Ihrer Liegenschaft an info@eco-green.ch, dann prüfen wir die Parzelle im Wärmenutzungsatlas.
+
+Fragen
+
+## Kurz gefragt.
+Brauche ich für jede Sonde ein eigenes Gesuch?
+
+Nein. Laut Kanton reichen Sie pro Wärmepumpenanlage ein Gesuch ein, auch wenn die Anlage mehrere Sonden hat.Wer unterschreibt das Gesuch?
+
+Sie als Eigentümer oder der Projektverfasser. Mit der Unterschrift bestätigen Sie, dass Unterlagen und Angaben vollständig und richtig sind.Darf tiefer gebohrt werden als im Gesuch geplant?
+
+Seit 01.05.2023 bewilligt das AWEL auf die maximal zulässige Bohrtiefe. Bis zu dieser Tiefe sind Änderungen ohne vorgängige Meldung an das AWEL erlaubt.Wo bekomme ich den Situationsplan?
+
+Das Formular verlangt einen Auszug 1:500 aus der amtlichen Vermessung und verweist dafür auf maps.zh.ch. Darauf werden Sondenstandorte und Wärmepumpe vermasst eingezeichnet.Was passiert nach der Bohrung mit den Behörden?
+
+Die Bohrprotokolle mit den tatsächlich gebohrten Tiefen gehen bis vier Wochen nach Abschluss der Arbeiten ans AWEL. Damit führt der Kanton den Wärmenutzungsatlas nach.
+
+## Quellen.
+
+- [Kanton Zürich, Erdwärmesonden](https://www.zh.ch/de/planen-bauen/bauvorschriften/energienutzung-untergrund-wasser/erdwaermesonden.html), abgerufen 12.11.2026
+- [AWEL, Gesuch um Erteilung der gewässerschutzrechtlichen Bewilligung für eine Erdwärmesonden-Wärmepumpenanlage (Stand 06.2024)](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/gesuch_erdsonden.pdf), abgerufen 12.11.2026
+- [AWEL, Infobrief Änderungen Bewilligungspraxis bei Erdwärmesondenbohrungen (24.02.2023)](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/Infobrief%20%C3%84nderungen%20Mai23.pdf), abgerufen 12.11.2026
+- [AWEL, Planungshilfe Energienutzung aus Untergrund und Grundwasser (Juni 2010)](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/mehr-zum-thema/planungshilfe_waermenutzung.pdf), abgerufen 12.11.2026
+- [EnergieSchweiz, Erdsondenbohrung](https://www.energieschweiz.ch/wohnen/heizungssysteme/erdsondenbohrung/), abgerufen 12.11.2026
+
+Ratgeber
+
+## Weiterlesen.
+
+- Stand 12.11.2026
+
+### [Wärmenutzungsatlas Zürich: So lesen Sie die Karte für Ihre Parzelle](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/waermenutzungsatlas-zuerich)
+- Stand 12.11.2026
+
+### [Wie tief wird eine Erdsonde gebohrt?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-tiefe)
+- Stand 12.11.2026
+
+### [Gibt es 2027 noch Fördergeld für die Erdwärmepumpe?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/foerderung-heizungsersatz-2027)
+[Alle Beiträge im Ratgeber](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber)
+
+## Gilt das auch für Ihr Haus?
+
+Rufen Sie an oder schreiben Sie uns. Wir beantworten Ihre Frage für Ihre Parzelle und Ihre Heizung.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/blogs/ratgeber/waermenutzungsatlas-zuerich
+Titel: Wärmenutzungsatlas Zürich lesen: Zonen A bis F | Eco Green
+Stand: 12.11.2026
+
+# Wärmenutzungsatlas Zürich: So lesen Sie die Karte für Ihre Parzelle
+
+Der Wärmenutzungsatlas des Kantons Zürich zeigt für jede Parzelle, ob Erdwärmesonden zulässig sind und bis in welche Tiefe. Entscheidend sind die Zone A bis F, die Ebene mit «besonderen Auflagen» und «nicht zulässig» und eine allfällige Tiefenbeschränkung.
+
+[Eco Green GmbH](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/ueber-uns) · Stand 12.11.2026
+
+Ob auf Ihrem Grundstück gebohrt werden darf, entscheidet der Kanton anhand einer Karte. Der Wärmenutzungsatlas des AWEL ist die Grundlage für jede Bewilligung einer Erdwärmesonde im Kanton Zürich. Er zeigt für jeden Standort, welche Arten der Wärmenutzung aus Untergrund und Grundwasser zulässig sind. Der Kanton führt ihn wöchentlich nach.
+
+## Wo finde ich den Wärmenutzungsatlas?
+
+Im GIS-Browser des Kantons, im Thema [Wärmenutzungsatlas auf maps.zh.ch](https://maps.zh.ch/?topic=AwelGSWaermewwwZH). Den Link führt auch die Seite Erdwärmesonden des Kantons. Sie suchen Ihre Adresse und lesen ab, in welcher Zone die Parzelle liegt und ob darüber eine Einschränkung für Erdwärmesonden eingetragen ist. Die Karte ist für alle frei einsehbar. Vor jeder Offerte lesen wir sie für Ihre Parzelle.
+
+## Was bedeuten die Zonen A bis F?
+
+Die Zonen beschreiben das Grundwasser unter der Parzelle. Je wichtiger es für das Trinkwasser ist, desto strenger die Regeln. Die Bezeichnungen stammen aus dem Datensatz des Kantons. Die Zulässigkeit für Erdwärmesonden steht in der Planungshilfe des AWEL vom Juni 2010.
+
+| Zone | Was darunter liegt | Erdwärmesonde |
+| A | Grundwasserschutzzonen und -areale | grundsätzlich nicht zulässig |
+| B | Schotter-Grundwasser, geeignet für Trinkwasser | grundsätzlich nicht zulässig |
+| C | Schotter-Grundwasser, ungeeignet für Trinkwasser, ergiebig | zulässig, in der Regel mit Auflagen |
+| D | Schotter-Grundwasser, ungeeignet für Trinkwasser, wenig ergiebig | grundsätzlich zulässig |
+| E | Quellwassergebiete, geeignet für Trinkwasser | zulässig, in der Regel mit Auflagen |
+| F | ausserhalb nutzbarer Grundwasservorkommen | grundsätzlich zulässig |
+
+Die Auflagen in den Zonen C und E schützen den Grundwasserleiter, etwa mit einer Schutzverrohrung oder einer Tiefenbegrenzung. Seit 01.05.2023 verlangt das AWEL dort zusätzlich, dass jede Bohrung beim Hinterfüllen elektronisch aufgezeichnet wird. Hinterfüllen heisst: Der Raum um die Sonde wird von unten nach oben mit einer Zement-Bentonit-Mischung gefüllt. Das dichtet das Bohrloch ab und leitet die Wärme zur Sonde.
+
+## Was heissen «besondere Auflagen» und «nicht zulässig»?
+
+Über den Zonen liegt eine eigene Ebene nur für Erdwärmesonden. Sie markiert Gebiete mit BA für «besondere Auflagen» und NZ für «nicht zulässig». Liegt Ihre Parzelle in einem NZ-Gebiet, ist dort keine Sonde zulässig, unabhängig von der Zone darunter. Als Grund nennt die Planungshilfe spezielle hydrogeologische Verhältnisse wie artesisches Grundwasser, das beim Anbohren unter Druck aufsteigt.
+
+BA bedeutet: Eine Sonde ist möglich, die Bewilligung knüpft sie an zusätzliche Bedingungen. Welche das sind, steht in der Verfügung für Ihr Gesuch.
+
+## Wie tief darf ich an meinem Standort bohren?
+
+Auch das zeigt der Atlas. Seit einem Bericht des AWEL von 2015 enthält er Tiefengrenzen zum Schutz von zwei tiefen Grundwasserleitern im Fels, der Oberen Meeresmolasse und dem Malm. Aus solchen Schichten stammt etwa das Mineralwasser von Eglisau. Die angezeigte maximal zulässige Bohrtiefe liegt 20 Meter über der berechneten Oberkante dieser Schichten.
+
+Die Regeln unterscheiden sich nach Gebiet. Im mittleren Kantonsteil darf die Grenze zur Oberen Meeresmolasse nicht überschritten werden. Nördlich davon und im Süden des Kantons sind Bohrungen in diese Schicht unter Auflagen möglich. Wo der Malm eine Rolle spielt, im Norden und an der Lägern, wird gestoppt, sobald die Bohrung auf Hohlräume oder deutliche Wasserführung trifft. Die Sonde wird dann kürzer. Im Kern der Lägern gilt ein Verbot. In den Gebieten «Nördlich Lägern» und «Zürich Nordost», die für ein geologisches Tiefenlager ausgeschieden sind, hat das ENSI eine vorsorgliche Tiefenbeschränkung erlassen.
+
+Wie das in einer Bewilligung aussieht, zeigt ein Beispiel aus dem Infobrief des AWEL vom 24.02.2023:
+
+| Bohrtiefe | Bewilligung im Beispiel des AWEL |
+| bis 200 m | ohne spezielle Auflagen |
+| 200 bis 350 m | mit geologischer Begleitung |
+| ab 350 m | keine Erdwärmesonden wegen des Sachplans geologische Tiefenlager |
+
+Das ist ein Beispiel für einen bestimmten Standort. An Ihrer Adresse können die Grenzen anders liegen. Massgebend ist der Eintrag im Atlas.
+
+## Was zeigt der Atlas nicht?
+
+Er sagt nichts darüber, wie viel Wärme der Boden an Ihrer Stelle liefert. Das hält die Planungshilfe ausdrücklich fest. Wie lang und wie viele Sonden Ihr Haus braucht, ergibt erst die Auslegung. Mehr dazu im Beitrag [Wie tief wird eine Erdsonde gebohrt](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-tiefe).
+
+## Was tun, wenn die Parzelle heikel liegt?
+
+Zone A oder B oder ein NZ-Eintrag schliessen eine Erdwärmesonde grundsätzlich aus. Dann führt der Weg zu einer anderen Wärmequelle. Den Vergleich mit der Luft finden Sie im Beitrag [Erdsonde oder Luft-Wasser-Wärmepumpe](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-oder-luft-wasser-waermepumpe).
+
+Bei Zone C oder E, bei BA oder einer Tiefengrenze ist eine Sonde meist trotzdem möglich. Hier zählt die Planung. Reicht die erlaubte Tiefe für eine Sonde nicht, lässt sich die Länge auf mehrere kürzere Sonden verteilen, sofern das Grundstück Platz bietet. Bei offenen Fragen zum Standort hilft die Hotline des AWEL. Wie das Gesuch danach läuft, steht im Beitrag [Bewilligung für eine Erdwärmesonde im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-bewilligung-zuerich).
+
+Schicken Sie uns die Adresse Ihrer Liegenschaft an info@eco-green.ch, dann sagen wir Ihnen, was der Eintrag für Ihre Sonde heisst.
+
+Fragen
+
+## Kurz gefragt.
+Kostet die Abfrage im Atlas etwas?
+
+Nein. Der Kanton stellt den Wärmenutzungsatlas im Internet für alle einsehbar zur Verfügung.Wie aktuell ist der Atlas?
+
+Der Kanton führt den Datensatz wöchentlich nach. Neue Bohrungen fliessen über die Bohrprotokolle mit der tatsächlich gebohrten Tiefe ein.Gilt der Atlas auch für Erdregister und Energiepfähle?
+
+Ja. Er legt die Zulässigkeit aller Systeme fest, die Wärme aus Untergrund und Grundwasser nutzen. Für diese Systeme gelten teils andere Regeln als für Sonden.Ersetzt der Atlas die Bewilligung?
+
+Nein. Er ist die Grundlage, auf die sich das AWEL beim Entscheid stützt. Verbindlich ist erst die Bewilligung für Ihr Gesuch.Was ist artesisches Grundwasser?
+
+Grundwasser unter Druck, das beim Anbohren über die Geländeoberfläche steigt. Wo der Kanton solche Verhältnisse kennt, sind Sonden nicht oder nur unter Vorsichtsmassnahmen zulässig.
+
+## Quellen.
+
+- [Kanton Zürich, GIS-ZH Nr. 316 Wärmenutzung (Vektor), Geodatensatz](https://geolion.zh.ch/geodatensatz/449), abgerufen 12.11.2026
+- [Kanton Zürich, Erdwärmesonden](https://www.zh.ch/de/planen-bauen/bauvorschriften/energienutzung-untergrund-wasser/erdwaermesonden.html), abgerufen 12.11.2026
+- [AWEL, Planungshilfe Energienutzung aus Untergrund und Grundwasser (Juni 2010)](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/mehr-zum-thema/planungshilfe_waermenutzung.pdf), abgerufen 12.11.2026
+- [AWEL, Tiefenbeschränkung von Erdwärmesonden zum Schutz der Felsaquifere Obere Meeresmolasse und Malm (Bericht April 2015)](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/mehr-zum-thema/tiefenbeschraenkung_ews.pdf), abgerufen 12.11.2026
+- [AWEL, Infobrief Änderungen Bewilligungspraxis bei Erdwärmesondenbohrungen (24.02.2023)](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/Infobrief%20%C3%84nderungen%20Mai23.pdf), abgerufen 12.11.2026
+
+Ratgeber
+
+## Weiterlesen.
+
+- Stand 12.11.2026
+
+### [Bewilligung für eine Erdwärmesonde im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-bewilligung-zuerich)
+- Stand 12.11.2026
+
+### [Wie tief wird eine Erdsonde gebohrt?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-tiefe)
+- Stand 12.11.2026
+
+### [Erdsonde oder Luft-Wasser-Wärmepumpe im Vergleich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-oder-luft-wasser-waermepumpe)
+[Alle Beiträge im Ratgeber](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber)
+
+## Gilt das auch für Ihr Haus?
+
+Rufen Sie an oder schreiben Sie uns. Wir beantworten Ihre Frage für Ihre Parzelle und Ihre Heizung.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/blogs/ratgeber/foerderung-heizungsersatz-2027
+Titel: Förderung Erdwärmepumpe 2027: Stand Zürich | Eco Green
+Stand: 12.11.2026
+
+# Gibt es 2027 noch Fördergeld für die Erdwärmepumpe?
+
+Ja, der Bund führt das Gebäudeprogramm 2027 mit einer Übergangslösung weiter, nur die Zürcher Sätze für 2027 sind am 12.11.2026 noch nicht publiziert. Ab 01.01.2028 soll ein neues Programm von Bund und Kantonen gelten. Eine Zusicherung aus dem Programm 2026 gilt zwei Jahre.
+
+[Eco Green GmbH](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/ueber-uns) · Stand 12.11.2026
+
+## Was hat der Bund für 2027 entschieden?
+
+Für 2027 gilt eine Übergangslösung. Das schreibt der Bundesrat in seiner [Medienmitteilung vom 28.10.2026](https://www.admin.ch/de/newnsb/AH-xcGzxaLqA). Geändert wird nur die Finanzierung: Das Gebäudeprogramm läuft 2027 über einen Teil der CO2-Abgabe, die Fördermassnahmen und die Verteilung der Mittel richten sich weiter nach dem bisherigen Gesetz.
+
+Ab 01.01.2028 sollen das Gebäudeprogramm und das Impulsprogramm zu einem Programm zusammengeführt werden. Im Mittelpunkt steht der Ersatz fossiler Heizungen durch erneuerbare Energien. Der Bund stellt dafür bis 31.12.2034 jährlich höchstens CHF 410 Mio. bereit. Die Vorlage ist in der Vernehmlassung bis 11.02.2027. Welche Massnahmen ein Kanton fördert, entscheidet er selbst.
+
+## Was gilt im Kanton Zürich?
+
+Im Jahr 2026 fördert der Kanton den Ersatz einer Öl-, Gas- oder Elektroheizung durch eine Erdwärmepumpe mit den gleichen Sätzen wie 2025. Bezahlt wird das Programm 2026 aus dem Rahmenkredit 2023 bis 2026 des Kantonsrats und aus Mitteln der CO2-Abgabe. Die Beträge, alle Bedingungen und den Rechner finden Sie auf unserer Seite zur [Förderung der Erdwärmepumpe im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/foerderung).
+
+Für 2027 hat der Kanton auf seiner Förderseite bis heute weder Programm noch Sätze publiziert. Wir haben das am 12.11.2026 nachgesehen und tragen den neuen Stand hier ein, sobald er erscheint.
+
+## Was ist sicher und was ist offen?
+
+Sicher ist, dass der Bund 2027 weiter fördert. Offen sind vor allem die Zürcher Sätze ab 2027.
+
+| Sicher | Offen |
+| Das Gebäudeprogramm des Bundes läuft 2027 weiter, mit den bisherigen Fördermassnahmen. | Die Zürcher Fördersätze und Bedingungen für Gesuche ab 2027. |
+| Eine Zusicherung aus dem Zürcher Programm 2026 gibt Ihnen zwei Jahre ab ihrem Datum, um die Anlage zu bauen und den Abschluss einzureichen. | Die Bedingungen und Mindestsätze ab 2028. Sie stehen im gemeinsamen Fördermodell, das bis 11.02.2027 in der Vernehmlassung ist. |
+| Das Gesuch muss vor der Bohrung eingereicht sein. Nachträglich fördert der Kanton nicht. | Ob der Steuerabzug bei den Kantonssteuern nach 2028 bleibt. |
+| Der Steuerabzug ist in Zürich bis 2028 garantiert. | Ob Ihre Gemeinde 2027 einen eigenen Beitrag zahlt. |
+
+Wer 2027 bohren lassen will und Offerten schon in der Hand hat, kann das Gesuch noch 2026 einreichen. Die Zusicherung ist rechtsverbindlich, und die zwei Jahre reichen für eine Bohrung im Lauf von 2027. Für das Gesuch braucht es unter anderem die Offerte für den Heizungsersatz und den Nachweis, dass die Bohrfirma ein gültiges Gütesiegel trägt. Beides liefern wir Ihnen für das Gesuch. Was hinter diesem Siegel steht, erklärt der Artikel zum [FWS-Gütesiegel für Erdwärmesonden-Bohrfirmen](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/guetesiegel-erdwaermesonden-bohrfirma).
+
+## Wie lange gilt der Steuerabzug?
+
+Bis 2028 ist er laut Kanton Zürich garantiert. Investitionen in bestehende Gebäude, die Energie sparen, ziehen Sie in Zürich als Kosten des Liegenschaftenunterhalts vom Einkommen ab. Der abziehbare Betrag sinkt um den erhaltenen Förderbeitrag. Lässt sich die Investition auf mehrere Steuerjahre verteilen, sparen Sie mehr.
+
+Mit der Annahme der Eigenmietwert-Initiative entfällt der Abzug auf Bundesebene ab 2029, schreibt der [Kanton Zürich](https://www.zh.ch/de/umwelt-tiere/energie/energiefoerderung.html). Ob er bei den kantonalen Steuern ab 2029 weiter gilt, ist laut Kanton Gegenstand der aktuellen politischen Diskussion. Für eine Heizung, die 2027 oder 2028 ersetzt wird, ist der Abzug damit noch nutzbar. Ihre Steuerberatung rechnet, wie Sie ihn am besten auf die Jahre verteilen.
+
+## Zahlt die Gemeinde etwas dazu?
+
+Manche Gemeinden haben eigene Programme. Das Zürcher Förderprogramm 2026 erlaubt es, kommunale Beiträge mit dem Kantonsbeitrag zu kombinieren. Einen Überblick nach Postleitzahl gibt die Plattform energiefranken.ch, auf die der Kanton verweist.
+
+Die Gemeinde Regensdorf nennt auf ihrer Website keinen eigenen Beitrag an den Heizungsersatz. Sie bezahlt Hauseigentümern aber eine [kostenlose Energie-Erstberatung vor Ort](https://www.regensdorf.ch/kostenloseenergieberatung), beim Einfamilienhaus rund ein bis höchstens zwei Stunden, mit Hinweisen zu Förderbeiträgen.
+
+Wollen Sie das Gesuch noch 2026 einreichen, fragen Sie die Offerte über die [Kontaktseite](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt) an.
+
+Fragen
+
+## Kurz gefragt.
+Wann darf ich nach dem Fördergesuch bohren lassen?
+
+Für die Förderung zählt im Kanton Zürich die automatische Eingangsbestätigung der Gesuchplattform. Sie betrifft nur die Förderung. Gebohrt wird erst, wenn die gewässerschutzrechtliche Bewilligung vorliegt. Die verbindliche Förderzusage folgt innert vier Wochen nach Eingang der vollständigen Unterlagen.Kann ich Kantonsbeitrag und Gemeindebeitrag kombinieren?
+
+Ja. Das Zürcher Förderprogramm 2026 erlaubt Subventionen aus kommunalen Programmen, nicht aber die Kombination mit Programmen wie der Stiftung KliK.Fördert der Kanton auch in einem Wärmeverbundgebiet?
+
+Liegt die Liegenschaft in einem nicht förderberechtigten Verbundgebiet der kommunalen Energieplanung, fördert der Kanton die Wärmepumpe nach dem Programm 2026 nicht. Es gibt Ausnahmen, etwa wenn der Verbund die Liegenschaft nicht anschliessen will.Wie viel Geld stellt der Bund ab 2028 bereit?
+
+Laut Vernehmlassungsvorlage des Bundesrats vom 28.10.2026 jährlich höchstens CHF 410 Mio. bis 31.12.2034, finanziert aus der CO2-Abgabe.
+
+## Quellen.
+
+- [Der Bundesrat, Medienmitteilung zur Neugestaltung der Gebäudeförderung, 28.10.2026](https://www.admin.ch/de/newnsb/AH-xcGzxaLqA), abgerufen 12.11.2026
+- [Kanton Zürich, Förderung und Beratung rund um Energie](https://www.zh.ch/de/umwelt-tiere/energie/energiefoerderung.html), abgerufen 12.11.2026
+- [Kanton Zürich, Förderprogramm 2026](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/umwelt-tiere/energie/energieberatung-und-energiefoerderung/ktzh_foerderprogramm_2026.pdf), abgerufen 12.11.2026
+- [Kanton Zürich, Förderprogramm Energie geht 2026 unverändert weiter, 24.10.2025](https://www.zh.ch/de/news-uebersicht/mitteilungen/2025/umwelt-tiere/energie/foerderprogramm-energie-geht-2026-unveraendert-weiter.html), abgerufen 12.11.2026
+- [Gemeinde Regensdorf, Kostenlose Energieberatung](https://www.regensdorf.ch/kostenloseenergieberatung), abgerufen 12.11.2026
+
+Ratgeber
+
+## Weiterlesen.
+
+- Stand 30.11.2026
+
+### [Was kostet eine Erdsondenbohrung?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-kosten)
+- Stand 12.11.2026
+
+### [Heizungsersatz im Kanton Zürich: was das Energiegesetz verlangt](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/heizungsersatz-zuerich-energiegesetz)
+- Stand 12.11.2026
+
+### [Das FWS-Gütesiegel für Erdwärmesonden-Bohrfirmen erklärt](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/guetesiegel-erdwaermesonden-bohrfirma)
+[Alle Beiträge im Ratgeber](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber)
+
+## Gilt das auch für Ihr Haus?
+
+Rufen Sie an oder schreiben Sie uns. Wir beantworten Ihre Frage für Ihre Parzelle und Ihre Heizung.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/blogs/ratgeber/erdsonde-tiefe
+Titel: Erdsonde Tiefe: wie tief wird gebohrt? | Eco Green
+Stand: 12.11.2026
+
+# Wie tief wird eine Erdsonde gebohrt?
+
+Laut EnergieSchweiz liegt die Standardtiefe einer Erdsonde bei 100 bis 300 Metern. Wie tief Ihre Sonde wird, bestimmen der Wärmebedarf des Hauses, der Untergrund und die Vorgaben des Kantons an Ihrem Standort.
+
+[Eco Green GmbH](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/ueber-uns) · Stand 12.11.2026
+
+Die meisten Erdwärmesonden reichen 100 bis 300 Meter in den Boden. Diese Spanne nennt EnergieSchweiz, das Programm des Bundesamts für Energie, als Standardtiefe. Wo Ihre Sonde darin landet, ergibt eine Rechnung für Ihr Haus. Und manchmal setzt der Kanton eine Grenze, bevor die Rechnung zu Ende ist.
+
+## Was bestimmt die Tiefe der Sonde?
+
+Am meisten zählt der Wärmebedarf. Je mehr Wärme ein Haus im Jahr braucht, desto mehr Sondenmeter muss es im Boden haben. Ein unsaniertes Haus mit Ölheizung braucht mehr als eines nach einer Sanierung von Dach und Fenstern. Wer ohnehin dämmen will, rechnet die Sonde darum besser nach der Sanierung.
+
+Dazu kommen Untergrund und Standort. Gestein und Grundwasser leiten Wärme unterschiedlich gut. An manchen Orten begrenzt der Kanton die Tiefe zum Schutz des Grundwassers. EnergieSchweiz nennt beides neben dem Heizbedarf als Grund für die Tiefe.
+
+## Wie warm ist der Boden in welcher Tiefe?
+
+Ab etwa 10 bis 15 Metern hat der Boden das ganze Jahr 8 bis 12 °C, schreibt [EnergieSchweiz zur Erdsondenbohrung](https://www.energieschweiz.ch/wohnen/heizungssysteme/erdsondenbohrung/). Darunter steigt die Temperatur im Schnitt um rund 3 °C je 100 Meter. Die Planungshilfe des AWEL nennt für den Kanton Zürich in 15 Metern je nach Höhenlage 9 bis 12 °C.
+
+| Tiefe | Bodentemperatur, grob gerechnet |
+| 15 m | 8 bis 12 °C |
+| 100 m | rund 3 °C wärmer als nahe der Oberfläche |
+| 200 m | rund 6 °C wärmer |
+| 300 m | rund 9 °C wärmer |
+
+Gerechnet mit dem Mittelwert von EnergieSchweiz. Am einzelnen Ort hängt die Kurve am Gestein. Für die Wärmepumpe zählt die Temperatur entlang der ganzen Sonde. Eine tiefere Sonde liegt im Mittel in wärmerem Boden.
+
+## Wie tief darf im Kanton Zürich gebohrt werden?
+
+Erdwärmesonden sind laut Kanton in der Regel senkrechte Bohrungen bis höchstens rund 500 Meter. An vielen Standorten erlaubt der Wärmenutzungsatlas weniger, um tiefe Grundwasserleiter im Fels zu schützen. Ein Beispiel des AWEL von 2023 zeigt die Abstufung: bis 200 Meter ohne spezielle Auflagen, darunter bis 350 Meter mit geologischer Begleitung, tiefer gar nicht. Das gilt für einen bestimmten Standort. Ihre Grenze steht im Atlas, wir lesen sie vor der Offerte für Ihre Parzelle heraus. Wie man ihn liest, erklärt der Beitrag [Wärmenutzungsatlas des Kantons Zürich lesen](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/waermenutzungsatlas-zuerich).
+
+Seit 01.05.2023 erteilt das AWEL die Bewilligung auf die maximal zulässige Bohrtiefe. Ändert sich die Planung nach einer neuen Wärmebedarfsrechnung, darf bis zu dieser Tiefe ohne vorgängige Meldung gebohrt werden.
+
+## Eine tiefe Sonde oder mehrere kürzere?
+
+Beides kommt vor. Laut einem Bericht des AWEL von 2015 werden pro Bewilligung in der Regel mehrere eng benachbarte Bohrungen ausgeführt. Welche Lösung passt, hängt an Grundstück und Untergrund.
+
+| | eine tiefe Sonde | mehrere kürzere Sonden |
+| Bohrpunkte | einer | mehrere, mit Abstand zueinander und zur Grenze |
+| Bodentemperatur | reicht in wärmere Schichten | bleibt in kühleren Schichten |
+| Tiefengrenze am Standort | kann zu knapp sein | bleibt darunter |
+
+Wie viel Platz das Gerät braucht und wie lange gebohrt wird, steht im Beitrag [Die Bohrtage im Garten](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsondenbohrung-baustelle). Bei Sonden über rund 200 Metern ist laut Planungshilfe des AWEL von 2010 auch reines Wasser als Wärmeträger möglich, ohne Glykol. Ein Meterpreis allein entscheidet die Frage nicht. Was eine Bohrung als Ganzes kostet, steht im Beitrag [Was kostet eine Erdsondenbohrung](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-kosten).
+
+## Wie wird die Sonde ausgelegt?
+
+Nach der Norm SIA 384/6 «Erdwärmesonden». Die Planungshilfe des AWEL verlangt, dass Dimensionierung und technische Anforderungen danach erfolgen. Laut EnergieSchweiz werden Anzahl und Länge der Sonden mit einer Simulation berechnet. Den Wärmebedarf liefert Ihr Heizungsinstallateur oder Planer. Daraus und aus dem Untergrund legen wir die Sonden aus.
+
+In die Rechnung gehen die Heizleistung der Wärmepumpe und die Wärme, die dem Boden über das Jahr entzogen wird. Beide Werte verlangt auch das Bewilligungsgesuch des Kantons. Ist die Sonde zu kurz, kühlt der Boden um sie über die Jahre aus. Warum das so ist und was dagegen hilft, erklärt der Beitrag [Wie lange hält eine Erdsonde](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-lebensdauer-regeneration).
+
+Schicken Sie uns die Adresse Ihrer Liegenschaft an info@eco-green.ch, wir melden uns mit einer ersten Einschätzung zu Ihrer Sonde.
+
+Fragen
+
+## Kurz gefragt.
+Woraus besteht eine Erdsonde?
+
+Meist aus einem Doppel-U-Rohr aus Polyethylen. Darin zirkuliert eine Wärmeträgerflüssigkeit, die die Wärme des Bodens zur Wärmepumpe bringt.Was passiert mit dem Bohrloch um die Sonde?
+
+Es wird von unten nach oben unter Druck mit einer Zement-Bentonit-Mischung verfüllt. Das sichert den Wärmeaustausch und dichtet das Bohrloch gegen das Grundwasser ab.Wird es mit der Tiefe immer wärmer?
+
+Ja, im Schnitt um rund 3 °C je 100 Meter. Im Bereich bis rund 400 Meter erreicht der Boden laut AWEL höchstens etwa 20 °C, tiefer beginnt die tiefe Geothermie.Kann die Tiefe nach der Bewilligung noch ändern?
+
+Ja. Seit 01.05.2023 bewilligt das AWEL auf die maximal zulässige Bohrtiefe, bis dahin darf ohne vorgängige Meldung angepasst werden. Die tatsächliche Tiefe steht danach im Bohrprotokoll.
+
+## Quellen.
+
+- [EnergieSchweiz, Erdsondenbohrung](https://www.energieschweiz.ch/wohnen/heizungssysteme/erdsondenbohrung/), abgerufen 12.11.2026
+- [Kanton Zürich, Erdwärmesonden](https://www.zh.ch/de/planen-bauen/bauvorschriften/energienutzung-untergrund-wasser/erdwaermesonden.html), abgerufen 12.11.2026
+- [AWEL, Planungshilfe Energienutzung aus Untergrund und Grundwasser (Juni 2010)](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/mehr-zum-thema/planungshilfe_waermenutzung.pdf), abgerufen 12.11.2026
+- [AWEL, Infobrief Änderungen Bewilligungspraxis bei Erdwärmesondenbohrungen (24.02.2023)](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/Infobrief%20%C3%84nderungen%20Mai23.pdf), abgerufen 12.11.2026
+- [AWEL, Tiefenbeschränkung von Erdwärmesonden zum Schutz der Felsaquifere Obere Meeresmolasse und Malm (Bericht April 2015)](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/mehr-zum-thema/tiefenbeschraenkung_ews.pdf), abgerufen 12.11.2026
+- [AWEL, Gesuch um Erteilung der gewässerschutzrechtlichen Bewilligung für eine Erdwärmesonden-Wärmepumpenanlage (Stand 06.2024)](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/gesuch_erdsonden.pdf), abgerufen 12.11.2026
+
+Ratgeber
+
+## Weiterlesen.
+
+- Stand 12.11.2026
+
+### [Wärmenutzungsatlas Zürich: So lesen Sie die Karte für Ihre Parzelle](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/waermenutzungsatlas-zuerich)
+- Stand 30.11.2026
+
+### [Was kostet eine Erdsondenbohrung?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-kosten)
+- Stand 12.11.2026
+
+### [Wie lange hält eine Erdsonde?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-lebensdauer-regeneration)
+[Alle Beiträge im Ratgeber](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber)
+
+## Gilt das auch für Ihr Haus?
+
+Rufen Sie an oder schreiben Sie uns. Wir beantworten Ihre Frage für Ihre Parzelle und Ihre Heizung.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/blogs/ratgeber/erdsondenbohrung-baustelle
+Titel: Erdsondenbohrung: die Bohrtage im Garten | Eco Green
+Stand: 30.11.2026
+
+# Erdsondenbohrung: Was an den Bohrtagen bei Ihnen passiert
+
+Für eine Bohrung von 100 Metern mit Installation rechnet EnergieSchweiz unter normalen Verhältnissen mit zwei bis drei Tagen. Gerät und Material brauchen mindestens 30 bis 32 Quadratmeter, der Bohrschlamm wird aufgefangen und nach kantonalen Vorgaben entsorgt.
+
+[Eco Green GmbH](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/ueber-uns) · Stand 30.11.2026
+
+Die Bohrung ist der kürzeste Teil auf dem Weg zur Erdwärme und der sichtbarste. Ein paar Tage steht ein Raupenbohrgerät in Ihrem Garten, daneben Kompressor und Mulden. Was davor und danach geschieht, von der ersten Anfrage über Bewilligung und Förderung bis zur Übergabe, beschreibt die Seite [Ablauf einer Erdsondenbohrung](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/ablauf). Hier geht es um die Tage, an denen gebohrt wird.
+
+## Wie viel Platz braucht das Bohrgerät?
+
+Laut EnergieSchweiz braucht die Baustelle für Geräte und Material mindestens 30 bis 32 Quadratmeter. Dazu kommt die Zufahrt bis zum Bohrpunkt. Unsere Raupenbohrgeräte fahren auf Ketten bis zum Bohrpunkt. Wo zwischen Strasse und Garten kein Weg frei ist, kann ein Kran das Gerät über das Haus heben.
+
+Wo genau gebohrt wird, ist vorher festgelegt. Die Sondenstandorte stehen vermasst im Situationsplan, den wir für das Bewilligungsgesuch zusammenstellen. Mehr dazu im Beitrag [Bewilligung für eine Erdwärmesonde im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-bewilligung-zuerich).
+
+## Wie lange wird gebohrt?
+
+Für eine 100 Meter tiefe Bohrung mit Installation rechnet [EnergieSchweiz zur Erdsondenbohrung](https://www.energieschweiz.ch/wohnen/heizungssysteme/erdsondenbohrung/) unter Standardverhältnissen meist mit zwei bis drei Tagen. Das Faktenblatt der Ostschweizer Umweltämter zu Bohrschlämmen nennt für einfache Bohrungen eine Dauer von einem bis drei Tagen. Mehr Meter und mehrere Bohrlöcher brauchen mehr Zeit. Bei uns dauert eine Sonde von 200 Metern rund zwei Tage. Wie viele Tage es bei Ihnen werden, hängt an Sondenlänge und Untergrund.
+
+## Wie laut wird es, und wann darf gebohrt werden?
+
+Bohren ist laut, das lässt sich nicht wegreden. Das Bundesamt für Umwelt hält fest: «Bauherrschaft und Unternehmer müssen für lärmmindernde Massnahmen sorgen.» Wann gearbeitet werden darf, bestimmt Ihre Gemeinde.
+
+Laut [Kanton Zürich zum Baulärm](https://www.zh.ch/de/umwelt-tiere/laerm-schall/weitere-laermarten.html) sind die Gemeinden zuständig. Sie legen die Ruhezeiten in ihrer Polizeiverordnung fest, kontrollieren Baustellen und nehmen Klagen entgegen. Wer in Ruhezeiten arbeiten muss, braucht eine Bewilligung der Gemeinde. Für störenden Lärm zwischen 19 Uhr und 7 Uhr verlangt die kantonale Baulärmverordnung eine schriftliche Bewilligung. Die genauen Zeiten für Ihre Adresse stehen in der Polizeiverordnung Ihrer Gemeinde.
+
+Ein Wort an die Nachbarn vor Bohrbeginn nimmt viel Druck aus diesen Tagen. Sie wissen dann, wie lange es dauert und wann es ruhig ist.
+
+## Wohin geht der Bohrschlamm?
+
+Beim Bohren fällt Schlamm aus Wasser und Gesteinsmehl an. EnergieSchweiz schreibt, er werde in Mulden gesammelt und dürfe nicht unbehandelt entsorgt werden. Die Wege legen die Kantone fest. Der Kanton Zürich verweist auf das Faktenblatt BAU 10 der Ostschweizer Umweltämter vom 25.08.2016. Danach gehört ungetrennter Bohrschlamm grundsätzlich weder in die Kanalisation noch in ein Gewässer.
+
+Bei Spülbohrungen rechnet das Faktenblatt mit rund 10 Kubikmetern Schlamm und Bohrwasser je 100 Meter Bohrung. Auf kleinen Baustellen mit bis zu drei Sonden wird das Material in der Praxis meist direkt in einen Tankwagen abgesaugt.
+
+## Was passiert nach der Bohrung?
+
+Die Sonde wird ins Bohrloch eingeführt und das Bohrloch verfüllt. Danach wird sie laut EnergieSchweiz an das Wärmepumpensystem angeschlossen, mit Sole gefüllt und auf Dichtheit geprüft. Von der Sonde führen Leitungen im Boden ins Haus. Was wir übernehmen und was Ihr Heizungsinstallateur macht, zeigt die Seite [Leistungen von Eco Green](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/leistungen).
+
+## Was bleibt danach vom Garten?
+
+Die Sonde selbst liegt im Boden und ist nicht zu sehen. Spuren bleiben dort, wo Gerät, Mulden und Leitungsgraben lagen. Wer die Fläche danach wieder herstellt, klären Sie am besten vor Bohrbeginn, mit uns und mit Ihrem Gärtner.
+
+## Was bereiten Sie vor?
+
+- eine freie Zufahrt bis zum Bohrpunkt und Platz für Gerät und Material
+- Angaben zu Leitungen im Boden, etwa Wasser- oder Stromleitungen, soweit Sie sie kennen
+- ein Gespräch mit den Nachbarn, besonders wenn eine Sonde nahe an der Grenze liegt
+- Gartenmöbel und Spielsachen aus dem Arbeitsbereich
+
+Ob bei Ihnen gebohrt werden darf, klären wir vor allem anderen: Schicken Sie uns die Adresse Ihrer Liegenschaft an info@eco-green.ch, wir prüfen die Parzelle im Wärmenutzungsatlas.
+
+Fragen
+
+## Kurz gefragt.
+Wird beim Bohren Wasser gebraucht?
+
+Das hängt vom Verfahren ab. Bei der Rotations-Spülbohrung wird mit einer Spülung gebohrt, bei der Imloch-Hammerbohrung treibt Druckluft den Bohrhammer an. Beide Verfahren sind laut Faktenblatt BAU 10 üblich.Darf am Samstag gebohrt werden?
+
+Das regelt die Polizeiverordnung Ihrer Gemeinde. Laut Kanton Zürich wird in der Regel Montag bis Samstag vormittags und nachmittags gearbeitet, die Ruhezeiten der Gemeinde gehen vor.Kann der Bohrschlamm im Garten bleiben?
+
+Nein, er wird abgeführt und nach den Vorgaben des Kantons entsorgt. Auf dem Boden ausgebracht, kann er laut Faktenblatt BAU 10 die Poren verstopfen und die Bodenfruchtbarkeit beeinträchtigen.Woher weiss das Bohrteam, wo genau gebohrt wird?
+
+Aus dem Situationsplan im Bewilligungsgesuch. Darauf sind die Sondenstandorte vermasst eingezeichnet, und die Bewilligung gilt für diese Standorte.
+
+## Quellen.
+
+- [EnergieSchweiz, Erdsondenbohrung](https://www.energieschweiz.ch/wohnen/heizungssysteme/erdsondenbohrung/), abgerufen 12.11.2026
+- [KVU Ost, Faktenblatt BAU 10: Umgang mit Bohrschlämmen aus Erdwärmesondenbohrungen (25.08.2016)](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/faktenblatt%20kvu%20ost-ch_bohrschlaemme.pdf), abgerufen 12.11.2026
+- [Kanton Zürich, Weitere Lärmarten (Baulärm)](https://www.zh.ch/de/umwelt-tiere/laerm-schall/weitere-laermarten.html), abgerufen 12.11.2026
+- [BAFU, Baulärm](https://www.bafu.admin.ch/bafu/de/home/themen/laerm/fachinformationen/laermbelastung/baulaerm.html), abgerufen 12.11.2026
+- [AWEL, Gesuch um Erteilung der gewässerschutzrechtlichen Bewilligung für eine Erdwärmesonden-Wärmepumpenanlage (Stand 06.2024)](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/gesuch_erdsonden.pdf), abgerufen 12.11.2026
+
+Ratgeber
+
+## Weiterlesen.
+
+- Stand 12.11.2026
+
+### [Bewilligung für eine Erdwärmesonde im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-bewilligung-zuerich)
+- Stand 12.11.2026
+
+### [Wie tief wird eine Erdsonde gebohrt?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-tiefe)
+- Stand 30.11.2026
+
+### [Was kostet eine Erdsondenbohrung?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-kosten)
+[Alle Beiträge im Ratgeber](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber)
+
+## Gilt das auch für Ihr Haus?
+
+Rufen Sie an oder schreiben Sie uns. Wir beantworten Ihre Frage für Ihre Parzelle und Ihre Heizung.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/blogs/ratgeber/erdsonde-lebensdauer-regeneration
+Titel: Erdsonde Lebensdauer und Regeneration | Eco Green
+Stand: 12.11.2026
+
+# Wie lange hält eine Erdsonde?
+
+Für Erdwärmesonden gilt nach den Normen SIA 384/6 und 384/7 eine Lebensdauer von mindestens 50 Jahren, schreibt EnergieSchweiz. Bei der Wärmepumpe rechnet die Praxis mit mindestens 20 Jahren, die Sonde überdauert also mehr als ein Gerät.
+
+[Eco Green GmbH](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/ueber-uns) · Stand 12.11.2026
+
+Die Sonde im Boden ist für Jahrzehnte gebaut. Laut [EnergieSchweiz zu Wärmepumpen](https://www.energieschweiz.ch/wohnen/heizungssysteme/waermepumpen/) erreichen Erdwärmesonden nach den Normen SIA 384/6 und SIA 384/7 eine Lebensdauer von mindestens 50 Jahren. Für die Wärmepumpe im Keller rechnet die Praxis mit mindestens 20 Jahren. Wer heute bohrt, ersetzt also wahrscheinlich irgendwann die Wärmepumpe, und die Sonde bleibt.
+
+## Was hält länger, Sonde oder Wärmepumpe?
+
+| Teil | Lebensdauer laut EnergieSchweiz |
+| Erdwärmesonde | mindestens 50 Jahre, nach SIA 384/6 und 384/7 |
+| Wärmepumpe | in der Praxis mindestens 20 Jahre |
+
+Die Sonde besteht meist aus einem Doppel-U-Rohr aus Polyethylen in einem verfüllten Bohrloch, so beschreibt es die Planungshilfe des AWEL. Bewegliche Teile hat sie keine. Wie gut sie über die Jahre arbeitet, hängt vor allem am Boden um sie herum.
+
+## Warum kann der Boden auskühlen?
+
+Der Boden kühlt aus, wenn die Sonde ihm über Jahre mehr Wärme entzieht, als nachfliesst. Laut EnergieSchweiz fliesst Wärme aus tieferen Schichten von selbst nach. Sinkt die Temperatur um die Sonde trotzdem, arbeitet die Wärmepumpe mit kälterer Sole und weniger effizient.
+
+Das Risiko wächst, wo viele Sonden nahe beieinander liegen, denn sie entziehen demselben Boden Wärme. Im Kanton Zürich waren bis Ende 2013 über 18'000 Bewilligungen für Erdwärmesonden-Anlagen erteilt, mit damals rund 1'500 neuen im Jahr. Pro Bewilligung werden in der Regel mehrere Bohrungen ausgeführt. So steht es im Bericht des AWEL von 2015.
+
+## Was zeigt die Arbeit der Hochschule Luzern?
+
+Eine Bachelorarbeit der Hochschule Luzern hat 2022 ein Areal in St. Gallen mit acht Erdwärmesonden-Anlagen bis 2068 simuliert, sieben davon waren im heutigen Zustand unterkühlt. Es ist ein einzelnes Areal, für dichte Quartiere aber ein Hinweis, die Nachbarsonden bei der Auslegung ernst zu nehmen.
+
+## Was ist Regeneration?
+
+Regeneration heisst, dem Boden Wärme zurückzugeben. [EnergieSchweiz zur Erdsondenbohrung](https://www.energieschweiz.ch/wohnen/heizungssysteme/erdsondenbohrung/) beschreibt zwei Wege. Passiv erholt sich der Boden mit Wärme aus der Tiefe. Aktiv lässt sich nachhelfen, indem man im Sommer Wärme von der Oberfläche in den Boden führt. Bei kleineren Anlagen unter 100 kW genügt laut einem Beispiel aus Meilen ein Regenerationsgrad von 50 bis 70 Prozent.
+
+Wer regeneriert, gibt das schon im Bewilligungsgesuch an. Das Formular des Kantons Zürich fragt nach der Wärme, die in den Untergrund eingetragen wird, die Unterlagen dafür stellen wir zusammen. Ob der Kanton das zusätzlich fördert, steht auf der Seite [Förderbeitrag Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/foerderung).
+
+## Wann wird Regeneration nötig?
+
+Das zeigt die Auslegung nach SIA 384/6. Je mehr Sonden in der Nachbarschaft liegen, desto eher reicht der natürliche Nachfluss nicht. Dann helfen eine längere Sonde oder Regeneration. Wie die Länge berechnet wird, steht im Beitrag [Wie tief wird eine Erdsonde gebohrt](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-tiefe).
+
+Bei grossen Sondenfeldern unter Überbauungen und Bürobauten gehört der Wechsel zum Konzept. Laut Planungshilfe des AWEL laufen sie meist im Jahreszyklus, im Winter heizen und im Sommer kühlen. Ein beträchtlicher Teil der Sommerwärme lässt sich so im Winter wieder nutzen.
+
+## Kann die Sonde im Sommer kühlen?
+
+Ja, leicht. Laut EnergieSchweiz kann kühles Wasser aus der Sonde über die Fussbodenheizung Wärme aus den Räumen abführen. Das stützt die Regeneration, denn die Raumwärme geht in den Boden. Die Planungshilfe des AWEL nennt das «Free Cooling», gekühlt wird dabei meist an der Wärmepumpe vorbei. Ob Ihr Haus so kühlen kann, hängt an Wärmeverteilung und Wärmepumpe und klärt Ihr Installateur.
+
+Schicken Sie uns die Adresse Ihrer Liegenschaft an info@eco-green.ch, dann prüfen wir Ihre Parzelle im Wärmenutzungsatlas und sagen Ihnen, worauf es bei der Auslegung an Ihrem Standort ankommt.
+
+Fragen
+
+## Kurz gefragt.
+Kann ich die Sonde für die nächste Wärmepumpe weiter nutzen?
+
+Dafür ist sie gebaut. Mit mindestens 50 Jahren Lebensdauer überdauert die Sonde mehr als eine Wärmepumpe. Ob sie zur neuen Wärmepumpe passt, prüft der Installateur.Was ist ein Regenerationsgrad?
+
+Der Anteil der im Winter entzogenen Wärme, der dem Boden wieder zugeführt wird. EnergieSchweiz nennt für kleinere Anlagen unter 100 kW in einem Beispiel aus Meilen 50 bis 70 Prozent als ausreichend.Muss ich Regeneration im Bewilligungsgesuch angeben?
+
+Ja. Das Gesuchsformular des Kantons Zürich fragt nach der Wärme, die in den Untergrund eingetragen wird, und führt Regeneration als eigene Funktion auf.Erholt sich ein ausgekühlter Boden wieder?
+
+Nicht immer. Die Arbeit der Hochschule Luzern fand in ihrer Simulation Anlagen, die so stark unterkühlt waren, dass auch eine Regeneration den Zustand nicht verbesserte. Darum zählt die Auslegung von Anfang an.
+
+## Quellen.
+
+- [EnergieSchweiz, Wärmepumpen](https://www.energieschweiz.ch/wohnen/heizungssysteme/waermepumpen/), abgerufen 12.11.2026
+- [EnergieSchweiz, Erdsondenbohrung](https://www.energieschweiz.ch/wohnen/heizungssysteme/erdsondenbohrung/), abgerufen 12.11.2026
+- [Hochschule Luzern, Eigenmann und Bernal, Untersuchung von bestehenden EWS-Anlagen im Bezug auf die SIA-Norm 384/6:2021, Bachelor-Thesis 2022 (Poster)](https://sites.hslu.ch/ta-bachelorarbeiten/wp-content/uploads/sites/6/2022/07/BAT_G_22_19_Eigenmann_Bernal.pdf), abgerufen 12.11.2026
+- [AWEL, Tiefenbeschränkung von Erdwärmesonden zum Schutz der Felsaquifere Obere Meeresmolasse und Malm (Bericht April 2015)](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/mehr-zum-thema/tiefenbeschraenkung_ews.pdf), abgerufen 12.11.2026
+- [AWEL, Planungshilfe Energienutzung aus Untergrund und Grundwasser (Juni 2010)](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/mehr-zum-thema/planungshilfe_waermenutzung.pdf), abgerufen 12.11.2026
+- [AWEL, Gesuch um Erteilung der gewässerschutzrechtlichen Bewilligung für eine Erdwärmesonden-Wärmepumpenanlage (Stand 06.2024)](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/bauvorschriften/energienutzung-aus-untergrund-und-wasser/gesuch_erdsonden.pdf), abgerufen 12.11.2026
+
+Ratgeber
+
+## Weiterlesen.
+
+- Stand 12.11.2026
+
+### [Wie tief wird eine Erdsonde gebohrt?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-tiefe)
+- Stand 12.11.2026
+
+### [Gibt es 2027 noch Fördergeld für die Erdwärmepumpe?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/foerderung-heizungsersatz-2027)
+- Stand 12.11.2026
+
+### [Erdsonde oder Luft-Wasser-Wärmepumpe im Vergleich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-oder-luft-wasser-waermepumpe)
+[Alle Beiträge im Ratgeber](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber)
+
+## Gilt das auch für Ihr Haus?
+
+Rufen Sie an oder schreiben Sie uns. Wir beantworten Ihre Frage für Ihre Parzelle und Ihre Heizung.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/blogs/ratgeber/guetesiegel-erdwaermesonden-bohrfirma
+Titel: FWS-Gütesiegel Erdwärmesonden: was es prüft | Eco Green
+Stand: 12.11.2026
+
+# Das FWS-Gütesiegel für Erdwärmesonden-Bohrfirmen erklärt
+
+Das Gütesiegel vergibt eine Kommission der Fachvereinigung Wärmepumpen Schweiz FWS an Bohrfirmen, die ihr Reglement erfüllen und auf der Bohrstelle unangemeldet geprüft werden. Im Kanton Zürich gehört der Nachweis zum Fördergesuch für die Erdwärmepumpe, im Aargau darf grundsätzlich nur eine Firma mit Siegel bohren.
+
+[Eco Green GmbH](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/ueber-uns) · Stand 12.11.2026
+
+## Wer vergibt das Gütesiegel?
+
+Die Gütesiegelkommission EWS. Sie wird von der Fachvereinigung Wärmepumpen Schweiz FWS eingesetzt und wirkt für die ganze Schweiz. Grundlage ist das [Reglement vom 09.07.2026](https://www.fws.ch/wp-content/uploads/2026/07/20260709_Reglement_Guetesiegel_EWS.pdf). Das Siegel erhalten nur Bohrunternehmen mit Sitz in der Schweiz, die selbst bohren.
+
+## Was wird geprüft?
+
+Geprüft wird alles, was zum Bohren und zum Einbau der Sonde gehört. Massgebend sind unter anderem die Norm SIA 384/6:2021 für Erdwärmesonden, die SIA 118 für Bauarbeiten und die Vollzugshilfe des BAFU zur Wärmenutzung aus Boden und Untergrund. Von den 34 Anforderungen des Reglements betreffen Sie als Eigentümer diese direkt:
+
+- Die Firma prüft vor Bohrbeginn, ob alle Bewilligungen von Kanton und Gemeinde vorliegen.
+- Gewässerschutzrechtliche Bewilligung und Notfallliste liegen auf der Baustelle.
+- Das Bohrgerät führt Material für Störfälle mit, etwa für artesisch gespanntes Grundwasser oder austretendes Gas.
+- Die Sondenrohre sind ab Werk verschweisst und auf Dichtheit geprüft.
+- Das Bohrloch wird vom Grund bis zur Oberfläche lückenlos hinterfüllt, der Vorgang wird elektronisch gemessen und protokolliert.
+- Danach folgen eine Durchfluss- und eine Dichtheitsprüfung, ebenfalls elektronisch protokolliert.
+- Das Bohrprotokoll geht an die Behörde und an den Auftraggeber.
+- Der Bohrschlamm wird fachgerecht entsorgt.
+- Subunternehmer müssen selbst das Siegel tragen, das Bohrpersonal bildet sich regelmässig weiter.
+
+## Wie läuft die Prüfung ab?
+
+Die Firma stellt einen Antrag mit Selbstdeklaration. Die Kommission prüft die Unterlagen und begleitet danach Bohrgruppen bei echten Bohrungen. Diese Audits auf der Bohrstelle finden unangemeldet statt.
+
+Danach gilt das Siegel höchstens drei Jahre und lässt sich jeweils um drei Jahre verlängern. Die Zertifikate gelten für ein Kalenderjahr. Auch während der Laufzeit darf die Kommission Stichproben am Firmensitz oder auf Baustellen machen. Verstösse werden sanktioniert, bis zum Entzug des Siegels.
+
+## Wo ist das Siegel Pflicht?
+
+Im Kanton Zürich verlangt es die Förderung. Das [Förderprogramm 2026](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/umwelt-tiere/energie/energieberatung-und-energiefoerderung/ktzh_foerderprogramm_2026.pdf) nennt bei der Erdwärmepumpe unter den Unterlagen, die vor der Bohrung eingereicht werden: «Gültiges Gütesiegel für Bohrfirma». Ohne diesen Nachweis gibt es keinen Kantonsbeitrag, unseren legen wir Ihnen für das Gesuch bei. Für die Bewilligung empfiehlt das AWEL eine Firma mit Siegel. Wie hoch der Beitrag ist und welche Bedingungen dazukommen, steht auf unserer Seite zur [Förderung im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/foerderung).
+
+Im Kanton Aargau dürfen laut Anleitung des Kantons zum Bewilligungsgesuch grundsätzlich nur Firmen mit Siegel bohren.
+
+Weil das Siegel zum Gesuch gehört, lohnt es sich, die Bohrfirma vor dem Fördergesuch festzulegen. Wann das Gesuch eingereicht sein muss und was für 2027 gilt, steht im Artikel zur [Förderung für den Heizungsersatz 2027](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/foerderung-heizungsersatz-2027).
+
+## Wie prüfen Sie, ob eine Firma das Siegel hat?
+
+Die FWS führt eine öffentliche Liste und aktualisiert sie regelmässig. Sie finden sie auf der [Seite Bohrfirmen mit Gütesiegel](https://www.fws.ch/unser-adressportal/bohrfirmen-mit-guetesiegel/) als PDF, der aktuelle Stand ist September 2026. Jeder Eintrag nennt Firma, Ansprechperson, Adresse und Telefon.
+
+- Vergleichen Sie den genauen Firmennamen mit dem Namen auf der Offerte. Eine ähnlich lautende Firma hat nicht automatisch das Siegel.
+- Fragen Sie nach dem Zertifikat für das laufende Jahr. Ein Siegel aus einem früheren Jahr reicht nicht.
+- Bohrt eine andere Firma als die, die offeriert, muss auch diese das Siegel tragen.
+
+Die Eco Green GmbH in Regensdorf steht auf der Liste, Stand September 2026. Anfragen können Sie über die [Kontaktseite](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt).
+
+Fragen
+
+## Kurz gefragt.
+Wie lange ist ein Gütesiegel gültig?
+
+Höchstens drei Jahre, danach kann es um jeweils drei Jahre verlängert werden. Die Zertifikate selbst gelten für ein Kalenderjahr.Darf eine Firma mit Siegel Subunternehmer einsetzen?
+
+Nur solche, die selbst das Gütesiegel tragen oder zum Betrieb eines Siegelträgers gehören. So steht es im Reglement vom 09.07.2026.Wer bekommt das Bohrprotokoll?
+
+Nach dem Reglement geht das vollständige Bohrprotokoll an die zuständige Behörde, an den Auftraggeber und gegebenenfalls an die hydrogeologische Fachperson.Gibt es das Siegel auch für ausländische Firmen?
+
+Nein. Das Reglement erteilt es nur ausführenden Bohrunternehmen mit Sitz in der Schweiz.
+
+## Quellen.
+
+- [FWS, Bohrfirmen mit Gütesiegel](https://www.fws.ch/unser-adressportal/bohrfirmen-mit-guetesiegel/), abgerufen 12.11.2026
+- [FWS, Reglement Gütesiegel für Erdwärmesonden-Bohrfirmen vom 09.07.2026](https://www.fws.ch/wp-content/uploads/2026/07/20260709_Reglement_Guetesiegel_EWS.pdf), abgerufen 12.11.2026
+- [FWS, Gütesiegelliste für Erdwärmesonden-Bohrfirmen, Stand September 2026](https://www.fws.ch/wp-content/uploads/2026/09/FWS_GSP_Guetesiegelliste_D_F.pdf), abgerufen 12.11.2026
+- [Kanton Zürich, Förderprogramm 2026](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/umwelt-tiere/energie/energieberatung-und-energiefoerderung/ktzh_foerderprogramm_2026.pdf), abgerufen 12.11.2026
+- [Kanton Zürich, Erdwärmesonden](https://www.zh.ch/de/planen-bauen/bauvorschriften/energienutzung-untergrund-wasser/erdwaermesonden.html), abgerufen 12.11.2026
+- [Kanton Aargau, Bewilligung für die Erdwärmenutzung mit Erdwärmesonden beantragen (11.02.2026)](https://www.ag.ch/de/smartserviceportal/dienstleistungen?dl=bewilligung-fuer-die-erdwaermenutzung-mit-erdwaermesonden-beantragen-c951ffce-2ba0-468a-9286-2d8ca54392b7_de), abgerufen 12.11.2026
+
+Ratgeber
+
+## Weiterlesen.
+
+- Stand 12.11.2026
+
+### [Gibt es 2027 noch Fördergeld für die Erdwärmepumpe?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/foerderung-heizungsersatz-2027)
+- Stand 30.11.2026
+
+### [Was kostet eine Erdsondenbohrung?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-kosten)
+- Stand 12.11.2026
+
+### [Bewilligung für eine Erdwärmesonde im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-bewilligung-zuerich)
+[Alle Beiträge im Ratgeber](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber)
+
+## Gilt das auch für Ihr Haus?
+
+Rufen Sie an oder schreiben Sie uns. Wir beantworten Ihre Frage für Ihre Parzelle und Ihre Heizung.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)
+
+---
+
+URL: https://leitung-gif.github.io/eco-green-website/blogs/ratgeber/heizungsersatz-zuerich-energiegesetz
+Titel: Heizungsersatz Zürich: Energiegesetz seit 2022 | Eco Green
+Stand: 12.11.2026
+
+# Heizungsersatz im Kanton Zürich: was das Energiegesetz verlangt
+
+Seit 01.09.2022 muss im Kanton Zürich eine Öl- oder Gasheizung in einem bestehenden Gebäude grundsätzlich durch ein erneuerbares Heizsystem ersetzt werden. Ausnahmen gibt es, wenn das technisch nicht geht oder über den Lebenszyklus mehr als fünf Prozent teurer ist, Elektroheizungen sind bis 2030 zu ersetzen.
+
+[Eco Green GmbH](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/ueber-uns) · Stand 12.11.2026
+
+## Was verlangt das Energiegesetz beim Heizungsersatz?
+
+Wer in einem bestehenden Gebäude den Wärmeerzeuger ersetzt, muss ein erneuerbares Heizsystem einbauen. So steht es in § 11 des Zürcher Energiegesetzes, das in dieser Fassung seit 01.09.2022 gilt. Die Pflicht greift beim Ersatz. Eine Öl- oder Gasheizung, die läuft, darf weiterlaufen.
+
+Massgebend ist das Datum der Baubewilligung. Eine Übergangsfrist gibt es nicht. Neubauten müssen Heizung und Warmwasser ohne fossile Brennstoffe decken. Quelle ist die Seite [Bauvorschriften Gebäude und Energie](https://www.zh.ch/de/planen-bauen/bauvorschriften/bauvorschriften-gebaeude-energie.html) des Kantons Zürich.
+
+## Welche Ausnahmen gibt es?
+
+Von der Pflicht befreit sind diese Fälle.
+
+| Ausnahme | Was gilt | Grundlage |
+| Technisch nicht möglich | Ein erneuerbares System lässt sich im Gebäude nicht umsetzen. | § 11 EnerG |
+| Zu teuer | Die erneuerbare Heizung ist über den ganzen Lebenszyklus mehr als fünf Prozent teurer als die fossile. | § 11 EnerG |
+| Härtefall | Für Härtefälle sieht das Gesetz Ausnahmen vor. | § 11b EnerG |
+
+Daneben lässt § 11a EnerG die Verwendung von Biogas zu. Verglichen wird über den ganzen Lebenszyklus, also mit den Kosten im Betrieb. Ein höherer Kaufpreis allein reicht für die Ausnahme darum nicht.
+
+## Was gilt für Elektroheizungen?
+
+Bestehende Elektroheizungen sind bis 2030 zu ersetzen, so verlangt es § 10b EnerG. Das betrifft auch Häuser, deren Heizung noch gut funktioniert.
+
+Hat das Haus keine Leitungen für Heizwasser, weil jeder Raum einen eigenen Elektroofen hat, hilft der Kanton Zürich. Er fördert nach dem [Förderprogramm 2026](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/umwelt-tiere/energie/energieberatung-und-energiefoerderung/ktzh_foerderprogramm_2026.pdf) die Erstinstallation eines Wärmeverteilsystems mit einem eigenen Beitrag, wenn eine dezentrale Elektro-, Öl- oder Gasheizung ersetzt wird. Dafür braucht es ein separates Gesuch.
+
+## Welche Heizungen kommen in Frage?
+
+Der Kanton fördert beim Ersatz einer fossilen Heizung die Luft-Wasser-Wärmepumpe, die Erdwärmepumpe mit Sonde, die Wasser-Wasser-Wärmepumpe und den Anschluss an ein Wärmenetz. Welche davon in Frage kommt, hängt an der Parzelle. Liegt das Haus nach der kommunalen Energieplanung in einem Verbundgebiet, das der Kanton als nicht förderberechtigt führt, fördert er eine Wärmepumpe nach dem Programm 2026 nicht, von wenigen Ausnahmen abgesehen. Die Karte dazu steht im GIS-Browser des Kantons.
+
+Zwischen Luft und Erdsonde entscheiden die meisten Eigentümer. Den Vergleich mit Kosten, Lärm und Bewilligung finden Sie im Artikel [Erdsonde oder Luft-Wasser-Wärmepumpe](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-oder-luft-wasser-waermepumpe), die Beiträge des Kantons auf unserer Seite zur [Förderung im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/foerderung).
+
+## Wann sollten Sie mit der Planung beginnen?
+
+Sobald die heutige Heizung zehn Jahre oder älter ist. Diesen Richtwert nennt [EnergieSchweiz](https://www.energieschweiz.ch/modernisieren/informationen-heizungsersatz/), ebenso den Rat, den Ersatz wenn möglich im Sommer zu machen, wenn nicht geheizt wird. Sind die Werkverträge mit den Handwerkern ausgearbeitet, beginnt der Umbau. In der Regel ist er dann je nach Umfang innert weniger Wochen abgeschlossen.
+
+Bei einer Erdsonde kommen zwei Schritte davor. Die Bohrung braucht eine gewässerschutzrechtliche Bewilligung, die über die Gemeinde läuft. Die Unterlagen dafür stellen wir zusammen, mehr dazu im Artikel zur [Bewilligung einer Erdsonde im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-bewilligung-zuerich). Das Fördergesuch muss eingereicht sein, bevor gebohrt wird. Wer erst plant, wenn die alte Heizung ausfällt, hat für beides wenig Zeit.
+
+## Wo bekommen Sie gratis Rat?
+
+- Impulsberatung «erneuerbar heizen». Gratis und unverbindlich in der ganzen Schweiz. Eine Fachperson beurteilt Ihre Heizung vor Ort, empfiehlt passende Systeme und schätzt die Kosten mit Förderung und Steuerabzug. Anmeldung bei EnergieSchweiz.
+- Energieberatung Ihrer Gemeinde. Regensdorf bezahlt Hauseigentümern eine kostenlose Erstberatung vor Ort, beim Einfamilienhaus rund ein bis höchstens zwei Stunden. Fragen Sie bei Ihrer Gemeinde nach einem ähnlichen Angebot.
+- Telefon. Die Gratisnummer des Kantons Zürich für Fragen zur Energieförderung ist 0800 93 93 93. EnergieSchweiz beantwortet allgemeine Fragen unter 0848 444 444.
+
+Kommt bei Ihnen eine Erdsonde in Frage, prüfen wir zuerst, ob auf Ihrer Parzelle gebohrt werden darf. Schreiben Sie uns dafür über die [Kontaktseite](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt).
+
+Fragen
+
+## Kurz gefragt.
+Darf ich meine Ölheizung weiter betreiben, solange sie läuft?
+
+Ja. Die Pflicht greift beim Ersatz des Wärmeerzeugers. Eine funktionierende Heizung muss nicht vorzeitig ersetzt werden, eine Elektroheizung aber bis 2030.Darf ich mit Biogas weiter eine Gasheizung betreiben?
+
+Das Energiegesetz lässt die Verwendung von Biogas zu (§ 11a EnerG). Die Bedingungen nennt der Kanton auf seiner Seite zu den Energievorschriften.Was gilt beim Neubau?
+
+Heizung und Warmwasser müssen ohne fossile Brennstoffe auskommen (§ 11 Abs. 1 EnerG).Welches Datum zählt, wenn ich das Gesuch vor dem 01.09.2022 eingereicht habe?
+
+Massgebend ist das Datum der Baubewilligung, nicht das der Einreichung. Eine Übergangsfrist gibt es nicht.
+
+## Quellen.
+
+- [Kanton Zürich, Bauvorschriften Gebäude und Energie](https://www.zh.ch/de/planen-bauen/bauvorschriften/bauvorschriften-gebaeude-energie.html), abgerufen 12.11.2026
+- [Kanton Zürich, Förderung und Beratung rund um Energie](https://www.zh.ch/de/umwelt-tiere/energie/energiefoerderung.html), abgerufen 12.11.2026
+- [Kanton Zürich, Förderprogramm 2026](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/umwelt-tiere/energie/energieberatung-und-energiefoerderung/ktzh_foerderprogramm_2026.pdf), abgerufen 12.11.2026
+- [EnergieSchweiz, Informationen Heizungsersatz](https://www.energieschweiz.ch/modernisieren/informationen-heizungsersatz/), abgerufen 12.11.2026
+- [EnergieSchweiz, Heizungsersatz und Impulsberatung erneuerbar heizen](https://www.energieschweiz.ch/modernisieren/heizungsersatz/), abgerufen 12.11.2026
+- [Gemeinde Regensdorf, Kostenlose Energieberatung](https://www.regensdorf.ch/kostenloseenergieberatung), abgerufen 12.11.2026
+
+Ratgeber
+
+## Weiterlesen.
+
+- Stand 12.11.2026
+
+### [Erdsonde oder Luft-Wasser-Wärmepumpe im Vergleich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-oder-luft-wasser-waermepumpe)
+- Stand 12.11.2026
+
+### [Gibt es 2027 noch Fördergeld für die Erdwärmepumpe?](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/foerderung-heizungsersatz-2027)
+- Stand 12.11.2026
+
+### [Bewilligung für eine Erdwärmesonde im Kanton Zürich](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber/erdsonde-bewilligung-zuerich)
+[Alle Beiträge im Ratgeber](https://leitung-gif.github.io/eco-green-website/eco-green-website/blogs/ratgeber)
+
+## Gilt das auch für Ihr Haus?
+
+Rufen Sie an oder schreiben Sie uns. Wir beantworten Ihre Frage für Ihre Parzelle und Ihre Heizung.
+[Offerte anfragen](https://leitung-gif.github.io/eco-green-website/eco-green-website/pages/kontakt)[044 400 20 20 anrufen](tel:+41444002020)

@@ -37,7 +37,7 @@ from pathlib import Path
 from urllib.parse import quote
 from html.parser import HTMLParser
 from datetime import date, datetime
-import json, shutil, re, html, sys, csv
+import json, shutil, re, html, sys, csv, base64, hashlib
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -129,6 +129,27 @@ EINSATZ = "Kanton Zürich, Aargau und angrenzende Regionen"
 PREIS_EFH = "rund CHF 20'000"   # Richtwert Einfamilienhaus, alles bis in den Heizraum, je nach Tiefe und Untergrund
 GEBIET = [{"@type": "AdministrativeArea", "name": "Kanton Zürich"}, {"@type": "AdministrativeArea", "name": "Kanton Aargau"}]
 NEU = "2026-11-30"              # Stand der Seiten, die mit den Antworten vom 30.11.2026 geaendert wurden
+SEO = "2026-12-01"              # Stand der Seiten, deren Title, Beschreibung oder Faktenblock am 01.12.2026 geaendert wurden
+VEROEFFENTLICHT = "2026-11-12"  # erste Veroeffentlichung der Ratgeber-Artikel (Vorschau, fuenfte Runde)
+CSS_V, JS_V = "7", "5"          # Cache-Busting: bei jeder Aenderung an site.css oder site.js erhoehen
+GEO = {"@type": "GeoCoordinates", "latitude": 47.44486, "longitude": 8.46120}   # Pumpwerkstrasse 40, OpenStreetMap Weg 169308802, gelesen 01.12.2026
+TELEFONZEITEN = [{"@type": "OpeningHoursSpecification",
+                  "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                  "opens": a, "closes": b} for a, b in (("07:30", "12:00"), ("13:30", "17:00"))]
+# Teilen-Bilder (img/og/<name>.jpg): Seite -> (Name, Zeilen, Foto, Ausschnitt oben, Monozeile)
+OG_SEITEN = {
+    "":            ("start",       ["Erdwärmesonden", "für Ihre Wärmepumpe."], "garten", 0.40, None),
+    "leistungen":  ("leistungen",  ["Leistungen", "bis in den Heizraum."], "verteiler-14", 0.50, None),
+    "ablauf":      ("ablauf",      ["In sechs Schritten", "zur Erdwärme."], "feld2", 0.50, None),
+    "foerderung":  ("foerderung",  ["CHF 6'800", "vom Kanton Zürich."], "maylin", 0.50, None),
+    "referenzen":  ("referenzen",  ["Baustellen", "im Kanton Zürich."], "feld", 0.50, None),
+    "ueber-uns":   ("ueber-uns",   ["Von Regensdorf", "in Ihren Garten."], "rot-logo", 0.50, None),
+    "kontakt":     ("kontakt",     ["Offerte anfragen", "044 400 20 20"], "bohrmeister", 0.40, None),
+    "impressum":   ("impressum",   ["Impressum", "Eco Green GmbH."], "aggregat", 0.50, None),
+    "datenschutz": ("datenschutz", ["Datenschutz.", "Ohne Cookies."], "herbst", 0.50, None),
+    "ratgeber":    ("ratgeber",    ["Ratgeber", "Erdwärmesonde."], "team", 0.45, "RATGEBER · ERDWÄRMESONDEN"),
+}
+OG_DESIGN = "2026-12-01"        # bei Aenderung an assets.og_karte erhoehen, dann werden alle Bilder neu gesetzt
 
 MAIL_TEXT = ("Guten Tag\n\nIch möchte wissen, ob bei mir eine Erdwärmesonde möglich ist.\n\n"
              "Adresse des Grundstücks:\nHeutige Heizung (Öl, Gas, Elektro) und ihr Baujahr:\n"
@@ -177,8 +198,17 @@ def org_schema():
         "@type": ["HomeAndConstructionBusiness", "LocalBusiness"], "@id": ORG_ID,
         "name": "Eco Green", "legalName": "Eco Green GmbH", "alternateName": "Eco Green GmbH",
         "description": "Erdsondenbohrungen für Wärmepumpen im Kanton Zürich, Sitz in Regensdorf. Sondenauslegung, Bewilligungsunterlagen, Erdsondenbohrung, Sondeneinbau und Anbindung bis in den Heizraum. Träger des FWS-Gütesiegels für Erdwärmesonden-Bohrfirmen.",
-        "url": BASIS, "logo": BASIS + "img/logo.svg", "image": BASIS + "img/og.jpg",
+        "url": BASIS,
+        "logo": {"@type": "ImageObject", "@id": BASIS + "#logo", "url": BASIS + "img/logo-600.png", "width": 600, "height": 600, "caption": "Eco Green"},
+        "image": [BASIS + "img/og/start.jpg", BASIS + bild_gross("garten"), BASIS + bild_gross("maylin"), BASIS + bild_gross("team")],
         "telephone": "+41 44 400 20 20", "email": MAIL,
+        "slogan": "Wir nehmen Ihnen den Weg zur Erdsonde ab.",
+        "priceRange": "Richtwert Einfamilienhaus rund CHF 20'000",
+        "currenciesAccepted": "CHF",
+        "geo": GEO, "hasMap": KARTE,
+        "openingHoursSpecification": TELEFONZEITEN,
+        "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+41 44 400 20 20",
+                         "email": MAIL, "areaServed": "CH", "availableLanguage": ["de"], "hoursAvailable": TELEFONZEITEN},
         "taxID": "CHE-141.654.180",
         "sameAs": ["https://www.zefix.admin.ch/de/search/entity/list/firm/1331210",
                    "https://zh.chregister.ch/cr-portal/auszug/auszug.xhtml?uid=CHE-141.654.180"],
@@ -188,8 +218,27 @@ def org_schema():
         "hasCertification": {"@type": "Certification", "name": "FWS-Gütesiegel für Erdwärmesonden-Bohrfirmen",
                               "issuedBy": {"@type": "Organization", "name": "Fachvereinigung Wärmepumpen Schweiz FWS", "url": "https://www.fws.ch"},
                               "url": FWS_PDF},
-        "knowsAbout": ["Erdwärmesonde", "Erdsondenbohrung", "Sole-Wasser-Wärmepumpe", "Heizungsersatz", "Förderprogramm Kanton Zürich"],
+        "knowsAbout": ["Erdwärmesonde", "Erdsondenbohrung", "Erdwärmesondenbohrung", "Sole-Wasser-Wärmepumpe", "Heizungsersatz",
+                       "Förderprogramm Kanton Zürich", "Wärmenutzungsatlas Kanton Zürich", "Regeneration von Erdwärmesonden"],
     }
+
+def website_schema():
+    return {"@type": "WebSite", "@id": BASIS + "#website", "url": BASIS, "name": "Eco Green", "alternateName": "Eco Green GmbH",
+            "inLanguage": "de-CH", "publisher": {"@id": ORG_ID}}
+
+def og_datei(s):
+    """Teilen-Bild einer Seite, relativ zu img/."""
+    if s.get("artikel"):
+        return "og/ratgeber-" + s["ziel"].split(":", 1)[1]
+    if s.get("fehlerseite"):
+        return "og/start"
+    return "og/" + OG_SEITEN[s["ziel"]][0]
+
+def og_alt(s):
+    if s.get("artikel"):
+        return f"{s['og']} Ratgeber von Eco Green, Erdsondenbohrungen aus Regensdorf ZH, mit Foto einer Baustelle."
+    z = OG_SEITEN["" if s.get("fehlerseite") else s["ziel"]][1]
+    return f"{' '.join(z)} Eco Green, Erdsondenbohrungen aus Regensdorf ZH, mit Foto einer Baustelle."
 
 def brot_schema(spur):
     return {"@type": "BreadcrumbList", "itemListElement": [
@@ -200,12 +249,13 @@ def seiten_graph(s):
     if s.get("fehlerseite"):
         return {"@context": "https://schema.org", "@graph": [org_schema()]}
     url = voll(s["ziel"])
-    graph = [org_schema()] + s.get("schema", [])
+    graph = [org_schema()] + ([] if s["ziel"] == "" else [website_schema()]) + s.get("schema", [])
     if s["ziel"]:
         graph.append(brot_schema([("", "Start")] + s["spur"]))
     graph.append({"@type": s.get("seitentyp", "WebPage"), "@id": url + "#seite", "url": url, "name": s["title"],
                   "description": s["desc"], "inLanguage": "de-CH", "isPartOf": {"@id": BASIS + "#website"},
-                  "about": {"@id": ORG_ID}, "dateModified": s.get("stand", STAND)})
+                  "about": {"@id": ORG_ID}, "dateModified": s.get("stand", STAND),
+                  "primaryImageOfPage": {"@type": "ImageObject", "url": BASIS + f"img/{og_datei(s)}.jpg", "width": 1200, "height": 630}})
     return {"@context": "https://schema.org", "@graph": graph}
 
 def head(s):
@@ -217,6 +267,10 @@ def head(s):
     kanon = "" if fehlerseite else f'<link rel="canonical" href="{url}">\n'
     ogurl = "" if fehlerseite else f'<meta property="og:url" content="{url}">\n'
     ogtyp = "article" if s.get("artikel") else "website"
+    ogbild = f"{BASIS}img/{og_datei(s)}.jpg"
+    ogalt = esc(og_alt(s))
+    hreflang = "" if fehlerseite else (f'<link rel="alternate" hreflang="de-CH" href="{url}">\n'
+                                       f'<link rel="alternate" hreflang="x-default" href="{url}">\n')
     extra = s.get("head_extra", "")
     if ARTIKEL:
         extra += f'<link rel="alternate" type="application/atom+xml" title="Eco Green Ratgeber" href="{voll("feed")}">\n'
@@ -229,27 +283,31 @@ def head(s):
 <title>{esc(s['title'])}</title>
 <meta name="description" content="{esc(s['desc'])}">
 <meta name="robots" content="{robots}">
-{kanon}<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+{kanon}{hreflang}<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#12301A" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="{ogtyp}">
 <meta property="og:locale" content="de_CH">
 <meta property="og:site_name" content="Eco Green">
 <meta property="og:title" content="{esc(s.get('og', s['title']))}">
 <meta property="og:description" content="{esc(s['desc'])}">
-{ogurl}<meta property="og:image" content="{BASIS}img/{s.get('ogbild', 'og')}.jpg">
+{ogurl}<meta property="og:image" content="{ogbild}">
+<meta property="og:image:secure_url" content="{ogbild}">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{esc(s.get('ogalt', 'Eco Green, Erdwärmesonden aus Regensdorf. Foto einer Baustelle.'))}">
+<meta property="og:image:alt" content="{ogalt}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(s.get('og', s['title']))}">
 <meta name="twitter:description" content="{esc(s['desc'])}">
-<meta name="twitter:image" content="{BASIS}img/{s.get('ogbild', 'og')}.jpg">
+<meta name="twitter:image" content="{ogbild}">
+<meta name="twitter:image:alt" content="{ogalt}">
 {extra}<link rel="icon" href="{asset('favicon.svg')}" type="image/svg+xml">
 <link rel="icon" href="{asset('favicon.ico')}" sizes="32x32">
+<link rel="icon" href="{asset('favicon-96x96.png')}" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="{asset('apple-touch-icon.png')}">
 <link rel="manifest" href="{asset('site.webmanifest')}">
 <link rel="preload" href="{asset('fonts/schibsted-grotesk-var.woff2')}" as="font" type="font/woff2" crossorigin>
-{pre}<link rel="stylesheet" href="{asset('site.css')}?v=6">
+{pre}<link rel="stylesheet" href="{asset('site.css')}?v={CSS_V}">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
@@ -313,7 +371,7 @@ def fuss(p=None):
  </div>
 </footer>
 <nav class="leiste" aria-label="Schnellkontakt" data-shopify="kontaktleiste"><a class="knopf zwei" href="{TEL_LINK}">Anrufen</a><a class="knopf" href="{link('kontakt')}">Offerte anfragen</a></nav>
-<script src="{asset('site.js')}?v=4" defer></script>
+<script src="{asset('site.js')}?v={JS_V}" defer></script>
 </body>
 </html>
 """
@@ -490,12 +548,11 @@ def schema_svg():
 
 def seite_start():
     s = {"ziel": "", "spur": [],
-         "title": "Erdsondenbohrung Zürich | Eco Green, Regensdorf",
+         "title": "Erdsondenbohrung Zürich und Aargau | Eco Green Regensdorf", "stand": SEO,
          "og": "Eco Green: Erdwärmesonden für Ihre Wärmepumpe",
-         "desc": "Erdsondenbohrungen für Wärmepumpen im Kanton Zürich. Eco Green aus Regensdorf prüft Ihr Grundstück, bereitet die Bewilligung vor und bohrt am vereinbarten Tag.",
+         "desc": "Erdwärmesonden für Ihre Wärmepumpe im Kanton Zürich und Aargau. Eco Green aus Regensdorf prüft das Grundstück, bereitet die Bewilligung vor und bohrt.",
          "preload": preload("garten", "(max-width: 900px) 100vw, 40vw")}
-    s["schema"] = [{"@type": "WebSite", "@id": BASIS + "#website", "url": BASIS, "name": "Eco Green", "inLanguage": "de-CH", "publisher": {"@id": ORG_ID}},
-                   faq_schema(FAQ)]
+    s["schema"] = [website_schema(), faq_schema(FAQ)]
     nach = {a["meta"]["handle"]: a for a in ARTIKEL}
     start_artikel = [nach[h] for h in RATGEBER_START if h in nach] or ARTIKEL[:3]
     s["stand"] = max([NEU] + [a["meta"]["stand"] for a in start_artikel])   # Startseite zeigt diese drei Artikel
@@ -620,8 +677,8 @@ def seite_start():
 
 
 def seite_leistungen():
-    s = {"ziel": "leistungen", "ogbild": "og-leistungen", "spur": [("leistungen", "Leistungen")], "stand": NEU,
-         "title": "Erdwärmesonde bohren und anschliessen | Eco Green",
+    s = {"ziel": "leistungen", "spur": [("leistungen", "Leistungen")], "stand": NEU,
+         "title": "Erdwärmesonde bohren lassen, bis in den Heizraum | Eco Green",
          "desc": "Was Eco Green für Ihre Erdwärmesonde übernimmt: Auslegung, Bewilligungsunterlagen, Bohrung, Einbau, Druckprobe und Anschluss bis in den Heizraum."}
     p = PFAD
     s["schema"] = [{"@type": "Service", "name": t.replace("&shy;", ""), "description": re.sub("<[^>]+>", "", x), "serviceType": "Erdwärmesonde", "provider": {"@id": ORG_ID},
@@ -661,7 +718,7 @@ def seite_leistungen():
 
 
 def seite_ablauf():
-    s = {"ziel": "ablauf", "ogbild": "og-ablauf", "preload": preload("aggregat-quer", "(max-width: 900px) 100vw, 33vw"), "spur": [("ablauf", "Ablauf")],
+    s = {"ziel": "ablauf", "preload": preload("aggregat-quer", "(max-width: 900px) 100vw, 33vw"), "spur": [("ablauf", "Ablauf")],
          "stand": NEU,   # Dauer und Baustellenregeln nach Antworten von Eco Green (13.11.2026: Kopfbild getauscht)
          "title": "Ablauf Erdsondenbohrung im Kanton Zürich | Eco Green",
          "desc": "Rund sechs Wochen vom ersten Anruf bis zur fertigen Sonde: wer wann was tut, wie lange jeder Schritt dauert, die Bewilligung beim AWEL und die Baustelle."}
@@ -733,7 +790,7 @@ FOERDER_FAQ = [
 ]
 
 def seite_foerderung():
-    s = {"ziel": "foerderung", "ogbild": "og-foerderung", "spur": [("foerderung", "Förderung")], "stand": NEU,
+    s = {"ziel": "foerderung", "spur": [("foerderung", "Förderung")], "stand": NEU,
          "title": "Förderbeitrag Erdwärmepumpe Zürich mit Rechner | Eco Green",
          "desc": "Was der Kanton Zürich an eine Erdwärmepumpe zahlt: CHF 6'800 bis 15 kW, die Bedingungen, die Unterlagen und ein Rechner. Gesuch vor der Bohrung."}
     p = PFAD
@@ -809,16 +866,16 @@ PROJEKTE = [  # Gemeinde, Strasse, Sonden, Bohrmeter gesamt
 ]
 
 def seite_referenzen():
-    s = {"ziel": "referenzen", "ogbild": "og-referenzen", "preload": preload("maylin", "(max-width: 900px) 50vw, 25vw"), "spur": [("referenzen", "Baustellen")],
+    s = {"ziel": "referenzen", "preload": preload("maylin", "(max-width: 900px) calc(50vw - 24px), 25vw"), "spur": [("referenzen", "Baustellen")],
          "stand": NEU,   # ausgefuehrte Bohrungen statt Beispiele (13.11.2026: Kompressor raus, Kran rein)
-         "title": "Baustellen: Erdsondenbohrungen im Kanton Zürich | Eco Green",
+         "title": "Erdsondenbohrungen Opfikon und Uster: Baustellen | Eco Green",
          "desc": "Baustellen von Eco Green in Bildern und ausgeführte Erdsondenbohrungen im Kanton Zürich: Opfikon und Uster, mit Anzahl und Tiefe der Sonden bis 300 Meter."}
     p = PFAD
     zeilen = "".join(f'<tr><td data-label="Gemeinde">{ort}</td><td data-label="Strasse">{strasse}</td><td data-label="Sonden" class="zahl">{sonden}</td><td data-label="Bohrmeter" class="zahl">{meter}</td></tr>'
                      for ort, strasse, sonden, meter in PROJEKTE)
     # Fotos vom 12.11.2026 (Mahissa Ganz-Yasri) zuerst, dazu vier von 2022. pos = Ausschnitt im Hochformat.
     # Kein Bild mit Aufkleber «gadola» (Entscheid Sinan 13.11.2026): Kompressor raus, dafuer der Kran.
-    gal = "".join(foto(p, k, a, c, sizes="(max-width: 900px) 50vw, 25vw", lazy=i > 3, prio=i == 0, pos=pos) for i, (k, a, c, pos) in enumerate([
+    gal = "".join(foto(p, k, a, c, sizes="(max-width: 900px) calc(50vw - 24px), 25vw", lazy=i > 1, prio=i == 0, pos=pos) for i, (k, a, c, pos) in enumerate([
         ("maylin", "Rotes Raupenbohrgerät von Eco Green auf einem Bauplatz zwischen Wohnhäusern", "Bohrgerät Maylin auf dem Bauplatz.", None),
         ("garten", "Türkises Raupenbohrgerät im Garten eines Einfamilienhauses", "Garten eines Einfamilienhauses.", None),
         ("team", "Bohrmeister im grünen Eco-Green-Shirt vor dem Bohrgerät", "Bohrmeister am Gestänge.", None),
@@ -853,9 +910,9 @@ def seite_referenzen():
 
 
 def seite_ueber():
-    s = {"ziel": "ueber-uns", "ogbild": "og-ueber-uns", "preload": preload("team-quer", "(max-width: 900px) 100vw, 33vw"), "spur": [("ueber-uns", "Über uns")], "stand": NEU,
-         "title": "Über uns: Eco Green GmbH, Pumpwerkstrasse 40, Regensdorf",
-         "desc": "Eco Green GmbH bohrt Erdwärmesonden von der Pumpwerkstrasse 40 in Regensdorf aus. Mit eigenen Raupenbohrgeräten, eigenem Bohrteam und dem FWS-Gütesiegel."}
+    s = {"ziel": "ueber-uns", "preload": preload("team-quer", "(max-width: 900px) 100vw, 33vw"), "spur": [("ueber-uns", "Über uns")], "stand": SEO,
+         "title": "Über uns: Eco Green GmbH, Erdsonden aus Regensdorf ZH",
+         "desc": "Eco Green GmbH bohrt Erdwärmesonden von Regensdorf aus, im Furttal, im Kanton Zürich und im Aargau. Mit eigenen Bohrgeräten, eigenem Team und FWS-Gütesiegel."}
     p = PFAD
     body = seitenkopf(s, "Von Regensdorf in Ihren Garten.", "Eco Green GmbH bohrt Erdwärmesonden für Häuser, die von Öl oder Gas auf Erdwärme wechseln, und für Neubauten.",
                       foto(p, "team-quer", "Bohrmeister im grünen Eco-Green-Shirt am Bohrgerät", "Bohrmeister von Eco Green.", lazy=False, prio=True, sizes="(max-width: 900px) 100vw, 33vw")) + f"""
@@ -870,6 +927,10 @@ def seite_ueber():
     <div><dt>Tätigkeit</dt><dd>Planung und Ausführung von Erdsondenbohrungen</dd></div>
     <div><dt>Geräte</dt><dd>Eigene Raupenbohrgeräte und eigenes Bohrteam</dd></div>
     <div><dt>Einsatzgebiet</dt><dd>{EINSATZ}</dd></div>
+    <div><dt>Gütesiegel</dt><dd><a href="{FWS_PDF}" rel="noopener">FWS-Gütesiegel für Erdwärmesonden-Bohrfirmen</a>, Liste Stand September 2026</dd></div>
+    <div><dt>Richtwert</dt><dd>Einfamilienhaus {PREIS_EFH}, alles bis in den Heizraum</dd></div>
+    <div><dt>Dauer</dt><dd>Sonde von 200 m rund zwei Tage Bohrung, vom ersten Anruf bis zur fertigen Sonde rund sechs Wochen</dd></div>
+    <div><dt>Telefon</dt><dd><a href="{TEL_LINK}">{TEL}</a>, {BUEROZEIT}</dd></div>
    </dl>
   </div>
  </div>
@@ -908,7 +969,7 @@ def seite_ueber():
 
 
 def seite_kontakt():
-    s = {"ziel": "kontakt", "ogbild": "og-kontakt", "spur": [("kontakt", "Kontakt")],
+    s = {"ziel": "kontakt", "spur": [("kontakt", "Kontakt")],
          "title": "Erdsonde Offerte anfragen | Kontakt Eco Green Regensdorf",
          "desc": "Erstabklärung für Ihre Erdwärmesonde: rufen Sie an unter 044 400 20 20 oder schreiben Sie an info@eco-green.ch. Eco Green GmbH, Pumpwerkstrasse 40, Regensdorf."}
     p = PFAD
@@ -1308,7 +1369,8 @@ def seite_ratgeber():
                     "description": s["desc"], "inLanguage": "de-CH", "publisher": {"@id": ORG_ID},
                     "blogPost": [{"@type": "BlogPosting", "@id": voll("artikel:" + a["meta"]["handle"]) + "#artikel",
                                   "headline": a["meta"]["titel"], "url": voll("artikel:" + a["meta"]["handle"]),
-                                  "datePublished": a["meta"]["stand"], "dateModified": a["meta"]["stand"]} for a in ARTIKEL]}]
+                                  "datePublished": min(VEROEFFENTLICHT, a["meta"]["stand"]), "dateModified": a["meta"]["stand"],
+                                  "author": {"@id": ORG_ID}} for a in ARTIKEL]}]
     eintraege = "".join(
         f'<li><span class="stand mono">Stand {tt(a["meta"]["stand"])}</span><div class="eintrag">'
         f'<h2><a href="{link("artikel:" + a["meta"]["handle"])}">{esc(a["meta"]["titel"])}</a></h2>'
@@ -1329,18 +1391,21 @@ def seite_artikel(a):
     url = voll("artikel:" + h)
     s = {"ziel": "artikel:" + h, "spur": [(BLOG, "Ratgeber"), ("artikel:" + h, esc(m["titel"]))], "stand": m["stand"],
          "artikel": True, "title": m["seo_titel"], "desc": m["beschreibung"], "og": m["titel"],
-         "ogbild": og_name(a), "ogalt": f"{m['titel']} Ratgeber von Eco Green, Erdwärmesonden aus Regensdorf.",
          "preload": preload(m["bild"], "(max-width: 900px) 100vw, 33vw"),
-         "head_extra": (f'<meta property="article:published_time" content="{iso_zeit(m["stand"])}">\n'
-                        f'<meta property="article:modified_time" content="{iso_zeit(m["stand"])}">\n')}
+         "head_extra": (f'<meta property="article:published_time" content="{iso_zeit(min(VEROEFFENTLICHT, m["stand"]))}">\n'
+                        f'<meta property="article:modified_time" content="{iso_zeit(m["stand"])}">\n'
+                        f'<meta property="article:author" content="{BASIS}pages/ueber-uns">\n'
+                        f'<meta property="article:section" content="Ratgeber">\n'
+                        + "".join(f'<meta property="article:tag" content="{esc(tg)}">\n' for tg in m["tags"]))}
     w, hh, _br = BILDER["fotos"][m["bild"]]
     s["schema"] = [
         {"@type": "BlogPosting", "@id": url + "#artikel", "headline": m["titel"], "description": m["beschreibung"],
          "abstract": m["kurz"],
-         "image": [{"@type": "ImageObject", "url": BASIS + f"img/{og_name(a)}.jpg", "width": 1200, "height": 630},
+         "image": [{"@type": "ImageObject", "url": BASIS + f"img/og/ratgeber-{h}.jpg", "width": 1200, "height": 630},
                    {"@type": "ImageObject", "url": BASIS + bild_gross(m["bild"]), "caption": m["bild_legende"]}],
-         "datePublished": m["stand"], "dateModified": m["stand"],
-         "author": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID},
+         "datePublished": min(VEROEFFENTLICHT, m["stand"]), "dateModified": m["stand"],
+         "author": {"@type": "Organization", "@id": ORG_ID, "name": "Eco Green GmbH", "url": BASIS},
+         "publisher": {"@id": ORG_ID}, "url": url, "wordCount": len(re.sub("<[^>]+>", " ", a["koerper"]).split()),
          "mainEntityOfPage": {"@id": url + "#seite"}, "isPartOf": {"@id": voll(BLOG) + "#blog"},
          "inLanguage": "de-CH", "keywords": ", ".join(m["tags"]),
          "citation": [{"@type": "CreativeWork", "name": q["name"], "url": q["url"]} for q in m["quellen"]]},
@@ -1450,6 +1515,16 @@ def llms():
 - Preis: Einfamilienhaus {PREIS_EFH} als Richtwert, alles bis in den Heizraum, je nach Tiefe und Untergrund. Kran bei enger Zufahrt als eigener Posten.
 - Sonden ohne Frostschutzmittel oder mit Regeneration bietet Eco Green an.
 - Ausgeführte Bohrungen: Opfikon, Mühlegasse, 7 × 135 m. Uster, Wildbergstrasse, 1 × 200 m und 2 × 300 m.
+- Telefonzeiten: {BUEROZEIT}. Erste Abklärung kostenlos.
+- Geschäftsleitung: Mahissa Ganz-Yasri.
+- Volltext aller Seiten: {BASIS}llms-full.txt
+
+## Kurz gefragt
+- Was kostet eine Erdsonde für ein Einfamilienhaus? Bei Eco Green {PREIS_EFH}, alles bis in den Heizraum, je nach Tiefe und Untergrund, vor Abzug des Förderbeitrags.
+- Wie lange dauert eine Erdsondenbohrung? Eine Sonde von 200 m bohrt Eco Green in rund zwei Tagen. Vom ersten Anruf bis zur fertigen Sonde vergehen rund sechs Wochen.
+- Wie viel zahlt der Kanton Zürich? CHF 6'800 für eine Erdwärmepumpe bis 15 kW, die eine Öl-, Gas- oder Elektroheizung ersetzt, darüber CHF 420 pro kW. Gesuch vor der Bohrung.
+- Warum zählt das Gütesiegel? Der Kanton Zürich verlangt für den Förderbeitrag eine Bohrfirma mit gültigem FWS-Gütesiegel. Eco Green GmbH steht auf der Liste.
+- Wo bohrt Eco Green? Im Kanton Zürich, im Aargau und in angrenzenden Regionen, von Regensdorf im Furttal aus.
 
 ## Seiten
 - [Start]({voll('')}): Heizungsersatz, Erdwärme, was Eco Green übernimmt, Gütesiegel, Förderrechner, häufige Fragen
@@ -1462,8 +1537,9 @@ def llms():
 {rat}"""
 
 def manifest():
-    return json.dumps({"name": "Eco Green Erdwärmesonden", "short_name": "Eco Green", "lang": "de-CH",
-                       "start_url": PFAD, "scope": PFAD, "display": "standalone",
+    return json.dumps({"id": PFAD, "name": "Eco Green Erdwärmesonden", "short_name": "Eco Green", "lang": "de-CH", "dir": "ltr",
+                       "description": "Erdsondenbohrungen für Wärmepumpen im Kanton Zürich und Aargau. Eco Green GmbH, Regensdorf.",
+                       "start_url": PFAD, "scope": PFAD, "display": "standalone", "categories": ["business", "utilities"],
                        "background_color": "#FFFFFF", "theme_color": "#29662F",
                        "icons": [{"src": asset("img/icon-192.png"), "sizes": "192x192", "type": "image/png"},
                                  {"src": asset("img/icon-512.png"), "sizes": "512x512", "type": "image/png"},
@@ -1472,44 +1548,142 @@ def manifest():
                       ensure_ascii=False, indent=1)
 
 
-def og_bilder(docs_bau):
-    """OG-Bild 1200 x 630 je Artikel. Neu gesetzt nur, wenn die Datei fehlt oder Titel oder Foto geaendert haben.
-    Bestehende Bilder (og.jpg, og-leistungen.jpg ...) werden nie angefasst."""
-    if not ARTIKEL:
-        return
-    stempel_datei = HIER / "og-ratgeber.json"
+def og_liste():
+    """Alle Teilen-Bilder: (Datei ohne Endung, Zeilen, Foto, Ausschnitt, Monozeile)."""
+    liste = [(n, z, f, o, lab) for n, z, f, o, lab in OG_SEITEN.values()]
+    for a in ARTIKEL:
+        m = a["meta"]
+        # Kranfoto (Name der Kranfirma am Ausleger, Strassenschild) nicht im Teilen-Bild
+        liste.append(("ratgeber-" + m["handle"], m["titel"], {"kran": "team-nah"}.get(m["bild"], m["bild"]), 0.45, "RATGEBER · ERDWÄRMESONDEN"))
+    return liste
+
+
+def og_bilder():
+    """Teilen-Bilder 1200 x 630 nach docs/img/og (seit 01.12.2026 fuer jede Seite eigenes Bild, gleich gesetzt).
+    Neu gesetzt nur, wenn eine Datei fehlt oder Zeilen, Foto oder OG_DESIGN geaendert haben (Stempel og-bilder.json).
+    Danach kopiert bauen() docs nach --live, die Bilder sind also in beiden Ausgaben gleich."""
+    stempel_datei = HIER / "og-bilder.json"
     stempel = json.loads(stempel_datei.read_text(encoding="utf-8")) if stempel_datei.is_file() else {}
     noetig = []
-    for a in ARTIKEL:
-        sig = f"{a['meta']['titel']}|{a['meta']['bild']}"
-        if not (OUT / "img" / f"{og_name(a)}.jpg").is_file() or stempel.get(og_name(a)) != sig:
-            noetig.append((a, sig))
+    for n, z, f, o, lab in og_liste():
+        sig = f"{OG_DESIGN}|{z}|{f}|{o}|{lab}"
+        if not (DOCS / "img" / "og" / f"{n}.jpg").is_file() or stempel.get(n) != sig:
+            noetig.append((n, z, f, o, lab, sig))
     if not noetig:
         return
     import assets   # Pillow, nur bei Bedarf
-    for a, sig in noetig:
-        assets.og_artikel(og_name(a), a["meta"]["titel"], a["meta"]["bild"], OUT / "img")
-        print(f"OG-Bild neu: img/{og_name(a)}.jpg")
-        if docs_bau:
-            stempel[og_name(a)] = sig
-    if docs_bau:
-        stempel_datei.write_text(json.dumps(stempel, ensure_ascii=False, indent=1), encoding="utf-8")
+    for n, z, f, o, lab, sig in noetig:
+        kw = {"label": lab} if lab else {}
+        assets.og_karte(DOCS / "img" / "og" / f"{n}.jpg", z, f, oben=o, **kw)
+        stempel[n] = sig
+        print(f"OG-Bild neu: img/og/{n}.jpg")
+    stempel_datei.write_text(json.dumps(stempel, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+# ---------------------------------------------------------------- Text fuer llms-full.txt
+
+class _Text(HTMLParser):
+    """Macht aus dem <main> einer Seite schlichten Markdown-Text (Ueberschriften, Absaetze, Listen, Links)."""
+    WEG = {"script", "style", "svg", "form", "button", "noscript", "figure", "nav", "template"}
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.aus, self.weg, self.href = [], 0, []
+    def handle_starttag(self, tag, attrs):
+        if tag in self.WEG:
+            self.weg += 1
+        if self.weg:
+            return
+        if tag in ("h1", "h2", "h3"):
+            self.aus.append("\n\n" + "#" * int(tag[1]) + " ")
+        elif tag in ("p", "dl", "ol", "ul", "table"):
+            self.aus.append("\n\n")
+        elif tag == "li":
+            self.aus.append("\n- ")
+        elif tag == "dt":
+            self.aus.append("\n- ")
+        elif tag == "dd":
+            self.aus.append(": ")
+        elif tag == "tr":
+            self.aus.append("\n|")
+        elif tag in ("br", "div", "section", "article"):
+            self.aus.append("\n")
+        elif tag in ("span", "dd", "td", "th"):
+            self.aus.append(" ")
+        elif tag == "a":
+            self.href.append(dict(attrs).get("href", ""))
+            self.aus.append("[")
+    def handle_endtag(self, tag):
+        if tag in self.WEG:
+            self.weg -= 1
+            return
+        if self.weg:
+            return
+        if tag in ("td", "th"):
+            self.aus.append(" |")
+        elif tag == "b":
+            self.aus.append(" ")
+        elif tag == "a" and self.href:
+            h = self.href.pop()
+            if h.startswith("/"):
+                h = BASIS + h.lstrip("/")
+            self.aus.append(f"]({h})" if h and not h.startswith(("#", "mailto:")) else "]")
+    def handle_data(self, data):
+        if not self.weg:
+            self.aus.append(re.sub(r"\s+", " ", data.replace("\xad", "")))
+    def text(self):
+        s = "".join(self.aus)
+        s = re.sub(r"\[([^\]]*)\](?!\()", r"\1", s)
+        s = re.sub(r"[ \t]+\n", "\n", s)
+        s = re.sub(r"\n[ \t]+", "\n", s)
+        s = re.sub(r"\n- *\n+(#+ )", r"\n\n\1", s)      # Listenpunkt, der nur eine Ueberschrift traegt
+        s = re.sub(r"^- *$", "", s, flags=re.M)
+        s = re.sub(r"[ \t]{2,}", " ", s)
+        s = re.sub(r"\n{3,}", "\n\n", s)
+        return s.strip()
+
+
+def seite_als_text(doc):
+    m = re.search(r"<main[^>]*>(.*)</main>", doc, re.S)
+    p = _Text()
+    p.feed(m.group(1) if m else doc)
+    return p.text()
+
+
+def llms_full(texte):
+    kopf = llms().split("\n## Seiten", 1)[0].rstrip()
+    teile = [kopf, f"Volltext aller Seiten und Ratgeber-Beiträge von {BASIS}, Stand {tt(max(d for _u, _t, d, _x in texte))}. "
+                   "Kurzfassung mit Links: " + BASIS + "llms.txt"]
+    for url, titel, stand, text in texte:
+        teile.append(f"---\n\nURL: {url}\nTitel: {titel}\nStand: {tt(stand)}\n\n{text}")
+    return "\n\n".join(teile) + "\n"
+
+
+def htaccess():
+    vorlage = (HIER / "htaccess-live.txt").read_text(encoding="utf-8")
+    js = 'document.documentElement.classList.add("js")'
+    h = base64.b64encode(hashlib.sha256(js.encode("utf-8")).digest()).decode()
+    csp = ("default-src 'self'; "
+           f"script-src 'self' 'sha256-{h}'; "
+           "style-src 'self' 'unsafe-inline'; "
+           "img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; "
+           "object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-ancestors 'self'; upgrade-insecure-requests")
+    return vorlage.replace("{CSP}", csp).replace("{STAND}", tt(SEO))
 
 
 def bauen():
     docs_bau = OUT == DOCS
+    og_bilder()
     if not docs_bau:
         OUT.mkdir(parents=True, exist_ok=True)
         shutil.copytree(DOCS, OUT, dirs_exist_ok=True,
-                        ignore=shutil.ignore_patterns("*.html", "*.atom", "sitemap.xml", "robots.txt", "llms.txt", "site.webmanifest"))
+                        ignore=shutil.ignore_patterns("*.html", "*.atom", "sitemap.xml", "robots.txt", "llms.txt", "llms-full.txt", "site.webmanifest", ".nojekyll"))
     static = HIER / "static"
     for f in static.rglob("*"):
         if f.is_file():
             ziel = OUT / f.relative_to(static)
             ziel.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(f, ziel)
-    og_bilder(docs_bau)
-    geschrieben, karte = set(), []
+    geschrieben, karte, texte = set(), [], []
     for fn, arg in seiten_liste():
         s, body = fn(arg) if arg is not None else fn()
         body = shopify_attribute(body)
@@ -1521,6 +1695,7 @@ def bauen():
         geschrieben.add(Path(rel).as_posix())
         if not s.get("fehlerseite"):
             karte.append((voll(s["ziel"]), s.get("stand", STAND)))
+            texte.append((voll(s["ziel"]), s["title"], s.get("stand", STAND), seite_als_text(doc)))
         tl, dl = len(s["title"]), len(s["desc"])
         warn = "" if (45 <= tl <= 62 and 140 <= dl <= 165) else "  <-- Laenge pruefen"
         print(f"{rel}: title {tl}, desc {dl}{warn}")
@@ -1546,11 +1721,25 @@ def bauen():
     if VORSCHAU:
         robots = f"# Vorschau. Vor Livegang ersetzen durch: Allow: / und Sitemap-Zeile mit der echten Domain\nUser-agent: *\nDisallow: /\n\nSitemap: {BASIS}sitemap.xml\n"
     else:
-        robots = f"User-agent: *\nAllow: /\n\nSitemap: {BASIS}sitemap.xml\n"
+        bots = ["Googlebot", "Bingbot", "Applebot", "DuckDuckBot", "OAI-SearchBot", "ChatGPT-User", "GPTBot",
+                "Claude-SearchBot", "Claude-User", "ClaudeBot", "PerplexityBot", "Perplexity-User",
+                "Google-Extended", "Applebot-Extended", "CCBot", "Meta-ExternalAgent"]
+        robots = ("# Eco Green GmbH, eco-green.ch. Suchmaschinen und KI-Dienste sind ausdrücklich willkommen.\n"
+                  "# Kurzfassung für KI-Systeme: " + BASIS + "llms.txt, Volltext: " + BASIS + "llms-full.txt\n\n"
+                  "User-agent: *\nAllow: /\nDisallow: /404.html\n\n"
+                  + "".join(f"User-agent: {b}\n" for b in bots) + "Allow: /\n\n"
+                  f"Sitemap: {BASIS}sitemap.xml\n")
     (OUT / "robots.txt").write_text(robots, encoding="utf-8")
     (OUT / "llms.txt").write_text(llms(), encoding="utf-8")
+    (OUT / "llms-full.txt").write_text(llms_full(texte), encoding="utf-8")
+    if not VORSCHAU:
+        (OUT / ".htaccess").write_text(htaccess(), encoding="utf-8", newline="\n")
+        nj = OUT / ".nojekyll"
+        if nj.is_file():
+            nj.unlink()
     (OUT / "site.webmanifest").write_text(manifest(), encoding="utf-8")
-    (OUT / ".nojekyll").write_text("", encoding="utf-8")
+    if VORSCHAU:
+        (OUT / ".nojekyll").write_text("", encoding="utf-8")
     print(f"{len(karte)} URLs in der Sitemap, {len(ARTIKEL)} Ratgeber-Artikel, Ausgabe {OUT}")
 
 

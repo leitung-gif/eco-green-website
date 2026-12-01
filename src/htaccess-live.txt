@@ -1,0 +1,86 @@
+# ---------------------------------------------------------------------------
+# Eco Green GmbH, statische Website auf eco-green.ch (Kreativmedia, Plesk).
+# Erzeugt von src/bauen.py --live aus src/htaccess-live.txt (Lorien, Stand {STAND}).
+# Gehoert als .htaccess in den Dokumentstamm, neben index.html.
+# Plesk: nginx vorne, Apache mit .htaccess dahinter (geprueft 30.11.2026 und 01.12.2026).
+# ---------------------------------------------------------------------------
+
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+DirectorySlash Off
+ErrorDocument 404 /404.html
+
+AddType application/atom+xml .atom
+AddType application/manifest+json .webmanifest
+AddType image/svg+xml .svg
+AddType image/webp .webp
+AddType image/avif .avif
+AddType font/woff2 .woff2
+AddDefaultCharset utf-8
+AddCharset utf-8 .txt .xml .atom .webmanifest .css .js
+
+RewriteEngine On
+RewriteBase /
+
+# 0. Eine Hostvariante: www leitet auf eco-green.ch. http auf https macht Plesk selbst.
+#    Ziel fest mit https, darum keine Schleife hinter dem nginx-Proxy.
+RewriteCond %{HTTP_HOST} ^www\.eco-green\.ch$ [NC]
+RewriteRule ^(.*)$ https://eco-green.ch/$1 [R=301,L]
+
+# 1. Alte WordPress-Adressen (Liste: weiterleitungen-live.csv)
+RewriteRule ^index\.php/(geothermische-energie-uber-uns|uber-uns)/?$ /pages/ueber-uns [R=301,L]
+RewriteRule ^(index\.php/)?(sitemap_index|page-sitemap|post-sitemap|wp-sitemap)\.xml$ /sitemap.xml [R=301,L]
+RewriteRule ^(index\.php/)?(comments/)?feed/?$ /blogs/ratgeber.atom [R=301,L]
+RewriteRule ^index\.php/?$ / [R=301,L]
+RewriteRule ^wp-content/uploads/ /pages/referenzen [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)page_id=105(&|$)
+RewriteRule ^$ /pages/ueber-uns? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)(page_id|p)=[0-9]+(&|$)
+RewriteRule ^$ /? [R=301,L]
+RewriteRule ^(wp-login\.php|xmlrpc\.php|wp-admin|wp-includes|wp-json|index\.php/wp-json) - [G,L]
+
+# 2. Eine Adresse je Seite: ohne .html, ohne Schraegstrich am Ende
+RewriteCond %{THE_REQUEST} \s/+index\.html[\s?]
+RewriteRule ^ / [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?]
+RewriteRule ^ /%1 [R=301,L]
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+# 3. Adressen wie auf Shopify (/pages/leistungen, /blogs/ratgeber) auf die .html-Datei
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+)$ /$1.html [L]
+
+# 4. Sicherheit. HSTS setzt Plesk zusaetzlich selbst (max-age=15768000; includeSubDomains),
+#    in Plesk unter SSL/TLS ausschalten oder gleich setzen, sonst stehen zwei Kopfzeilen.
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set X-Permitted-Cross-Domain-Policies "none"
+  Header always set Content-Security-Policy "{CSP}"
+  Header unset X-Powered-By
+
+  # 5. Zwischenspeicher. CSS und JS tragen ?v= (bauen.py, CSS_V und JS_V), darum ein Jahr.
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.woff2$">
+    Header set Cache-Control "public, max-age=31536000"
+    Header set Access-Control-Allow-Origin "*"
+  </FilesMatch>
+  <FilesMatch "\.(webp|avif|jpg|jpeg|png|ico|svg)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.(html|xml|atom|txt|webmanifest)$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+</IfModule>
+
+# 6. Kompression, falls nginx sie nicht schon macht (heute Brotli von nginx)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/xml application/atom+xml application/javascript text/javascript application/json application/ld+json application/manifest+json image/svg+xml image/x-icon
+</IfModule>

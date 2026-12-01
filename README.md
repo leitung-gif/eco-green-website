@@ -9,6 +9,8 @@ Vorschau: https://leitung-gif.github.io/eco-green-website/
 - `src/bauen.py` erzeugt alle Seiten, Ratgeber, Atom-Feed, `sitemap.xml`, `robots.txt`, `llms.txt` und `site.webmanifest` nach `docs/`.
 - `src/ratgeber/NN-handle.html` sind die Ratgeber-Artikel (Meta-JSON im Kopf, HTML-Körper). Das Format steht in `lies_artikel()` und wird beim Bauen hart geprüft.
 - `src/assets.py` enthält Bilder, Logo, Favicons und OG-Bilder. Nicht mehr ganz laufen lassen, das kodiert alle Bilder neu. OG-Bilder der Artikel erzeugt `bauen.py` selbst, nur wenn eines fehlt oder Titel oder Foto geändert haben (`src/og-ratgeber.json`).
+- Seit 01.12.2026: Teilen-Bilder 1200 x 630 für jede Seite und jeden Artikel unter `docs/img/og/`, gesetzt von `assets.og_karte()`, aufgerufen von `bauen.py` nur bei Änderung (Stempel `src/og-bilder.json`, Liste `OG_SEITEN`). Favicon-Satz neu mit `python -c "import assets; assets.icons_neu()"`.
+- `--live` schreibt zusätzlich `.htaccess` aus `src/htaccess-live.txt` (CSP mit Hash des Inline-Skripts, HSTS, Cache, www auf ohne www, alte WordPress-Adressen) und `llms-full.txt` (Volltext aller Seiten).
 - `src/static/` enthält CSS, JavaScript und die lokalen Schriften.
 - `src/pruefen.py` prüft interne Links, Dateien, JSON-LD, Sitemap, Feed und `data-shopify`.
 - `src/vorschau.py` startet eine lokale Vorschau wie auf Shopify (Pfad `/`, URLs ohne Endung, 404 mit Status 404).

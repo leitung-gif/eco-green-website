@@ -14,6 +14,16 @@
 - Preis: Einfamilienhaus rund CHF 20'000 als Richtwert, alles bis in den Heizraum, je nach Tiefe und Untergrund. Kran bei enger Zufahrt als eigener Posten.
 - Sonden ohne Frostschutzmittel oder mit Regeneration bietet Eco Green an.
 - Ausgeführte Bohrungen: Opfikon, Mühlegasse, 7 × 135 m. Uster, Wildbergstrasse, 1 × 200 m und 2 × 300 m.
+- Telefonzeiten: Montag bis Freitag, 07.30 bis 12.00 und 13.30 bis 17.00 Uhr. Erste Abklärung kostenlos.
+- Geschäftsleitung: Mahissa Ganz-Yasri.
+- Volltext aller Seiten: https://leitung-gif.github.io/eco-green-website/llms-full.txt
+
+## Kurz gefragt
+- Was kostet eine Erdsonde für ein Einfamilienhaus? Bei Eco Green rund CHF 20'000, alles bis in den Heizraum, je nach Tiefe und Untergrund, vor Abzug des Förderbeitrags.
+- Wie lange dauert eine Erdsondenbohrung? Eine Sonde von 200 m bohrt Eco Green in rund zwei Tagen. Vom ersten Anruf bis zur fertigen Sonde vergehen rund sechs Wochen.
+- Wie viel zahlt der Kanton Zürich? CHF 6'800 für eine Erdwärmepumpe bis 15 kW, die eine Öl-, Gas- oder Elektroheizung ersetzt, darüber CHF 420 pro kW. Gesuch vor der Bohrung.
+- Warum zählt das Gütesiegel? Der Kanton Zürich verlangt für den Förderbeitrag eine Bohrfirma mit gültigem FWS-Gütesiegel. Eco Green GmbH steht auf der Liste.
+- Wo bohrt Eco Green? Im Kanton Zürich, im Aargau und in angrenzenden Regionen, von Regensdorf im Furttal aus.
 
 ## Seiten
 - [Start](https://leitung-gif.github.io/eco-green-website/): Heizungsersatz, Erdwärme, was Eco Green übernimmt, Gütesiegel, Förderrechner, häufige Fragen
